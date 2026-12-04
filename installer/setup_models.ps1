@@ -104,9 +104,14 @@ foreach ($f in "kokoro-v1.0.onnx", "voices-v1.0.bin") { Fetch "$base/$f" "$root\
 # ---------------------------------------------------------------- 5. speech + sound models
 Step 5 "Speech recogniser ($whisper) and sound-by-sound model"
 $env:PYTHONUTF8 = "1"
-& $py -c "from faster_whisper import WhisperModel; WhisperModel('$whisper', device='cpu', compute_type='int8'); print('  speech recogniser ready')"
-& $py -c "from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download; m='facebook/wav2vec2-lv-60-espeak-cv-ft'; Wav2Vec2ForCTC.from_pretrained(m); hf_hub_download(m,'vocab.json'); print('  sound model ready')"
-if ($LASTEXITCODE -ne 0) { throw "Downloading the speech models failed." }
+# models go into PTE Master's own folder as plain files (no shared cache, no links), so other apps cannot break them
+$wdir = "$root\models\whisper-$whisper"; $pdir = "$root\models\wav2vec2-espeak"
+& $py -c "import sys; from huggingface_hub import snapshot_download as s; s('Systran/faster-whisper-'+sys.argv[1], local_dir=sys.argv[2], allow_patterns=['*.json','*.bin','*.txt']); print('  speech recogniser downloaded')" $whisper $wdir
+if ($LASTEXITCODE -ne 0) { throw "Downloading the speech recogniser failed." }
+& $py -c "import sys; from huggingface_hub import snapshot_download as s; s('facebook/wav2vec2-lv-60-espeak-cv-ft', local_dir=sys.argv[1], allow_patterns=['*.json','*.bin']); print('  sound model downloaded')" $pdir
+if ($LASTEXITCODE -ne 0) { throw "Downloading the sound model failed." }
+& $py -c "import sys; from faster_whisper import WhisperModel; WhisperModel(sys.argv[1], device='cpu', compute_type='int8'); from transformers import Wav2Vec2ForCTC; Wav2Vec2ForCTC.from_pretrained(sys.argv[2]); print('  both models load correctly')" $wdir $pdir
+if ($LASTEXITCODE -ne 0) { throw "The speech models were downloaded but do not load. Run repair to download them again." }
 
 # ---------------------------------------------------------------- 6. AI examiner
 Step 6 "Local AI examiner (Ollama + $llm)"

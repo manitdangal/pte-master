@@ -25,6 +25,9 @@ def model():
         if _model is None:
             from faster_whisper import WhisperModel
             def load(name, **kw):
+                local = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models", "whisper-" + name)
+                if os.path.exists(os.path.join(local, "model.bin")):  # the installer's private copy (plain files)
+                    return WhisperModel(local, **kw)
                 try:  # use the downloaded copy first, so the app starts fast and works offline
                     return WhisperModel(name, local_files_only=True, **kw)
                 except Exception:

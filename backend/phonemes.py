@@ -72,12 +72,19 @@ def _load():
         dev = "cuda" if torch.cuda.is_available() and config.get()["device"] == "cuda" else "cpu"
         if dev == "cpu":
             torch.set_num_threads(max(2, (__import__("os").cpu_count() or 4) - 1))
-        try:  # use the downloaded copy; only go online if it is missing
-            model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID, local_files_only=True)
-            vocab_path = hf_hub_download(MODEL_ID, "vocab.json", local_files_only=True)
-        except Exception:
-            model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID)
-            vocab_path = hf_hub_download(MODEL_ID, "vocab.json")
+        import os
+        local = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models", "wav2vec2-espeak")
+        # the installer's private copy (plain files), else the shared download cache, else download
+        if os.path.exists(os.path.join(local, "vocab.json")):
+            model = Wav2Vec2ForCTC.from_pretrained(local, local_files_only=True)
+            vocab_path = os.path.join(local, "vocab.json")
+        else:
+            try:
+                model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID, local_files_only=True)
+                vocab_path = hf_hub_download(MODEL_ID, "vocab.json", local_files_only=True)
+            except Exception:
+                model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID)
+                vocab_path = hf_hub_download(MODEL_ID, "vocab.json")
         model = model.to(dev).eval()
         if dev == "cuda":
             model = model.half()

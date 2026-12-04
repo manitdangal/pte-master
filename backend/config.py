@@ -27,7 +27,7 @@ def get():
         p = ROOT / "config.json"
         if p.exists():
             try:
-                c = json.loads(p.read_text(encoding="utf-8"))
+                c = json.loads(p.read_text(encoding="utf-8-sig"))  # PowerShell adds a BOM
             except Exception:
                 c = {}
         gpu = c.get("device", "cuda" if _cuda() else "cpu") == "cuda"
