@@ -665,852 +665,1022 @@
   {
    "id": "xrs-1",
    "text": "The seminar starts at nine.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-1.wav"
   },
   {
    "id": "xrs-2",
    "text": "Please return your books by Monday.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-2.wav"
   },
   {
    "id": "xrs-3",
    "text": "The exam results will be posted online.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-3.wav"
   },
   {
    "id": "xrs-4",
    "text": "Our tutor is available on Tuesdays.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-4.wav"
   },
   {
    "id": "xrs-5",
    "text": "The laboratory is open until six o'clock.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-5.wav"
   },
   {
    "id": "xrs-6",
    "text": "Students must carry their identity cards at all times.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-6.wav"
   },
   {
    "id": "xrs-7",
    "text": "The bookshop sells both new and used textbooks.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-7.wav"
   },
   {
    "id": "xrs-8",
    "text": "Please speak to the receptionist about your timetable.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-8.wav"
   },
   {
    "id": "xrs-9",
    "text": "Applications for the scholarship close in March.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-9.wav"
   },
   {
    "id": "xrs-10",
    "text": "The lecture theatre can hold three hundred people.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-10.wav"
   },
   {
    "id": "xrs-11",
    "text": "Parking is not permitted near the main entrance.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-11.wav"
   },
   {
    "id": "xrs-12",
    "text": "The department will hold an open day next Saturday.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-12.wav"
   },
   {
    "id": "xrs-13",
    "text": "Most students prefer studying in the quiet reading room.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-13.wav"
   },
   {
    "id": "xrs-14",
    "text": "The new student centre opens in September.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-14.wav"
   },
   {
    "id": "xrs-15",
    "text": "Please bring a calculator to the mathematics test.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-15.wav"
   },
   {
    "id": "xrs-16",
    "text": "Your essay should contain at least two thousand words.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-16.wav"
   },
   {
    "id": "xrs-17",
    "text": "The gymnasium offers discounted membership to all students.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-17.wav"
   },
   {
    "id": "xrs-18",
    "text": "Late submissions must be approved by the course coordinator.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-18.wav"
   },
   {
    "id": "xrs-19",
    "text": "The tour of the campus begins at the main gate.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-19.wav"
   },
   {
    "id": "xrs-20",
    "text": "Computers in the library are reserved for academic work.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-20.wav"
   },
   {
    "id": "xrs-21",
    "text": "The history department has appointed three new lecturers.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-21.wav"
   },
   {
    "id": "xrs-22",
    "text": "Please remember to sign the attendance sheet before leaving.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-22.wav"
   },
   {
    "id": "xrs-23",
    "text": "Scientists have discovered a new species of frog in the rainforest.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-23.wav"
   },
   {
    "id": "xrs-24",
    "text": "The economy grew more slowly than analysts had predicted.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-24.wav"
   },
   {
    "id": "xrs-25",
    "text": "Rising temperatures are melting the ice at both poles.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-25.wav"
   },
   {
    "id": "xrs-26",
    "text": "The council plans to build a new bridge across the river.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-26.wav"
   },
   {
    "id": "xrs-27",
    "text": "Researchers interviewed more than five hundred high school students.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-27.wav"
   },
   {
    "id": "xrs-28",
    "text": "Many people now prefer to shop online rather than in stores.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-28.wav"
   },
   {
    "id": "xrs-29",
    "text": "The orchestra will perform at the town hall on Thursday evening.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-29.wav"
   },
   {
    "id": "xrs-30",
    "text": "A healthy diet should include plenty of fresh vegetables.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-30.wav"
   },
   {
    "id": "xrs-31",
    "text": "The company has opened a new factory in the north of the country.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-31.wav"
   },
   {
    "id": "xrs-32",
    "text": "Several universities have introduced courses in data science.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-32.wav"
   },
   {
    "id": "xrs-33",
    "text": "The conference will bring together experts from twenty different countries.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-33.wav"
   },
   {
    "id": "xrs-34",
    "text": "Heavy rain caused flooding in several parts of the region.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-34.wav"
   },
   {
    "id": "xrs-35",
    "text": "Volunteers helped to clean the beach after the festival.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-35.wav"
   },
   {
    "id": "xrs-36",
    "text": "The architect explained her design to the members of the committee.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-36.wav"
   },
   {
    "id": "xrs-37",
    "text": "Your thesis proposal must be approved before you begin your research.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-37.wav"
   },
   {
    "id": "xrs-38",
    "text": "Electric vehicles are becoming more popular in large cities.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-38.wav"
   },
   {
    "id": "xrs-39",
    "text": "The professor recommended several articles on the topic of globalisation.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-39.wav"
   },
   {
    "id": "xrs-40",
    "text": "The medical school receives thousands of applications every year.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-40.wav"
   },
   {
    "id": "xrs-41",
    "text": "Please ensure that all electronic devices are fully charged before the workshop.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-41.wav"
   },
   {
    "id": "xrs-42",
    "text": "Fresh water is stored in underground layers of rock called aquifers.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-42.wav"
   },
   {
    "id": "xrs-43",
    "text": "The festival attracts visitors from all over the world each spring.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-43.wav"
   },
   {
    "id": "xrs-44",
    "text": "A recent report highlights the importance of early childhood education.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-44.wav"
   },
   {
    "id": "xrs-45",
    "text": "Public opinion on nuclear energy remains divided in many countries.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-45.wav"
   },
   {
    "id": "xrs-46",
    "text": "The experiment demonstrated that temperature affects the speed of the reaction.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-46.wav"
   },
   {
    "id": "xrs-47",
    "text": "Teachers should provide clear instructions and give students enough time to practise.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-47.wav"
   },
   {
    "id": "xrs-48",
    "text": "Additional tutorials will be offered during the week before the examination.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-48.wav"
   },
   {
    "id": "xrs-49",
    "text": "The museum has acquired a rare collection of eighteenth century maps.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-49.wav"
   },
   {
    "id": "xrs-50",
    "text": "Traffic congestion is one of the most serious problems in modern cities.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-50.wav"
   },
   {
    "id": "xrs-51",
    "text": "The student union is organising a charity concert on Friday evening.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-51.wav"
   },
   {
    "id": "xrs-52",
    "text": "Many farmers have started using drones to monitor their crops.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-52.wav"
   },
   {
    "id": "xrs-53",
    "text": "If you need extra time in the exam, please speak to the disability office.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-53.wav"
   },
   {
    "id": "xrs-54",
    "text": "The government plans to increase spending on public health over the next decade.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-54.wav"
   },
   {
    "id": "xrs-55",
    "text": "Participants were asked to complete a short questionnaire at the end of the session.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-55.wav"
   },
   {
    "id": "xrs-56",
    "text": "The old railway station has been converted into a modern art gallery.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-56.wav"
   },
   {
    "id": "xrs-57",
    "text": "Language skills are highly valued by employers in the tourism industry.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-57.wav"
   },
   {
    "id": "xrs-58",
    "text": "Our knowledge of the human genome has grown rapidly since the year two thousand.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-58.wav"
   },
   {
    "id": "xrs-59",
    "text": "The ancient manuscripts were carefully preserved in a temperature controlled room.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-59.wav"
   },
   {
    "id": "xrs-60",
    "text": "Anyone who wishes to change courses must complete the form by the end of next week.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-60.wav"
   },
   {
    "id": "xrs-61",
    "text": "Digital technology has created new opportunities for artists and musicians.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-61.wav"
   },
   {
    "id": "xrs-62",
    "text": "The class discussion focused on the ethical issues raised by genetic engineering.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-62.wav"
   },
   {
    "id": "xrs-63",
    "text": "Students should consult their supervisors before submitting the final draft.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-63.wav"
   },
   {
    "id": "xrs-64",
    "text": "The city has launched a campaign to encourage residents to recycle more.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-64.wav"
   },
   {
    "id": "xrs-65",
    "text": "The economics tutorial has been rescheduled for Wednesday afternoon.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-65.wav"
   },
   {
    "id": "xrs-66",
    "text": "Large amounts of data can now be analysed in a matter of seconds.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-66.wav"
   },
   {
    "id": "xrs-67",
    "text": "The head of the department will address the new students at the welcome ceremony.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-67.wav"
   },
   {
    "id": "xrs-68",
    "text": "Several factors can influence a person's ability to concentrate for long periods.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-68.wav"
   },
   {
    "id": "xrs-69",
    "text": "The accommodation office can help you find a room near the university.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-69.wav"
   },
   {
    "id": "xrs-70",
    "text": "Wildlife populations have fallen by more than half in the last fifty years.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-70.wav"
   },
   {
    "id": "xrs-71",
    "text": "The report concluded that the new teaching method had improved student performance.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-71.wav"
   },
   {
    "id": "xrs-72",
    "text": "Please check the notice board regularly for updates about your classes.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-72.wav"
   },
   {
    "id": "xrs-73",
    "text": "Many graduates find their first job through contacts made during an internship.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-73.wav"
   },
   {
    "id": "xrs-74",
    "text": "Scientists are working to develop crops that can survive in drier conditions.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-74.wav"
   },
   {
    "id": "xrs-75",
    "text": "The cost of living in large cities is rising faster than average salaries.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-75.wav"
   },
   {
    "id": "xrs-76",
    "text": "We will discuss the main arguments for and against nuclear power in the next lecture.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-76.wav"
   },
   {
    "id": "xrs-77",
    "text": "Photographs of the damaged building were published in all the local newspapers.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-77.wav"
   },
   {
    "id": "xrs-78",
    "text": "Each group must choose a leader who will present the final findings.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-78.wav"
   },
   {
    "id": "xrs-79",
    "text": "The language centre offers evening classes for people who work during the day.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-79.wav"
   },
   {
    "id": "xrs-80",
    "text": "Researchers believe that regular reading improves vocabulary and concentration.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-80.wav"
   },
   {
    "id": "xrs-81",
    "text": "All visitors are required to register at the front desk when they arrive.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-81.wav"
   },
   {
    "id": "xrs-82",
    "text": "The first semester concludes with a written examination in December.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-82.wav"
   },
   {
    "id": "xrs-83",
    "text": "Renewable energy now provides a growing share of the nation's electricity.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-83.wav"
   },
   {
    "id": "xrs-84",
    "text": "Some of the most important discoveries in medicine were made by accident.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-84.wav"
   },
   {
    "id": "xrs-85",
    "text": "The article argues that cities should invest more heavily in cycling infrastructure.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-85.wav"
   },
   {
    "id": "xrs-86",
    "text": "Staff and students can use the swimming pool free of charge on Sundays.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-86.wav"
   },
   {
    "id": "xrs-87",
    "text": "Oral presentations will be assessed according to content, clarity and delivery.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-87.wav"
   },
   {
    "id": "xrs-88",
    "text": "The planning committee is considering a proposal to widen the main road.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-88.wav"
   },
   {
    "id": "xrs-89",
    "text": "Poor air quality is linked to a range of respiratory diseases.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-89.wav"
   },
   {
    "id": "xrs-90",
    "text": "A detailed map of the campus is available on the university website.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-90.wav"
   },
   {
    "id": "xrs-91",
    "text": "The visiting speaker will talk about the future of artificial intelligence.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-91.wav"
   },
   {
    "id": "xrs-92",
    "text": "It is important to cite every source that you use in your assignment.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-92.wav"
   },
   {
    "id": "xrs-93",
    "text": "Many teenagers spend more than four hours a day on their phones.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-93.wav"
   },
   {
    "id": "xrs-94",
    "text": "The ceremony will be held in the main auditorium at ten in the morning.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-94.wav"
   },
   {
    "id": "xrs-95",
    "text": "The introduction of a new tax caused strong protests in the capital.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-95.wav"
   },
   {
    "id": "xrs-96",
    "text": "The school offers a wide variety of after class activities for young learners.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-96.wav"
   },
   {
    "id": "xrs-97",
    "text": "Students can access their grades through a secure online account.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-97.wav"
   },
   {
    "id": "xrs-98",
    "text": "Engineers tested the new material under extreme heat and pressure.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-98.wav"
   },
   {
    "id": "xrs-99",
    "text": "Birds migrate thousands of kilometres each year to find food and a warmer climate.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-99.wav"
   },
   {
    "id": "xrs-100",
    "text": "The final chapter summarises the main conclusions of the research.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-100.wav"
   },
   {
    "id": "xrs-101",
    "text": "During the winter holidays, the dormitories remain open for international students.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-101.wav"
   },
   {
    "id": "xrs-102",
    "text": "The charity raised enough money to build three schools in remote villages.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-102.wav"
   },
   {
    "id": "xrs-103",
    "text": "The deadline for the group project is the fifteenth of October.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-103.wav"
   },
   {
    "id": "xrs-104",
    "text": "Many historians consider the invention of writing to be a turning point in human history.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-104.wav"
   },
   {
    "id": "xrs-105",
    "text": "Employees are entitled to four weeks of paid holiday each year.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-105.wav"
   },
   {
    "id": "xrs-106",
    "text": "The researchers found no evidence that the drug caused any serious side effects.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-106.wav"
   },
   {
    "id": "xrs-107",
    "text": "Cultural differences can sometimes lead to misunderstandings between colleagues.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-107.wav"
   },
   {
    "id": "xrs-108",
    "text": "The university has signed an agreement with a technology company to share research facilities.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-108.wav"
   },
   {
    "id": "xrs-109",
    "text": "Please remember that mobile phones must be silent during lectures.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-109.wav"
   },
   {
    "id": "xrs-110",
    "text": "This course will help you develop the skills required for academic research.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-110.wav"
   },
   {
    "id": "xrs-111",
    "text": "It took archaeologists more than ten years to excavate the ancient city.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-111.wav"
   },
   {
    "id": "xrs-112",
    "text": "Good posture and regular breaks can prevent back pain for people who sit all day.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-112.wav"
   },
   {
    "id": "xrs-113",
    "text": "A large number of students are concerned about the rising cost of textbooks.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-113.wav"
   },
   {
    "id": "xrs-114",
    "text": "The mayor announced that the new park would open before the end of summer.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-114.wav"
   },
   {
    "id": "xrs-115",
    "text": "Students from several faculties will take part in the environmental project.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-115.wav"
   },
   {
    "id": "xrs-116",
    "text": "Supermarkets are trying to reduce food waste by selling imperfect vegetables at lower prices.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-116.wav"
   },
   {
    "id": "xrs-117",
    "text": "The first lecture of the term will be delivered by the Vice Chancellor.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-117.wav"
   },
   {
    "id": "xrs-118",
    "text": "There has been a significant increase in the number of international students this year.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-118.wav"
   },
   {
    "id": "xrs-119",
    "text": "Our research indicates that children learn languages more easily than adults.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-119.wav"
   },
   {
    "id": "xrs-120",
    "text": "Please wait outside the examination room until you are asked to enter.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-120.wav"
   },
   {
    "id": "xrs-121",
    "text": "The government should provide more support for people who are looking for work.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-121.wav"
   },
   {
    "id": "xrs-122",
    "text": "The library has extended its opening hours during the examination period.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-122.wav"
   },
   {
    "id": "xrs-123",
    "text": "Weather forecasters predict that the storm will reach the coast by midnight.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-123.wav"
   },
   {
    "id": "xrs-124",
    "text": "Sleep deprivation can have serious consequences for memory and decision making.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-124.wav"
   },
   {
    "id": "xrs-125",
    "text": "You will find the reading list on the course website.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-125.wav"
   },
   {
    "id": "xrs-126",
    "text": "The panel discussed how social media influences political campaigns.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-126.wav"
   },
   {
    "id": "xrs-127",
    "text": "Ocean pollution is a global problem that requires international cooperation.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-127.wav"
   },
   {
    "id": "xrs-128",
    "text": "The department has received funding to build a new research laboratory.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-128.wav"
   },
   {
    "id": "xrs-129",
    "text": "Almost all participants completed the training programme within six weeks.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-129.wav"
   },
   {
    "id": "xrs-130",
    "text": "A small number of students failed to submit their assignments on time.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-130.wav"
   },
   {
    "id": "xrs-131",
    "text": "The exhibition will travel to five different cities over the next two years.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-131.wav"
   },
   {
    "id": "xrs-132",
    "text": "Most of the earliest cities developed along major rivers where water was plentiful.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-132.wav"
   },
   {
    "id": "xrs-133",
    "text": "Applicants should attach a copy of their academic transcripts to the form.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-133.wav"
   },
   {
    "id": "xrs-134",
    "text": "Several members of the audience asked questions at the end of the presentation.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-134.wav"
   },
   {
    "id": "xrs-135",
    "text": "The new curriculum places greater emphasis on practical skills and teamwork.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-135.wav"
   },
   {
    "id": "xrs-136",
    "text": "Please be aware that the cafeteria will close early on Friday.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-136.wav"
   },
   {
    "id": "xrs-137",
    "text": "Increasing numbers of people are choosing to work as freelancers.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-137.wav"
   },
   {
    "id": "xrs-138",
    "text": "The professor was widely respected for her contribution to the field of linguistics.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-138.wav"
   },
   {
    "id": "xrs-139",
    "text": "Poverty remains a major obstacle to education in many developing countries.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-139.wav"
   },
   {
    "id": "xrs-140",
    "text": "The campus shuttle runs every fifteen minutes between the station and the dormitories.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-140.wav"
   },
   {
    "id": "xrs-141",
    "text": "Reliable evidence is necessary before any conclusions can be drawn from the data.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-141.wav"
   },
   {
    "id": "xrs-142",
    "text": "Astronomers observed a bright comet moving across the northern sky last night.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-142.wav"
   },
   {
    "id": "xrs-143",
    "text": "The workshop on interview skills will be conducted by a professional recruiter.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-143.wav"
   },
   {
    "id": "xrs-144",
    "text": "Many traditional crafts are disappearing as younger people move to the cities.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-144.wav"
   },
   {
    "id": "xrs-145",
    "text": "The clinic provides free health checks for new students during the first week.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-145.wav"
   },
   {
    "id": "xrs-146",
    "text": "The lecturer asked us to compare the two theories in our next assignment.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-146.wav"
   },
   {
    "id": "xrs-147",
    "text": "A balanced approach to economic development must also protect the natural environment.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-147.wav"
   },
   {
    "id": "xrs-148",
    "text": "Please inform the office if your contact details change during the semester.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-148.wav"
   },
   {
    "id": "xrs-149",
    "text": "Their findings were presented at a major conference in Singapore last June.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-149.wav"
   },
   {
    "id": "xrs-150",
    "text": "Some universities allow students to design their own degree programmes.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-150.wav"
   },
   {
    "id": "xrs-151",
    "text": "The decline in bird numbers has been linked to the use of chemical pesticides.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-151.wav"
   },
   {
    "id": "xrs-152",
    "text": "The tutor suggested that I revise my introduction and strengthen my conclusion.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-152.wav"
   },
   {
    "id": "xrs-153",
    "text": "Extra chairs will be placed in the corridor for the guest lecture.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-153.wav"
   },
   {
    "id": "xrs-154",
    "text": "The population of the town increased steadily throughout the twentieth century.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-154.wav"
   },
   {
    "id": "xrs-155",
    "text": "Companies that invest in staff training usually experience lower turnover.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-155.wav"
   },
   {
    "id": "xrs-156",
    "text": "Doctors recommend that adults take at least thirty minutes of exercise every day.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-156.wav"
   },
   {
    "id": "xrs-157",
    "text": "The campus bookshop will be moved to the ground floor of the student centre.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-157.wav"
   },
   {
    "id": "xrs-158",
    "text": "All applicants will receive a reply within two weeks of the closing date.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-158.wav"
   },
   {
    "id": "xrs-159",
    "text": "Studies show that students who eat breakfast perform better in morning classes.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-159.wav"
   },
   {
    "id": "xrs-160",
    "text": "Local residents were invited to give their opinions on the proposed development.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-160.wav"
   },
   {
    "id": "xrs-161",
    "text": "Without sufficient funding, many promising scientific projects cannot be completed.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-161.wav"
   },
   {
    "id": "xrs-162",
    "text": "The seminar room has been booked for the entire afternoon.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrs-162.wav"
   },
   {
    "id": "xrs-163",
    "text": "This semester, I am studying marketing, statistics and business law.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrs-163.wav"
   },
   {
    "id": "xrs-164",
    "text": "The explorer crossed the desert with only a small group of camels.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrs-164.wav"
   },
   {
    "id": "xrs-165",
    "text": "Governments around the world are searching for ways to reduce plastic waste.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrs-165.wav"
   },
   {
    "id": "xrs-166",
    "text": "The conference proceedings will be published in a special edition of the journal.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrs-166.wav"
   },
   {
    "id": "xrs-167",
    "text": "Tickets for the graduation ceremony are limited to two per student.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrs-167.wav"
   },
   {
    "id": "xrs-168",
    "text": "Researchers are still debating the exact causes of the extinction.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrs-168.wav"
   },
   {
    "id": "xrs-169",
    "text": "The lecture was recorded so that absent students could watch it later.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrs-169.wav"
   },
   {
    "id": "xrs-170",
    "text": "Strong leadership is vital when an organisation faces a major crisis.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrs-170.wav"
   }
  ],
  "write_from_dictation": [
@@ -1757,802 +1927,962 @@
   {
    "id": "xwfd-1",
    "text": "The final exam will be held on Tuesday in the main hall.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-1.wav"
   },
   {
    "id": "xwfd-2",
    "text": "Professor Anderson will give a guest lecture on the first of March.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-2.wav"
   },
   {
    "id": "xwfd-3",
    "text": "Students should collect their certificates from the registry office.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-3.wav"
   },
   {
    "id": "xwfd-4",
    "text": "The conference on renewable energy begins on Monday morning in Sydney.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-4.wav"
   },
   {
    "id": "xwfd-5",
    "text": "Many countries are investing heavily in public transport systems.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-5.wav"
   },
   {
    "id": "xwfd-6",
    "text": "Our next tutorial is scheduled for Thursday afternoon at two o'clock.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-6.wav"
   },
   {
    "id": "xwfd-7",
    "text": "The report was submitted to the committee in late November.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-7.wav"
   },
   {
    "id": "xwfd-8",
    "text": "Farmers in the region depend on seasonal rainfall to grow their crops.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-8.wav"
   },
   {
    "id": "xwfd-9",
    "text": "The archaeologists uncovered several ancient tools near the riverbank.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-9.wav"
   },
   {
    "id": "xwfd-10",
    "text": "Registration for the winter semester opens on the twelfth of July.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-10.wav"
   },
   {
    "id": "xwfd-11",
    "text": "Doctor Patel explained how vaccines protect communities from infectious diseases.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-11.wav"
   },
   {
    "id": "xwfd-12",
    "text": "Students can borrow laptops from the library for up to three days.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-12.wav"
   },
   {
    "id": "xwfd-13",
    "text": "The mayor of Melbourne opened the new science museum in August.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-13.wav"
   },
   {
    "id": "xwfd-14",
    "text": "Many young people find it difficult to buy their first home.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-14.wav"
   },
   {
    "id": "xwfd-15",
    "text": "Careful planning is necessary before starting a large research project.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-15.wav"
   },
   {
    "id": "xwfd-16",
    "text": "The university offers scholarships to talented athletes and musicians.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-16.wav"
   },
   {
    "id": "xwfd-17",
    "text": "Please hand in your application forms by Friday the ninth of May.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-17.wav"
   },
   {
    "id": "xwfd-18",
    "text": "Modern hospitals rely on advanced equipment to diagnose illnesses quickly.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-18.wav"
   },
   {
    "id": "xwfd-19",
    "text": "The two companies agreed to merge after months of negotiations.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-19.wav"
   },
   {
    "id": "xwfd-20",
    "text": "Several bridges were damaged by the floods in early February.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-20.wav"
   },
   {
    "id": "xwfd-21",
    "text": "The tutor returned the marked essays to students on Wednesday.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-21.wav"
   },
   {
    "id": "xwfd-22",
    "text": "Birds, insects and mammals all play a role in spreading seeds.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-22.wav"
   },
   {
    "id": "xwfd-23",
    "text": "Global temperatures have risen steadily since the beginning of the industrial age.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-23.wav"
   },
   {
    "id": "xwfd-24",
    "text": "The department will welcome fifty new postgraduate students in October.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-24.wav"
   },
   {
    "id": "xwfd-25",
    "text": "Ms Roberts teaches environmental science and geography at the local college.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-25.wav"
   },
   {
    "id": "xwfd-26",
    "text": "Population growth places enormous pressure on food supplies and housing.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-26.wav"
   },
   {
    "id": "xwfd-27",
    "text": "Researchers measured the height of the glaciers using satellite images.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-27.wav"
   },
   {
    "id": "xwfd-28",
    "text": "The orientation program for international students takes place in the last week of January.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-28.wav"
   },
   {
    "id": "xwfd-29",
    "text": "Many universities now provide free counselling services for students.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-29.wav"
   },
   {
    "id": "xwfd-30",
    "text": "The new regulations will be introduced at the start of April.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-30.wav"
   },
   {
    "id": "xwfd-31",
    "text": "Healthy relationships with teachers can improve a child's motivation to learn.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-31.wav"
   },
   {
    "id": "xwfd-32",
    "text": "The museum is closed on Mondays and public holidays.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-32.wav"
   },
   {
    "id": "xwfd-33",
    "text": "Tourists are advised to carry plenty of water when visiting the desert.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-33.wav"
   },
   {
    "id": "xwfd-34",
    "text": "Studies show that exercise improves memory in people of all ages.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-34.wav"
   },
   {
    "id": "xwfd-35",
    "text": "A famous architect designed the library in the centre of Brisbane.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-35.wav"
   },
   {
    "id": "xwfd-36",
    "text": "Anyone who plans to travel during the holidays should book tickets early.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-36.wav"
   },
   {
    "id": "xwfd-37",
    "text": "The research team collected samples from forty different lakes.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-37.wav"
   },
   {
    "id": "xwfd-38",
    "text": "Our lecturer, Mr Thompson, will be away until the end of September.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-38.wav"
   },
   {
    "id": "xwfd-39",
    "text": "The telescope allows astronomers to observe galaxies billions of years old.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-39.wav"
   },
   {
    "id": "xwfd-40",
    "text": "Employers expect graduates to communicate clearly and work well in teams.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-40.wav"
   },
   {
    "id": "xwfd-41",
    "text": "Plastic bottles can be recycled into clothing, furniture and carpets.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-41.wav"
   },
   {
    "id": "xwfd-42",
    "text": "The seminar about marine biology was postponed until the following Tuesday.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-42.wav"
   },
   {
    "id": "xwfd-43",
    "text": "Several students volunteered to organise the charity event in December.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-43.wav"
   },
   {
    "id": "xwfd-44",
    "text": "Reliable internet access is essential for students who study from home.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-44.wav"
   },
   {
    "id": "xwfd-45",
    "text": "Electric cars produce fewer emissions than vehicles that burn petrol.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-45.wav"
   },
   {
    "id": "xwfd-46",
    "text": "The annual budget was approved by the board on the third of June.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-46.wav"
   },
   {
    "id": "xwfd-47",
    "text": "Customers can return unwanted goods within thirty days of purchase.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-47.wav"
   },
   {
    "id": "xwfd-48",
    "text": "The architecture course includes visits to historic buildings across the country.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-48.wav"
   },
   {
    "id": "xwfd-49",
    "text": "The accountant checked the financial records before the end of the year.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-49.wav"
   },
   {
    "id": "xwfd-50",
    "text": "Wolves were reintroduced to the park in the nineteen nineties.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-50.wav"
   },
   {
    "id": "xwfd-51",
    "text": "Please check your timetable for changes before attending classes on Monday.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-51.wav"
   },
   {
    "id": "xwfd-52",
    "text": "Some animals hibernate during the coldest months of the year.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-52.wav"
   },
   {
    "id": "xwfd-53",
    "text": "The workshop will teach participants how to prepare effective presentations.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-53.wav"
   },
   {
    "id": "xwfd-54",
    "text": "Local councils are responsible for collecting rubbish and maintaining roads.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-54.wav"
   },
   {
    "id": "xwfd-55",
    "text": "Mount Everest is the highest mountain in the world.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-55.wav"
   },
   {
    "id": "xwfd-56",
    "text": "The student newspaper is published every second Friday during semester.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-56.wav"
   },
   {
    "id": "xwfd-57",
    "text": "Scientists warn that coral reefs may disappear within the next fifty years.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-57.wav"
   },
   {
    "id": "xwfd-58",
    "text": "The annual graduation ceremony takes place in the town hall each April.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-58.wav"
   },
   {
    "id": "xwfd-59",
    "text": "Language barriers can create serious problems for patients in hospitals.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-59.wav"
   },
   {
    "id": "xwfd-60",
    "text": "Participants received a small payment for taking part in the experiment.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-60.wav"
   },
   {
    "id": "xwfd-61",
    "text": "Dr Nguyen will supervise the thesis projects of six students this year.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-61.wav"
   },
   {
    "id": "xwfd-62",
    "text": "The company plans to hire two hundred workers by the end of the summer.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-62.wav"
   },
   {
    "id": "xwfd-63",
    "text": "Heavy snow forced the airport to cancel dozens of flights on Saturday.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-63.wav"
   },
   {
    "id": "xwfd-64",
    "text": "Education gives people the knowledge and confidence to improve their lives.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-64.wav"
   },
   {
    "id": "xwfd-65",
    "text": "A balanced diet and regular sleep help students to stay focused.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-65.wav"
   },
   {
    "id": "xwfd-66",
    "text": "The students prepared posters to present their findings at the exhibition.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-66.wav"
   },
   {
    "id": "xwfd-67",
    "text": "The city of Kathmandu is surrounded by green hills and ancient temples.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-67.wav"
   },
   {
    "id": "xwfd-68",
    "text": "Several researchers disagreed with the conclusions presented in the article.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-68.wav"
   },
   {
    "id": "xwfd-69",
    "text": "Applications for student accommodation must be completed before the fifteenth of January.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-69.wav"
   },
   {
    "id": "xwfd-70",
    "text": "Companies are using robots to perform dangerous and repetitive tasks.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-70.wav"
   },
   {
    "id": "xwfd-71",
    "text": "The professor suggested several books for further reading on economic theory.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-71.wav"
   },
   {
    "id": "xwfd-72",
    "text": "Local farmers sell fresh fruit and vegetables at the market every Sunday.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-72.wav"
   },
   {
    "id": "xwfd-73",
    "text": "Traditional festivals help communities to preserve their cultural identity.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-73.wav"
   },
   {
    "id": "xwfd-74",
    "text": "The guest speaker discussed the challenges facing small businesses in rural areas.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-74.wav"
   },
   {
    "id": "xwfd-75",
    "text": "The department has purchased new microscopes for undergraduate laboratories.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-75.wav"
   },
   {
    "id": "xwfd-76",
    "text": "Many islands in the Pacific are threatened by rising sea levels.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-76.wav"
   },
   {
    "id": "xwfd-77",
    "text": "Please attach your references to the last page of the document.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-77.wav"
   },
   {
    "id": "xwfd-78",
    "text": "The orchestra rehearses in the school hall on Wednesday evenings.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-78.wav"
   },
   {
    "id": "xwfd-79",
    "text": "Technology companies are competing to develop faster and smaller computer chips.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-79.wav"
   },
   {
    "id": "xwfd-80",
    "text": "Housing costs in major cities have increased dramatically over the past decade.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-80.wav"
   },
   {
    "id": "xwfd-81",
    "text": "The students discussed the causes and effects of air pollution in groups.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-81.wav"
   },
   {
    "id": "xwfd-82",
    "text": "The new bus route will connect the airport with the city centre.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-82.wav"
   },
   {
    "id": "xwfd-83",
    "text": "Historians have studied thousands of letters written during the war.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-83.wav"
   },
   {
    "id": "xwfd-84",
    "text": "Free English classes are offered to new migrants every Thursday evening.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-84.wav"
   },
   {
    "id": "xwfd-85",
    "text": "Several factors affect how quickly a person can learn a new language.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-85.wav"
   },
   {
    "id": "xwfd-86",
    "text": "The results of the survey will be announced at the end of the month.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-86.wav"
   },
   {
    "id": "xwfd-87",
    "text": "Mr Williams was appointed head of the school in September.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-87.wav"
   },
   {
    "id": "xwfd-88",
    "text": "Exercise, sleep and nutrition are the foundations of good health.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-88.wav"
   },
   {
    "id": "xwfd-89",
    "text": "Students who struggle with mathematics can attend extra sessions on Fridays.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-89.wav"
   },
   {
    "id": "xwfd-90",
    "text": "Large companies often have departments dedicated to research and development.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-90.wav"
   },
   {
    "id": "xwfd-91",
    "text": "The documentary explores how climate change is affecting farmers in Africa.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-91.wav"
   },
   {
    "id": "xwfd-92",
    "text": "Please contact the finance office if you have difficulty paying your fees.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-92.wav"
   },
   {
    "id": "xwfd-93",
    "text": "The botanic garden contains plants from more than fifty countries.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-93.wav"
   },
   {
    "id": "xwfd-94",
    "text": "Journalists must check their facts carefully before publishing a story.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-94.wav"
   },
   {
    "id": "xwfd-95",
    "text": "The committee will meet again on the twentieth of October.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-95.wav"
   },
   {
    "id": "xwfd-96",
    "text": "Healthy forests absorb large quantities of carbon dioxide from the atmosphere.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-96.wav"
   },
   {
    "id": "xwfd-97",
    "text": "Several well known authors will speak at the literature festival in May.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-97.wav"
   },
   {
    "id": "xwfd-98",
    "text": "Children learn best when lessons are interesting and relevant to their lives.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-98.wav"
   },
   {
    "id": "xwfd-99",
    "text": "Chemical reactions often release heat, light or gas.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-99.wav"
   },
   {
    "id": "xwfd-100",
    "text": "The new library extension includes quiet study areas and group rooms.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-100.wav"
   },
   {
    "id": "xwfd-101",
    "text": "Anna and David will present their project to the class on Monday.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-101.wav"
   },
   {
    "id": "xwfd-102",
    "text": "Satellite images revealed that large areas of forest had been cleared.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-102.wav"
   },
   {
    "id": "xwfd-103",
    "text": "Our professor encouraged us to challenge ideas rather than simply accept them.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-103.wav"
   },
   {
    "id": "xwfd-104",
    "text": "The college offers courses in nursing, engineering and business management.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-104.wav"
   },
   {
    "id": "xwfd-105",
    "text": "Increased exports helped the economy recover during the second half of the year.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-105.wav"
   },
   {
    "id": "xwfd-106",
    "text": "Regular maintenance can extend the life of machines and vehicles.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-106.wav"
   },
   {
    "id": "xwfd-107",
    "text": "The deadline for submitting abstracts is the thirtieth of April.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-107.wav"
   },
   {
    "id": "xwfd-108",
    "text": "Wind and solar power will supply more of our electricity soon.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-108.wav"
   },
   {
    "id": "xwfd-109",
    "text": "Researchers at the university are investigating new treatments for diabetes.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-109.wav"
   },
   {
    "id": "xwfd-110",
    "text": "Public parks provide space for exercise, relaxation and community events.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-110.wav"
   },
   {
    "id": "xwfd-111",
    "text": "The visiting students will arrive in Auckland on the fourth of February.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-111.wav"
   },
   {
    "id": "xwfd-112",
    "text": "The rainforest is home to millions of insects, birds and mammals.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-112.wav"
   },
   {
    "id": "xwfd-113",
    "text": "Good managers recognise the strengths of each member of their teams.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-113.wav"
   },
   {
    "id": "xwfd-114",
    "text": "Please read the instructions carefully before you begin the practical test.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-114.wav"
   },
   {
    "id": "xwfd-115",
    "text": "The railway line was built to carry coal from the mountains to the coast.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-115.wav"
   },
   {
    "id": "xwfd-116",
    "text": "Some experts predict that robots will replace many factory jobs.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-116.wav"
   },
   {
    "id": "xwfd-117",
    "text": "Several theories have been proposed to explain the disappearance of the dinosaurs.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-117.wav"
   },
   {
    "id": "xwfd-118",
    "text": "Students are reminded that the cafeteria closes at three on Fridays.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-118.wav"
   },
   {
    "id": "xwfd-119",
    "text": "The lecturer showed diagrams that illustrated the structure of the cell.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-119.wav"
   },
   {
    "id": "xwfd-120",
    "text": "Our school organises a science fair every year in November.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-120.wav"
   },
   {
    "id": "xwfd-121",
    "text": "The government introduced a law to protect endangered species.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-121.wav"
   },
   {
    "id": "xwfd-122",
    "text": "The flight from Kathmandu to Delhi takes about ninety minutes.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-122.wav"
   },
   {
    "id": "xwfd-123",
    "text": "Careful editing can greatly improve the quality of an essay.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-123.wav"
   },
   {
    "id": "xwfd-124",
    "text": "The team tested their prototype in several different weather conditions.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-124.wav"
   },
   {
    "id": "xwfd-125",
    "text": "Mr and Mrs Sharma donated books to the village library.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-125.wav"
   },
   {
    "id": "xwfd-126",
    "text": "Housing prices are likely to increase again if interest rates remain low.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-126.wav"
   },
   {
    "id": "xwfd-127",
    "text": "The summer course begins on the first Monday of June.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-127.wav"
   },
   {
    "id": "xwfd-128",
    "text": "Online shopping has changed the way people buy clothes and electronics.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-128.wav"
   },
   {
    "id": "xwfd-129",
    "text": "Water shortages are affecting millions of people across the continent.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-129.wav"
   },
   {
    "id": "xwfd-130",
    "text": "Many graduates move abroad to find better employment opportunities.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-130.wav"
   },
   {
    "id": "xwfd-131",
    "text": "The speaker emphasised that cooperation is necessary to solve environmental problems.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-131.wav"
   },
   {
    "id": "xwfd-132",
    "text": "Several departments will share the new building beginning in the spring.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-132.wav"
   },
   {
    "id": "xwfd-133",
    "text": "Ancient Egyptians built pyramids as tombs for their pharaohs.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-133.wav"
   },
   {
    "id": "xwfd-134",
    "text": "The student council meets every second Wednesday in the common room.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-134.wav"
   },
   {
    "id": "xwfd-135",
    "text": "Medical students gain practical experience by working in hospitals and clinics.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-135.wav"
   },
   {
    "id": "xwfd-136",
    "text": "Please complete all sections of the form using black ink.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-136.wav"
   },
   {
    "id": "xwfd-137",
    "text": "The company announced record profits in the third quarter of the year.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-137.wav"
   },
   {
    "id": "xwfd-138",
    "text": "Teachers play a major role in shaping the attitudes of young people.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-138.wav"
   },
   {
    "id": "xwfd-139",
    "text": "The results confirm that regular exercise reduces the risk of heart disease.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-139.wav"
   },
   {
    "id": "xwfd-140",
    "text": "Our guide led the group through narrow streets to the old market.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-140.wav"
   },
   {
    "id": "xwfd-141",
    "text": "The seminar on ethics and technology will be held on the second of December.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-141.wav"
   },
   {
    "id": "xwfd-142",
    "text": "Researchers discovered that dolphins can recognise their own reflections.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-142.wav"
   },
   {
    "id": "xwfd-143",
    "text": "Photocopiers and printers are located on the first floor of the library.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-143.wav"
   },
   {
    "id": "xwfd-144",
    "text": "Several universities in Canada offer degrees in environmental engineering.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-144.wav"
   },
   {
    "id": "xwfd-145",
    "text": "Many cities have introduced bicycle sharing schemes to reduce traffic.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-145.wav"
   },
   {
    "id": "xwfd-146",
    "text": "The class visited a factory to observe how cars are assembled.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-146.wav"
   },
   {
    "id": "xwfd-147",
    "text": "Professor Miller retired in July after forty years of teaching.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-147.wav"
   },
   {
    "id": "xwfd-148",
    "text": "The government has promised to build more schools in rural districts.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-148.wav"
   },
   {
    "id": "xwfd-149",
    "text": "Unemployment fell slightly in the last three months of the year.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-149.wav"
   },
   {
    "id": "xwfd-150",
    "text": "The lecture notes are available on the university website after each class.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-150.wav"
   },
   {
    "id": "xwfd-151",
    "text": "Stronger regulations are needed to protect rivers from industrial waste.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-151.wav"
   },
   {
    "id": "xwfd-152",
    "text": "The trip to the national park has been postponed until next Saturday.",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xwfd-152.wav"
   },
   {
    "id": "xwfd-153",
    "text": "Teenagers need around nine hours of sleep to stay healthy and alert.",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xwfd-153.wav"
   },
   {
    "id": "xwfd-154",
    "text": "The researcher presented her results to an audience of two hundred people.",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xwfd-154.wav"
   },
   {
    "id": "xwfd-155",
    "text": "Several volunteers repaired the footpaths damaged by the storm.",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xwfd-155.wav"
   },
   {
    "id": "xwfd-156",
    "text": "Farmers are using satellite data to decide when to plant and harvest.",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xwfd-156.wav"
   },
   {
    "id": "xwfd-157",
    "text": "Visitors to the gallery are not allowed to take photographs.",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xwfd-157.wav"
   },
   {
    "id": "xwfd-158",
    "text": "The workshop leader gave each participant a folder of useful materials.",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xwfd-158.wav"
   },
   {
    "id": "xwfd-159",
    "text": "Many people enjoy hiking in the mountains during the autumn months.",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xwfd-159.wav"
   },
   {
    "id": "xwfd-160",
    "text": "The assignment is worth thirty percent of your final grade.",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xwfd-160.wav"
   }
  ],
  "answer_short_question": [
@@ -2843,7 +3173,8 @@
     "an author",
     "a writer"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-1.wav"
   },
   {
    "id": "xasq-2",
@@ -2851,7 +3182,8 @@
    "answers": [
     "mercury"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-2.wav"
   },
   {
    "id": "xasq-3",
@@ -2861,7 +3193,8 @@
     "whale",
     "the blue whale"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-3.wav"
   },
   {
    "id": "xasq-4",
@@ -2870,7 +3203,8 @@
     "seven",
     "7"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-4.wav"
   },
   {
    "id": "xasq-5",
@@ -2878,7 +3212,8 @@
    "answers": [
     "biology"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-5.wav"
   },
   {
    "id": "xasq-6",
@@ -2887,7 +3222,8 @@
     "sheep",
     "a sheep"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-6.wav"
   },
   {
    "id": "xasq-7",
@@ -2896,7 +3232,8 @@
     "pilot",
     "a pilot"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-7.wav"
   },
   {
    "id": "xasq-8",
@@ -2905,7 +3242,8 @@
     "cheap",
     "inexpensive"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-8.wav"
   },
   {
    "id": "xasq-9",
@@ -2914,7 +3252,8 @@
     "rain",
     "rainfall"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-9.wav"
   },
   {
    "id": "xasq-10",
@@ -2922,7 +3261,8 @@
    "answers": [
     "august"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-10.wav"
   },
   {
    "id": "xasq-11",
@@ -2930,7 +3270,8 @@
    "answers": [
     "tokyo"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-11.wav"
   },
   {
    "id": "xasq-12",
@@ -2938,7 +3279,8 @@
    "answers": [
     "mercury"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-12.wav"
   },
   {
    "id": "xasq-13",
@@ -2949,7 +3291,8 @@
     "a hairdresser",
     "a barber"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-13.wav"
   },
   {
    "id": "xasq-14",
@@ -2958,7 +3301,8 @@
     "twelve",
     "12"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-14.wav"
   },
   {
    "id": "xasq-15",
@@ -2967,7 +3311,8 @@
     "puppy",
     "a puppy"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-15.wav"
   },
   {
    "id": "xasq-16",
@@ -2977,7 +3322,8 @@
     "ears",
     "the ear"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-16.wav"
   },
   {
    "id": "xasq-17",
@@ -2985,7 +3331,8 @@
    "answers": [
     "hail"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-17.wav"
   },
   {
    "id": "xasq-18",
@@ -2994,7 +3341,8 @@
     "sun",
     "the sun"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-18.wav"
   },
   {
    "id": "xasq-19",
@@ -3002,7 +3350,8 @@
    "answers": [
     "oxygen"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-19.wav"
   },
   {
    "id": "xasq-20",
@@ -3011,7 +3360,8 @@
     "astronomer",
     "an astronomer"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-20.wav"
   },
   {
    "id": "xasq-21",
@@ -3022,7 +3372,8 @@
     "the sea",
     "ocean"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-21.wav"
   },
   {
    "id": "xasq-22",
@@ -3030,7 +3381,8 @@
    "answers": [
     "children"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-22.wav"
   },
   {
    "id": "xasq-23",
@@ -3040,7 +3392,8 @@
     "the piano",
     "a piano"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-23.wav"
   },
   {
    "id": "xasq-24",
@@ -3049,7 +3402,8 @@
     "circumference",
     "perimeter"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-24.wav"
   },
   {
    "id": "xasq-25",
@@ -3057,7 +3411,8 @@
    "answers": [
     "summer"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-25.wav"
   },
   {
    "id": "xasq-26",
@@ -3066,7 +3421,8 @@
     "farmer",
     "a farmer"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-26.wav"
   },
   {
    "id": "xasq-27",
@@ -3074,7 +3430,8 @@
    "answers": [
     "went"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-27.wav"
   },
   {
    "id": "xasq-28",
@@ -3083,7 +3440,8 @@
     "dictionary",
     "a dictionary"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-28.wav"
   },
   {
    "id": "xasq-29",
@@ -3092,7 +3450,8 @@
     "eight",
     "8"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-29.wav"
   },
   {
    "id": "xasq-30",
@@ -3100,7 +3459,8 @@
    "answers": [
     "h2o"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-30.wav"
   },
   {
    "id": "xasq-31",
@@ -3108,7 +3468,8 @@
    "answers": [
     "africa"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-31.wav"
   },
   {
    "id": "xasq-32",
@@ -3116,7 +3477,8 @@
    "answers": [
     "breakfast"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-32.wav"
   },
   {
    "id": "xasq-33",
@@ -3125,7 +3487,8 @@
     "kitchen",
     "the kitchen"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-33.wav"
   },
   {
    "id": "xasq-34",
@@ -3135,7 +3498,8 @@
     "the lion",
     "a lion"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-34.wav"
   },
   {
    "id": "xasq-35",
@@ -3144,7 +3508,8 @@
     "mechanic",
     "a mechanic"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-35.wav"
   },
   {
    "id": "xasq-36",
@@ -3153,7 +3518,8 @@
     "scissors",
     "a pair of scissors"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-36.wav"
   },
   {
    "id": "xasq-37",
@@ -3163,7 +3529,8 @@
     "refuse",
     "decline"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-37.wav"
   },
   {
    "id": "xasq-38",
@@ -3172,7 +3539,8 @@
     "twenty four",
     "24"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-38.wav"
   },
   {
    "id": "xasq-39",
@@ -3181,7 +3549,8 @@
     "ocean",
     "sea"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-39.wav"
   },
   {
    "id": "xasq-40",
@@ -3189,7 +3558,8 @@
    "answers": [
     "south"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-40.wav"
   },
   {
    "id": "xasq-41",
@@ -3199,7 +3569,8 @@
     "veterinarian",
     "a vet"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-41.wav"
   },
   {
    "id": "xasq-42",
@@ -3208,7 +3579,8 @@
     "kitten",
     "a kitten"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-42.wav"
   },
   {
    "id": "xasq-43",
@@ -3217,7 +3589,8 @@
     "atmosphere",
     "the atmosphere"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-43.wav"
   },
   {
    "id": "xasq-44",
@@ -3225,7 +3598,8 @@
    "answers": [
     "taste"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-44.wav"
   },
   {
    "id": "xasq-45",
@@ -3234,7 +3608,8 @@
     "vegetarian",
     "a vegetarian"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-45.wav"
   },
   {
    "id": "xasq-46",
@@ -3243,7 +3618,8 @@
     "nile",
     "the nile"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-46.wav"
   },
   {
    "id": "xasq-47",
@@ -3254,7 +3630,8 @@
     "a pharmacy",
     "a chemist"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-47.wav"
   },
   {
    "id": "xasq-48",
@@ -3263,7 +3640,8 @@
     "four",
     "4"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-48.wav"
   },
   {
    "id": "xasq-49",
@@ -3271,7 +3649,8 @@
    "answers": [
     "portuguese"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-49.wav"
   },
   {
    "id": "xasq-50",
@@ -3282,7 +3661,8 @@
     "an exhibition",
     "a gallery"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-50.wav"
   },
   {
    "id": "xasq-51",
@@ -3292,7 +3672,8 @@
     "reduce",
     "decline"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-51.wav"
   },
   {
    "id": "xasq-52",
@@ -3303,7 +3684,8 @@
     "a lecturer",
     "a professor"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-52.wav"
   },
   {
    "id": "xasq-53",
@@ -3313,7 +3695,8 @@
     "lung",
     "the lungs"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-53.wav"
   },
   {
    "id": "xasq-54",
@@ -3322,7 +3705,8 @@
     "camera",
     "a camera"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-54.wav"
   },
   {
    "id": "xasq-55",
@@ -3331,7 +3715,8 @@
     "tax",
     "taxes"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-55.wav"
   },
   {
    "id": "xasq-56",
@@ -3340,7 +3725,8 @@
     "apple",
     "an apple"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-56.wav"
   },
   {
    "id": "xasq-57",
@@ -3349,7 +3735,8 @@
     "adjective",
     "an adjective"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-57.wav"
   },
   {
    "id": "xasq-58",
@@ -3358,7 +3745,8 @@
     "eleven",
     "11"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-58.wav"
   },
   {
    "id": "xasq-59",
@@ -3368,7 +3756,8 @@
     "dusk",
     "evening"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-59.wav"
   },
   {
    "id": "xasq-60",
@@ -3379,7 +3768,8 @@
     "a student",
     "a pupil"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-60.wav"
   },
   {
    "id": "xasq-61",
@@ -3387,7 +3777,8 @@
    "answers": [
     "egypt"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-61.wav"
   },
   {
    "id": "xasq-62",
@@ -3395,7 +3786,8 @@
    "answers": [
     "weak"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-62.wav"
   },
   {
    "id": "xasq-63",
@@ -3404,7 +3796,8 @@
     "geologist",
     "a geologist"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-63.wav"
   },
   {
    "id": "xasq-64",
@@ -3414,7 +3807,8 @@
     "100",
     "hundred"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-64.wav"
   },
   {
    "id": "xasq-65",
@@ -3423,7 +3817,8 @@
     "fleet",
     "a fleet"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-65.wav"
   },
   {
    "id": "xasq-66",
@@ -3431,7 +3826,8 @@
    "answers": [
     "evaporation"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-66.wav"
   },
   {
    "id": "xasq-67",
@@ -3440,7 +3836,8 @@
     "herbivore",
     "a herbivore"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-67.wav"
   },
   {
    "id": "xasq-68",
@@ -3449,7 +3846,8 @@
     "omnivore",
     "an omnivore"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-68.wav"
   },
   {
    "id": "xasq-69",
@@ -3459,7 +3857,8 @@
     "an airport",
     "the airport"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-69.wav"
   },
   {
    "id": "xasq-70",
@@ -3467,7 +3866,8 @@
    "answers": [
     "february"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-70.wav"
   },
   {
    "id": "xasq-71",
@@ -3475,7 +3875,8 @@
    "answers": [
     "drought"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-71.wav"
   },
   {
    "id": "xasq-72",
@@ -3485,7 +3886,8 @@
     "shopper",
     "a customer"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-72.wav"
   },
   {
    "id": "xasq-73",
@@ -3494,7 +3896,8 @@
     "microscope",
     "a microscope"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-73.wav"
   },
   {
    "id": "xasq-74",
@@ -3502,7 +3905,8 @@
    "answers": [
     "canberra"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-74.wav"
   },
   {
    "id": "xasq-75",
@@ -3510,7 +3914,8 @@
    "answers": [
     "senior"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-75.wav"
   },
   {
    "id": "xasq-76",
@@ -3519,7 +3924,8 @@
     "consonant",
     "a consonant"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-76.wav"
   },
   {
    "id": "xasq-77",
@@ -3527,7 +3933,8 @@
    "answers": [
     "ice cream"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-77.wav"
   },
   {
    "id": "xasq-78",
@@ -3535,7 +3942,8 @@
    "answers": [
     "saturn"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-78.wav"
   },
   {
    "id": "xasq-79",
@@ -3543,7 +3951,8 @@
    "answers": [
     "history"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-79.wav"
   },
   {
    "id": "xasq-80",
@@ -3552,7 +3961,8 @@
     "two",
     "2"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-80.wav"
   },
   {
    "id": "xasq-81",
@@ -3561,7 +3971,8 @@
     "island",
     "an island"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-81.wav"
   },
   {
    "id": "xasq-82",
@@ -3570,7 +3981,8 @@
     "guitarist",
     "a guitarist"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-82.wav"
   },
   {
    "id": "xasq-83",
@@ -3578,7 +3990,8 @@
    "answers": [
     "winter"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-83.wav"
   },
   {
    "id": "xasq-84",
@@ -3587,7 +4000,8 @@
     "ten",
     "10"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-84.wav"
   },
   {
    "id": "xasq-85",
@@ -3596,7 +4010,8 @@
     "botanist",
     "a botanist"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-85.wav"
   },
   {
    "id": "xasq-86",
@@ -3604,7 +4019,8 @@
    "answers": [
     "sugar"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-86.wav"
   },
   {
    "id": "xasq-87",
@@ -3613,7 +4029,8 @@
     "socks",
     "sock"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-87.wav"
   },
   {
    "id": "xasq-88",
@@ -3622,7 +4039,8 @@
     "surgeon",
     "a surgeon"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-88.wav"
   },
   {
    "id": "xasq-89",
@@ -3632,7 +4050,8 @@
     "vision",
     "eyesight"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-89.wav"
   },
   {
    "id": "xasq-90",
@@ -3642,7 +4061,8 @@
     "the himalayas",
     "himalaya"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-90.wav"
   },
   {
    "id": "xasq-91",
@@ -3651,7 +4071,8 @@
     "sixty",
     "60"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-91.wav"
   },
   {
    "id": "xasq-92",
@@ -3660,7 +4081,8 @@
     "defeat",
     "loss"
    ],
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xasq-92.wav"
   },
   {
    "id": "xasq-93",
@@ -3670,7 +4092,8 @@
     "lab",
     "a laboratory"
    ],
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xasq-93.wav"
   },
   {
    "id": "xasq-94",
@@ -3680,7 +4103,8 @@
     "schedule",
     "a timetable"
    ],
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xasq-94.wav"
   },
   {
    "id": "xasq-95",
@@ -3689,7 +4113,8 @@
     "yen",
     "the yen"
    ],
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xasq-95.wav"
   },
   {
    "id": "xasq-96",
@@ -3699,7 +4124,8 @@
     "a mammal",
     "sea mammal"
    ],
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xasq-96.wav"
   },
   {
    "id": "xasq-97",
@@ -3709,7 +4135,8 @@
     "an undergraduate",
     "student"
    ],
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xasq-97.wav"
   },
   {
    "id": "xasq-98",
@@ -3717,7 +4144,8 @@
    "answers": [
     "nitrogen"
    ],
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xasq-98.wav"
   },
   {
    "id": "xasq-99",
@@ -3725,7 +4153,8 @@
    "answers": [
     "economics"
    ],
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xasq-99.wav"
   },
   {
    "id": "xasq-100",
@@ -3735,7 +4164,8 @@
     "cyclone",
     "typhoon"
    ],
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xasq-100.wav"
   }
  ],
  "respond_to_situation": [
@@ -3862,7 +4292,8 @@
    ],
    "register": "polite, formal",
    "id": "xrts-1",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrts-1.wav"
   },
   {
    "situation": "You share a flat with two friends. The washing-up has been left in the sink for several days and nobody seems to take responsibility. You decide to speak to your flatmates. What would you say?",
@@ -3875,7 +4306,8 @@
    ],
    "register": "informal, tactful",
    "id": "xrts-2",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrts-2.wav"
   },
   {
    "situation": "Your lecturer has returned your essay with a mark that is lower than you expected. You want to understand why. You go to her office hours. What would you say to her?",
@@ -3888,7 +4320,8 @@
    ],
    "register": "formal, respectful",
    "id": "xrts-3",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrts-3.wav"
   },
   {
    "situation": "You are at a restaurant and the waiter has brought you a pasta dish with meat, but you ordered a vegetarian meal. You are very hungry. What would you say to the waiter?",
@@ -3901,7 +4334,8 @@
    ],
    "register": "polite",
    "id": "xrts-4",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrts-4.wav"
   },
   {
    "situation": "Your friend is nervous about an important job interview tomorrow morning and asks you for advice. You want to help and encourage them. What would you say?",
@@ -3914,7 +4348,8 @@
    ],
    "register": "informal, supportive",
    "id": "xrts-5",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrts-5.wav"
   },
   {
    "situation": "You are the president of the university photography club. Attendance at weekly meetings has dropped, and you want to speak to the members at the next meeting. What would you say?",
@@ -3927,7 +4362,8 @@
    ],
    "register": "semi-formal, motivating",
    "id": "xrts-6",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrts-6.wav"
   },
   {
    "situation": "You have just started a part-time job at a cafe, and your schedule clashes with an exam next Tuesday. You decide to talk to your supervisor. What would you say?",
@@ -3940,7 +4376,8 @@
    ],
    "register": "polite, professional",
    "id": "xrts-7",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrts-7.wav"
   },
   {
    "situation": "A tourist stops you on campus and asks how to reach the main railway station. You know the way and the bus runs every ten minutes. What would you say to the tourist?",
@@ -3953,7 +4390,8 @@
    ],
    "register": "friendly, helpful",
    "id": "xrts-8",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrts-8.wav"
   },
   {
    "situation": "You ordered a textbook online two weeks ago, but it has not arrived. The website said delivery would take five days. You call customer service. What would you say?",
@@ -3966,7 +4404,8 @@
    ],
    "register": "polite, firm",
    "id": "xrts-9",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrts-9.wav"
   },
   {
    "situation": "You are leading a group project. One teammate always arrives late to meetings, and this is wasting everyone's time. You decide to speak to this teammate privately. What would you say?",
@@ -3979,7 +4418,8 @@
    ],
    "register": "tactful, firm",
    "id": "xrts-10",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrts-10.wav"
   },
   {
    "situation": "Your grandmother is visiting your city for the first time and wants to see the main attractions. You have only one free afternoon. What would you say to her about your plan?",
@@ -3992,7 +4432,8 @@
    ],
    "register": "warm, informal",
    "id": "xrts-11",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrts-11.wav"
   },
   {
    "situation": "The heating in your student dormitory has not worked for three days and the weather is freezing. You go to the accommodation office. What would you say to the officer?",
@@ -4005,7 +4446,8 @@
    ],
    "register": "formal, polite",
    "id": "xrts-12",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrts-12.wav"
   },
   {
    "situation": "You have been asked to give a short welcome speech to new students at an orientation day. You have two minutes. What would you say?",
@@ -4018,7 +4460,8 @@
    ],
    "register": "formal, friendly",
    "id": "xrts-13",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrts-13.wav"
   },
   {
    "situation": "Your classmate missed yesterday's lecture and asks to borrow your notes. You are happy to share, but you need them back before Friday's test. What would you say?",
@@ -4031,7 +4474,8 @@
    ],
    "register": "informal, friendly",
    "id": "xrts-14",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrts-14.wav"
   },
   {
    "situation": "You have booked a hotel room for a conference, but when you arrive, the receptionist says there is no record of your reservation. You have a confirmation email. What would you say?",
@@ -4044,7 +4488,8 @@
    ],
    "register": "polite, formal",
    "id": "xrts-15",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrts-15.wav"
   },
   {
    "situation": "Your supervisor has asked you to present your research findings to the department next week, but you need more time to analyse your data. What would you say to your supervisor?",
@@ -4057,7 +4502,8 @@
    ],
    "register": "formal, professional",
    "id": "xrts-16",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrts-16.wav"
   },
   {
    "situation": "You see a student in your class who looks very stressed before exams. You want to be kind and offer support. What would you say to this student?",
@@ -4070,7 +4516,8 @@
    ],
    "register": "warm, informal",
    "id": "xrts-17",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrts-17.wav"
   },
   {
    "situation": "You are in a group chat for a class trip and want to suggest a date, but the dates people proposed do not suit you. You have a family event on the first weekend of March. What would you say to the group?",
@@ -4083,7 +4530,8 @@
    ],
    "register": "informal, polite",
    "id": "xrts-18",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrts-18.wav"
   },
   {
    "situation": "The printer in the computer lab has jammed and a long queue of students is waiting. You know how to fix it. What would you say to the other students?",
@@ -4096,7 +4544,8 @@
    ],
    "register": "friendly, helpful",
    "id": "xrts-19",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrts-19.wav"
   },
   {
    "situation": "You are late for a meeting with your thesis advisor because your bus broke down. You arrive twenty minutes late. What would you say to your advisor?",
@@ -4109,7 +4558,8 @@
    ],
    "register": "formal, apologetic",
    "id": "xrts-20",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrts-20.wav"
   },
   {
    "situation": "A friend wants to quit university because the course is too difficult. You believe they can succeed with support. What would you say to your friend?",
@@ -4122,7 +4572,8 @@
    ],
    "register": "informal, supportive",
    "id": "xrts-21",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrts-21.wav"
   },
   {
    "situation": "You work at the university help desk. A student asks how to apply for a scholarship. The application closes on the thirtieth of June. What would you say to the student?",
@@ -4135,7 +4586,8 @@
    ],
    "register": "professional, helpful",
    "id": "xrts-22",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrts-22.wav"
   },
   {
    "situation": "You live in an apartment, and the neighbour's dog barks all day while they are at work. You can't concentrate on your online classes. You meet the neighbour in the corridor. What would you say?",
@@ -4148,7 +4600,8 @@
    ],
    "register": "polite, informal",
    "id": "xrts-23",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrts-23.wav"
   },
   {
    "situation": "You are on a bus and notice an elderly passenger standing while you are sitting down. What would you say to the passenger?",
@@ -4161,7 +4614,8 @@
    ],
    "register": "polite, kind",
    "id": "xrts-24",
-   "voice": "am_adam"
+   "voice": "am_adam",
+   "audio": "audio/xrts-24.wav"
   },
   {
    "situation": "Your university has asked students to give feedback about the new cafeteria. You want to speak to the cafeteria manager. What would you say?",
@@ -4174,7 +4628,8 @@
    ],
    "register": "polite, constructive",
    "id": "xrts-25",
-   "voice": "af_bella"
+   "voice": "af_bella",
+   "audio": "audio/xrts-25.wav"
   },
   {
    "situation": "You are a teaching assistant and a student asks for an extension on an assignment because of illness. You need to tell them your decision. You agree to give three extra days. What would you say?",
@@ -4187,7 +4642,8 @@
    ],
    "register": "formal, kind",
    "id": "xrts-26",
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "audio": "audio/xrts-26.wav"
   },
   {
    "situation": "You have found a wallet on the floor of the lecture hall. You hand it to the security desk. What would you say to the security officer?",
@@ -4200,7 +4656,8 @@
    ],
    "register": "polite, formal",
    "id": "xrts-27",
-   "voice": "af_sarah"
+   "voice": "af_sarah",
+   "audio": "audio/xrts-27.wav"
   },
   {
    "situation": "Your friend lent you a novel three weeks ago, but you have not finished it yet and she wants it back soon. What would you say to her?",
@@ -4213,7 +4670,8 @@
    ],
    "register": "informal, apologetic",
    "id": "xrts-28",
-   "voice": "bm_lewis"
+   "voice": "bm_lewis",
+   "audio": "audio/xrts-28.wav"
   },
   {
    "situation": "You are organising a farewell party for a classmate who is moving overseas. You want to invite your other classmates in person. What would you say?",
@@ -4226,7 +4684,8 @@
    ],
    "register": "friendly, informal",
    "id": "xrts-29",
-   "voice": "af_nicole"
+   "voice": "af_nicole",
+   "audio": "audio/xrts-29.wav"
   },
   {
    "situation": "A company has offered you an internship, but you have another offer you prefer. You need to decline politely when speaking to the manager on the phone. What would you say?",
@@ -4239,7 +4698,8 @@
    ],
    "register": "formal, polite",
    "id": "xrts-30",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "audio": "audio/xrts-30.wav"
   },
   {
    "situation": "Your public speaking class requires you to give feedback on a classmate's presentation. The classmate's content was strong, but the slides were crowded. What would you say?",
@@ -4252,7 +4712,8 @@
    ],
    "register": "constructive, friendly",
    "id": "xrts-31",
-   "voice": "am_michael"
+   "voice": "am_michael",
+   "audio": "audio/xrts-31.wav"
   },
   {
    "situation": "You are at the airport, and your flight has been delayed by four hours. You have a connecting flight that you may miss. You speak to the airline staff. What would you say?",
@@ -4265,7 +4726,8 @@
    ],
    "register": "polite, formal",
    "id": "xrts-32",
-   "voice": "bf_emma"
+   "voice": "bf_emma",
+   "audio": "audio/xrts-32.wav"
   }
  ],
  "retell_lecture": [
@@ -4350,7 +4812,8 @@
     "Literacy and spread of ideas increased",
     "Conclusion: it changed how knowledge was shared and shaped the modern world"
    ],
-   "id": "xrl-1"
+   "id": "xrl-1",
+   "audio": "audio/xrl-1.wav"
   },
   {
    "title": "Why coral reefs are dying",
@@ -4363,7 +4826,8 @@
     "Scientists grow heat-resistant corals",
     "Reducing emissions is necessary or reefs may disappear"
    ],
-   "id": "xrl-2"
+   "id": "xrl-2",
+   "audio": "audio/xrl-2.wav"
   },
   {
    "title": "The psychology of colour",
@@ -4376,7 +4840,8 @@
     "Students concentrate better in soft natural tones",
     "Designers must consider psychological and cultural meaning"
    ],
-   "id": "xrl-3"
+   "id": "xrl-3",
+   "audio": "audio/xrl-3.wav"
   },
   {
    "title": "The rise of renewable energy in Nepal",
@@ -4389,7 +4854,8 @@
     "Challenges: exporting surplus and dry-season storage; solar in remote villages",
     "Conclusion: potential regional clean energy supplier"
    ],
-   "id": "xrl-4"
+   "id": "xrl-4",
+   "audio": "audio/xrl-4.wav"
   },
   {
    "title": "How memory works",
@@ -4402,7 +4868,8 @@
     "Spaced study helps",
     "Conclusion: revisit actively and repeatedly"
    ],
-   "id": "xrl-5"
+   "id": "xrl-5",
+   "audio": "audio/xrl-5.wav"
   },
   {
    "title": "The Silk Road",
@@ -4415,7 +4882,8 @@
     "Also spread diseases such as the Black Death",
     "Decline when sea routes became cheaper"
    ],
-   "id": "xrl-6"
+   "id": "xrl-6",
+   "audio": "audio/xrl-6.wav"
   },
   {
    "title": "Microfinance and poverty",
@@ -4428,7 +4896,8 @@
     "Benefits: higher income, children in school",
     "Risks: high interest and debt; needs fair rates and education"
    ],
-   "id": "xrl-7"
+   "id": "xrl-7",
+   "audio": "audio/xrl-7.wav"
   },
   {
    "title": "The science of sleep deprivation",
@@ -4441,7 +4910,8 @@
     "Body repairs and brain clears waste during sleep",
     "Advice: regular schedule, no evening caffeine, screens off"
    ],
-   "id": "xrl-8"
+   "id": "xrl-8",
+   "audio": "audio/xrl-8.wav"
   },
   {
    "title": "Plagiarism and academic integrity",
@@ -4454,7 +4924,8 @@
     "Often unintentional because of poor note-taking",
     "Avoid by recording sources, quotation marks and referencing; it shows wide reading"
    ],
-   "id": "xrl-9"
+   "id": "xrl-9",
+   "audio": "audio/xrl-9.wav"
   },
   {
    "title": "The Great Pacific Garbage Patch",
@@ -4467,7 +4938,8 @@
     "Wildlife mistake plastic for food",
     "Prevention better than cleaning"
    ],
-   "id": "xrl-10"
+   "id": "xrl-10",
+   "audio": "audio/xrl-10.wav"
   },
   {
    "title": "The Industrial Revolution",
@@ -4480,7 +4952,8 @@
     "Poor conditions: long hours, danger, pollution",
     "Reforms improved life; growth brings progress and problems"
    ],
-   "id": "xrl-11"
+   "id": "xrl-11",
+   "audio": "audio/xrl-11.wav"
   },
   {
    "title": "Introverts and extroverts",
@@ -4493,7 +4966,8 @@
     "Most people are in the middle",
     "Mixed teams perform best; allow different contribution styles"
    ],
-   "id": "xrl-12"
+   "id": "xrl-12",
+   "audio": "audio/xrl-12.wav"
   },
   {
    "title": "Fast fashion",
@@ -4506,7 +4980,8 @@
     "Poor wages and unsafe conditions for workers",
     "Consumers can buy less, repair and choose second-hand"
    ],
-   "id": "xrl-13"
+   "id": "xrl-13",
+   "audio": "audio/xrl-13.wav"
   },
   {
    "title": "The human microbiome",
@@ -4519,7 +4994,8 @@
     "Antibiotics can kill helpful bacteria; fibre-rich diet helps",
     "New transfer treatments are promising"
    ],
-   "id": "xrl-14"
+   "id": "xrl-14",
+   "audio": "audio/xrl-14.wav"
   },
   {
    "title": "Public libraries in the digital age",
@@ -4532,7 +5008,8 @@
     "Visits stay high where there is investment",
     "Funding cuts are shortsighted because libraries reduce inequality"
    ],
-   "id": "xrl-15"
+   "id": "xrl-15",
+   "audio": "audio/xrl-15.wav"
   },
   {
    "title": "Volcanoes and climate",
@@ -4545,7 +5022,8 @@
     "Volcanic carbon dioxide is small compared with human emissions",
     "Past eruptions help test climate models"
    ],
-   "id": "xrl-16"
+   "id": "xrl-16",
+   "audio": "audio/xrl-16.wav"
   },
   {
    "title": "Language extinction",
@@ -4558,7 +5036,8 @@
     "Communities create schools and record stories; technology helps",
     "Preservation protects cultural identity"
    ],
-   "id": "xrl-17"
+   "id": "xrl-17",
+   "audio": "audio/xrl-17.wav"
   },
   {
    "title": "The gender gap in sport",
@@ -4571,7 +5050,8 @@
     "Many players still need other jobs",
     "Solutions: media coverage, youth investment, women leaders"
    ],
-   "id": "xrl-18"
+   "id": "xrl-18",
+   "audio": "audio/xrl-18.wav"
   },
   {
    "title": "The benefits of mentoring",
@@ -4584,7 +5064,8 @@
     "Needs clear goals and regular meetings",
     "Train mentors and allow changing partners"
    ],
-   "id": "xrl-19"
+   "id": "xrl-19",
+   "audio": "audio/xrl-19.wav"
   },
   {
    "title": "Earthquake-resistant buildings",
@@ -4597,7 +5078,8 @@
     "Strict codes in Japan save lives",
     "Poor regions have risky old homes; low-cost improvements needed"
    ],
-   "id": "xrl-20"
+   "id": "xrl-20",
+   "audio": "audio/xrl-20.wav"
   },
   {
    "title": "Social media and attention",
@@ -4610,7 +5092,8 @@
     "Even a phone on the desk reduces concentration",
     "Solutions: limit notifications and time, redesign; awareness first"
    ],
-   "id": "xrl-21"
+   "id": "xrl-21",
+   "audio": "audio/xrl-21.wav"
   },
   {
    "title": "The history of the bicycle",
@@ -4623,7 +5106,8 @@
     "Gave people, especially women, independence",
     "Cities invest in bike lanes: cheap, clean, healthy"
    ],
-   "id": "xrl-22"
+   "id": "xrl-22",
+   "audio": "audio/xrl-22.wav"
   },
   {
    "title": "Inflation explained",
@@ -4636,7 +5120,8 @@
     "Central banks raise interest rates to slow spending",
     "Too-fast rises can harm growth and jobs; balance needed"
    ],
-   "id": "xrl-23"
+   "id": "xrl-23",
+   "audio": "audio/xrl-23.wav"
   },
   {
    "title": "Ancient Egyptian medicine",
@@ -4649,7 +5134,8 @@
     "Anatomy knowledge from mummification, but also magic and spirits",
     "Influenced later Greek physicians"
    ],
-   "id": "xrl-24"
+   "id": "xrl-24",
+   "audio": "audio/xrl-24.wav"
   },
   {
    "title": "Remote sensing and farming",
@@ -4662,7 +5148,8 @@
     "Data predicts harvests and shortages",
     "Cost is an obstacle; free data via phone messages"
    ],
-   "id": "xrl-25"
+   "id": "xrl-25",
+   "audio": "audio/xrl-25.wav"
   }
  ],
  "summarize_spoken_text": [
@@ -4719,7 +5206,8 @@
     "Addition to, not replacement for, conventional farming"
    ],
    "sample": "The lecture explained that vertical farming grows crops in stacked indoor layers, using far less water, no pesticides and less transport because farms can be located in cities. However, high electricity costs and a limited range of crops mean it will complement, rather than replace, conventional agriculture.",
-   "id": "xsst-1"
+   "id": "xsst-1",
+   "audio": "audio/xsst-1.wav"
   },
   {
    "voice": "af_nicole",
@@ -4732,7 +5220,8 @@
     "Awareness leads to more honest decisions"
    ],
    "sample": "Cognitive dissonance is the discomfort people feel when their actions conflict with their beliefs. To reduce it, they change their behaviour or beliefs or invent justifications, and understanding this process can help people make more honest decisions.",
-   "id": "xsst-2"
+   "id": "xsst-2",
+   "audio": "audio/xsst-2.wav"
   },
   {
    "voice": "af_heart",
@@ -4745,7 +5234,8 @@
     "Now threatened and protected by laws"
    ],
    "sample": "The Great Wall of China is a series of walls built over two thousand years, with the famous stone sections dating from the Ming dynasty. Although it cannot be seen from space, it is threatened by tourism, weather and construction, so the government has introduced protective laws.",
-   "id": "xsst-3"
+   "id": "xsst-3",
+   "audio": "audio/xsst-3.wav"
   },
   {
    "voice": "am_adam",
@@ -4758,7 +5248,8 @@
     "Success needs good public transport and careful design"
    ],
    "sample": "Congestion charges, as in London, reduce traffic and improve air quality while funding public transport, but critics say they burden low-income drivers and shops. Their success therefore depends on good alternatives and careful design.",
-   "id": "xsst-4"
+   "id": "xsst-4",
+   "audio": "audio/xsst-4.wav"
   },
   {
    "voice": "bf_emma",
@@ -4771,7 +5262,8 @@
     "Solutions: flower strips, fewer chemicals, protect habitats"
    ],
    "sample": "Bees pollinate about three quarters of major food crops, but their numbers are falling because of habitat loss, pesticides, parasites and climate change. Since hand pollination is costly, solutions like flower strips, fewer chemicals and habitat protection are needed.",
-   "id": "xsst-5"
+   "id": "xsst-5",
+   "audio": "audio/xsst-5.wav"
   },
   {
    "voice": "am_michael",
@@ -4784,7 +5276,8 @@
     "Training builds habits that improve work and relationships"
    ],
    "sample": "Emotional intelligence, the ability to manage our own emotions and understand others, improves communication and teamwork and is valued by employers. Unlike IQ it can be developed through training, benefiting both work and personal relationships.",
-   "id": "xsst-6"
+   "id": "xsst-6",
+   "audio": "audio/xsst-6.wav"
   },
   {
    "voice": "af_sarah",
@@ -4797,7 +5290,8 @@
     "Pipeline proposal is costly and complicated"
    ],
    "sample": "The Dead Sea, the lowest point on land, is so salty that people float and fish cannot live in it, and its minerals attract tourists. However, it is shrinking by a metre a year because rivers are diverted, and the proposed Red Sea pipeline is costly and complicated.",
-   "id": "xsst-7"
+   "id": "xsst-7",
+   "audio": "audio/xsst-7.wav"
   },
   {
    "voice": "bm_george",
@@ -4810,7 +5304,8 @@
     "Solutions: anonymous marking and checking against lecturer grades"
    ],
    "sample": "Peer assessment lets students mark each other's work, which helps them understand criteria, speeds up feedback and builds critical thinking. Concerns about bias and expertise can be addressed through anonymous marking and checking samples against the lecturer's grades.",
-   "id": "xsst-8"
+   "id": "xsst-8",
+   "audio": "audio/xsst-8.wav"
   },
   {
    "voice": "af_bella",
@@ -4823,7 +5318,8 @@
     "Treaty shows cooperation can protect shared heritage despite tourism and climate challenges"
    ],
    "sample": "The 1959 Antarctic Treaty reserves the continent for peaceful scientific cooperation and later banned mining to protect the environment. Despite tourism and climate change, it demonstrates that countries can cooperate to protect shared natural heritage.",
-   "id": "xsst-9"
+   "id": "xsst-9",
+   "audio": "audio/xsst-9.wav"
   },
   {
    "voice": "bm_lewis",
@@ -4836,7 +5332,8 @@
     "Ethical concerns about who decides"
    ],
    "sample": "Nudging changes how choices are presented without limiting freedom, as shown by much higher organ donation rates under opt-out systems. Governments use it for savings, health and taxes, although critics question the ethics of deciding which choices are best.",
-   "id": "xsst-10"
+   "id": "xsst-10",
+   "audio": "audio/xsst-10.wav"
   },
   {
    "voice": "af_nicole",
@@ -4849,7 +5346,8 @@
     "Millions rely on meltwater in places like the Himalayas and Andes"
    ],
    "sample": "Glaciers are slow-moving masses of ice that carve valleys and leave moraines, shaping features such as fjords and the Great Lakes. Because most are now retreating, millions of people who rely on their meltwater for drinking, farming and power are at risk.",
-   "id": "xsst-11"
+   "id": "xsst-11",
+   "audio": "audio/xsst-11.wav"
   },
   {
    "voice": "af_heart",
@@ -4862,7 +5360,8 @@
     "Need testing, transparency and human oversight"
    ],
    "sample": "Companies use AI to screen job applications to save time and reduce bias, but systems trained on biased past data can discriminate, for example against women. Experts recommend regular testing, transparency and human involvement to avoid repeating prejudice.",
-   "id": "xsst-12"
+   "id": "xsst-12",
+   "audio": "audio/xsst-12.wav"
   },
   {
    "voice": "am_adam",
@@ -4875,7 +5374,8 @@
     "Ethical issue of prescribing; may work even when patients know"
    ],
    "sample": "The placebo effect is a measurable improvement after an inactive treatment, especially for pain and anxiety, so drug trials use placebo groups for comparison. Doctors are generally advised not to prescribe placebos because of deception, although some evidence suggests they may work even openly.",
-   "id": "xsst-13"
+   "id": "xsst-13",
+   "audio": "audio/xsst-13.wav"
   },
   {
    "voice": "bf_emma",
@@ -4888,7 +5388,8 @@
     "Tipping point could turn it into savannah"
    ],
    "sample": "Although the Amazon is called the lungs of the planet, it actually matters more as a carbon store and a source of rainfall for South America. Deforestation for ranching and soybeans could push it past a tipping point into dry savannah, with global consequences.",
-   "id": "xsst-14"
+   "id": "xsst-14",
+   "audio": "audio/xsst-14.wav"
   },
   {
    "voice": "am_michael",
@@ -4901,7 +5402,8 @@
     "Critics say it is a privilege; aim is thoughtful choices"
    ],
    "sample": "Minimalism encourages owning fewer possessions to reduce stress, save money and cut waste, since more things do not guarantee happiness. Critics note that it can be a privilege of the wealthy, and stress that the real goal is thoughtful choices about value.",
-   "id": "xsst-15"
+   "id": "xsst-15",
+   "audio": "audio/xsst-15.wav"
   },
   {
    "voice": "af_sarah",
@@ -4914,7 +5416,8 @@
     "Today robots raise question about job replacement"
    ],
    "sample": "Ford's 1913 assembly line cut the time to build a car dramatically, making cars affordable and allowing him to pay higher wages, although the work was repetitive. Today, with robots doing many tasks, the question is whether automation will create enough new jobs.",
-   "id": "xsst-16"
+   "id": "xsst-16",
+   "audio": "audio/xsst-16.wav"
   },
   {
    "voice": "bm_george",
@@ -4927,7 +5430,8 @@
     "Needs cooperation and is hard for mixed materials"
    ],
    "sample": "A circular economy replaces the take-make-dispose model by designing products to be repaired, reused and recycled, which cuts waste, resource use and emissions. It needs cooperation and is difficult for mixed materials, but governments see it as key to sustainable growth.",
-   "id": "xsst-17"
+   "id": "xsst-17",
+   "audio": "audio/xsst-17.wav"
   }
  ],
  "summarize_group_discussion": [
@@ -5010,6 +5514,916 @@
    ],
    "id": "sgd-2",
    "audio": "audio/sgd-2.wav"
+  },
+  {
+   "topic": "Should universities ban laptops in lectures?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I think universities should ban laptops in lectures. Whenever I sit at the back, I can see half the class checking social media or shopping online. It distracts the students who are around them and the lecturer as well."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I see your point, but a ban seems too strict to me. I type much faster than I write, so with a laptop I can capture everything the lecturer says. Some students also have disabilities that make handwriting very difficult, and a ban would affect them unfairly."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "There is research showing that students who take handwritten notes understand concepts better, because they have to summarise rather than copy word for word. So I'm partly with Speaker 1, but I also think banning devices completely is not realistic."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "That's true, and I accept the point about disabilities. A ban with exceptions for students who need technology could work. In fact, many universities already do that in small tutorials."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I could agree to that, but only for the first few weeks. The lecturer could then run an experiment and compare results. If grades improve, we keep the rule; if not, we go back to the old system."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "Let me give an example. In my physics class, the lecturer asked everyone to close their laptops for one week. Participation in discussions doubled, and students asked far more questions than usual."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That's interesting, but one week is a short period. Students might simply be curious about the change. We would need to see results over a whole semester before drawing any conclusions."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Right, and lecturers could also improve their slides and give printed summaries, so that students have less need to type everything. Better teaching might solve part of the problem."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "I like the trial idea. We could also create laptop-free zones in the front rows for people who want to focus, and keep other zones for those who prefer typing. That respects everyone's choice."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "A zone system sounds fair to me. As long as there's a quiet area without screens, I'll be satisfied."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "Same here. A trial with separate zones and exceptions seems the most sensible compromise."
+    }
+   ],
+   "keypoints": [
+    "Topic: banning laptops in lectures",
+    "Speaker 1: ban because students get distracted by social media and shopping",
+    "Speaker 2: ban too strict; typing is faster and disabled students need laptops",
+    "Speaker 3: handwritten notes improve understanding but a total ban is unrealistic",
+    "Speaker 1 accepts exceptions for disabilities",
+    "Speaker 2 suggests a trial; Speaker 3 suggests laptop-free zones; all agree on a compromise"
+   ],
+   "id": "xsgd-1",
+   "audio": "audio/xsgd-1.wav"
+  },
+  {
+   "topic": "Is it better to rent or buy a home?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I'm convinced that buying a home is the better long-term decision. Rent is money you never see again, whereas a mortgage builds ownership. After twenty years you have an asset, and the property value usually increases."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "That is a common belief, but I disagree for young people. A deposit is a huge amount of money, and a mortgage ties you to one place. If you lose your job or get an opportunity in another city, you can't just leave. Renting gives flexibility."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "I'd add that owners also pay maintenance, insurance and property taxes, which renters don't. So the real cost of owning is higher than the mortgage payment suggests, and property prices can fall as well as rise."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "Those are fair points, but over decades historically prices have grown in most cities. Also, if you own, you can't be forced to leave by a landlord who decides to sell or raise the rent."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "That security is a real advantage, I admit. For families with children in schools, stability matters a lot. But for single people starting careers, I still think renting is wiser."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "Let me add something about my own situation. My cousin bought a flat at the peak of the market, and the value dropped by twenty percent. It took him nearly ten years to recover, and he felt trapped the whole time."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "That is unfortunate, but it's also a risk with any investment. The people who buy and hold for decades usually do well, and they have a place to live in retirement without paying rent."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "Retirement is a good point. Renters who don't save enough might struggle in old age. So whichever route someone chooses, they need a long-term financial plan."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "I think the answer depends on your stage of life. Renting while you are young and mobile, and buying when you have stable income and plan to stay, seems the most practical approach."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I can accept that. I would just add that people should start saving for a deposit early, even while renting."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "Agreed. Rent first, save steadily, and buy when your life has settled."
+    }
+   ],
+   "keypoints": [
+    "Topic: renting versus buying a home",
+    "Speaker 1: buying builds ownership, asset value grows, security from landlords",
+    "Speaker 2: deposits are huge and mortgages reduce flexibility, renting better for young people",
+    "Speaker 3: owners also pay maintenance, insurance and taxes; prices can fall",
+    "Speaker 1 and 2 accept each other's points about security and flexibility",
+    "Conclusion: depends on life stage; rent while young, save and buy later"
+   ],
+   "id": "xsgd-2",
+   "audio": "audio/xsgd-2.wav"
+  },
+  {
+   "topic": "Should students be paid for doing internships?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I strongly believe all internships should be paid. Interns do real work for companies, and working for free is unfair. It also means that only students from wealthy families can afford to take part, which increases inequality."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I understand the fairness argument, but small businesses and charities cannot always afford to pay. If paid internships become compulsory, many of them will simply stop offering placements, and students will lose valuable experience."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "I partly agree with both of you. Unpaid placements should be short and linked to a university course, where students are learning rather than working full time. But once an internship lasts several months, the company should pay at least the minimum wage."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "That distinction makes sense to me. If the internship is part of a degree and the supervision is mainly educational, then unpaid may be acceptable. But the company should still cover travel and meals."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I like that idea. Covering expenses is a manageable cost even for small organisations. Perhaps the government could also offer grants to charities that host interns."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "Let me give a concrete case. A friend of mine did three months of unpaid work at a magazine and only got coffee-making tasks. She learned almost nothing, and she had to borrow money for transport."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "That shows why supervision matters. A good internship has a mentor, defined tasks and a final evaluation. Without these, it is simply cheap labour, whether it's paid or not."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Exactly, and that's why I think a contract is essential. It also gives students something to show future employers, which strengthens the value of the experience."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "Grants would help a lot. We could also require companies to give a written contract that describes the learning goals so that interns are not simply doing routine tasks."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I would support all of that. A contract, expenses and pay for longer placements would protect students properly."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "Agreed, as long as there is government support for the smaller organisations."
+    }
+   ],
+   "keypoints": [
+    "Topic: paid internships",
+    "Speaker 1: all internships should be paid; unpaid ones favour wealthy students",
+    "Speaker 2: small businesses and charities cannot afford it, placements might disappear",
+    "Speaker 3: short course-linked internships may be unpaid, longer ones need minimum wage",
+    "Speaker 1 accepts unpaid educational placements if expenses covered",
+    "Speaker 2 agrees with expenses and suggests government grants; all agree on contracts and support"
+   ],
+   "id": "xsgd-3",
+   "audio": "audio/xsgd-3.wav"
+  },
+  {
+   "topic": "Do zoos have a place in the modern world?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "Honestly, I think zoos should be closed. Animals suffer in small enclosures, and they show unnatural behaviour such as pacing back and forth. We shouldn't keep wild animals for entertainment."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I disagree to some extent. Good zoos run breeding programmes that save endangered species, and some animals have been returned to the wild thanks to them. Zoos also educate children, who might never otherwise see a rhino or a tiger."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Both of you make valid points. Breeding programmes are valuable, but only a small number of species benefit from them. And education can be done with documentaries and virtual reality, which don't require captive animals."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "Exactly. Also, zoos mainly keep popular animals like lions and elephants that attract visitors, rather than the species that are closest to extinction."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That is a fair criticism. However, modern zoos have larger habitats than before, and they fund conservation projects in the wild with the money from tickets. If we close all zoos, that income would disappear."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "I would also mention education programmes in zoos. Studies show that visitors often leave with more concern about wildlife, but the effect fades within a few weeks. So the benefit may be smaller than people claim."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That may be true, but seeing a living animal creates an emotional connection that a screen cannot give. Many conservationists say they became interested after a zoo visit in childhood."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "A childhood memory does not justify a lifetime in a cage. If emotional connection is the goal, sanctuaries that rescue injured animals provide it without breeding animals for display."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Perhaps the solution is stricter standards. Zoos that can't provide large natural spaces should close, and the rest should focus on rescue and conservation rather than entertainment."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I could accept that, as long as the standards are checked independently and not by the zoos themselves."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That seems reasonable to me too. Regular independent inspections would improve animal welfare."
+    }
+   ],
+   "keypoints": [
+    "Topic: the role of zoos",
+    "Speaker 1: zoos should close; animals suffer in small enclosures",
+    "Speaker 2: zoos run breeding programmes, educate and fund conservation",
+    "Speaker 3: breeding helps only a few species; education possible through technology",
+    "Speaker 1 notes zoos keep popular rather than endangered animals",
+    "Conclusion: stricter independent standards; unsuitable zoos close and others focus on conservation"
+   ],
+   "id": "xsgd-4",
+   "audio": "audio/xsgd-4.wav"
+  },
+  {
+   "topic": "Should the school day start later for teenagers?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I think schools should start later, at around nine thirty. Research shows teenagers' body clocks shift, so they naturally fall asleep later and struggle to wake up early. Early classes leave them tired and unable to concentrate."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "That might be true biologically, but a later start means the school day finishes later too. Many students have part-time jobs or sports practice in the afternoon, and parents often depend on early schedules for their own work."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "There is evidence from schools that tried it. In one study, attendance improved and test scores rose slightly. But I do agree with Speaker 2 about logistics, especially for families with younger children in different schools."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "Those practical problems can be solved. Schools could offer breakfast clubs and after-school programmes that start earlier and finish later, so parents are supported."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "That would cost money, though. Who would pay for the extra staff? I'm not against the idea, but the funding has to be clear first."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "I want to mention sport and music. Many teenagers train in the evenings, and if school ends at four thirty, they will start at six and finish very late. That reduces their sleep again, which defeats the purpose."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "That is a fair worry, but clubs could also shift their timetable later. In several countries, activities were rescheduled within a year, and nobody found it impossible."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "Perhaps schools can compromise by starting at half past eight instead of nine thirty. A smaller change would give some extra sleep with fewer disruptions to afternoon schedules."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "The government could pilot the idea in a few districts and measure the benefits and costs. That gives data for a decision rather than speculation."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "A pilot is a sensible step. I'd be happy to support it, with the later start as the main change."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "I can agree to a pilot too, provided that transport and funding questions are included in the study."
+    }
+   ],
+   "keypoints": [
+    "Topic: later school start times",
+    "Speaker 1: later start fits teenagers' body clocks and improves concentration",
+    "Speaker 2: finish later; conflicts with jobs, sports and parents' work",
+    "Speaker 3: studies show better attendance and scores but logistics matter",
+    "Speaker 1 suggests breakfast clubs and after-school care; Speaker 2 worries about funding",
+    "Conclusion: run a pilot including transport and funding"
+   ],
+   "id": "xsgd-5",
+   "audio": "audio/xsgd-5.wav"
+  },
+  {
+   "topic": "Is online dating a good way to meet people?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I think online dating is a great way to meet people today. It gives you access to many more potential partners than your normal social circle, and you can filter by interests and values before you even meet."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I'm not so sure. People often present an idealised version of themselves with carefully chosen photos, so the real person may be quite different. I also worry about safety and about scams."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "There's some truth in both views. Surveys show that many couples now meet online, so it clearly works for lots of people. But having too many choices can make some users indecisive, and they keep swiping instead of committing."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "True, but that's about how people use it. If you set clear goals and meet quickly rather than chatting for weeks, you will see the real person. And most platforms now verify profiles."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "Verification helps, I admit. Still, I'd feel safer meeting someone through friends, because there is some trust already."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "Let me share a statistic. A recent survey found that about one third of people who tried dating apps said they felt more anxious afterwards, mostly because of rejection or ignored messages."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Rejection also happens in real life, though. The difference is that online, you can try again quickly. I think the experience depends on whether people treat it as a game or as a way to build real connections."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I still think that being rejected by a stranger's profile image is a poor measure of self-worth, and people who are sensitive may be hurt. They should take breaks from the apps when they feel stressed."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "Perhaps both can be combined. Use the apps, but meet in public places, tell a friend where you are going and keep your personal information private."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "That's wise advice and I agree completely."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "Yes, if people follow those safety steps, then I would accept that online dating is a reasonable option."
+    }
+   ],
+   "keypoints": [
+    "Topic: online dating",
+    "Speaker 1: wide choice and filtering by interests",
+    "Speaker 2: idealised profiles, safety risks and scams",
+    "Speaker 3: many couples meet online but too much choice causes indecision",
+    "Speaker 1 says clear goals and verified profiles help; Speaker 2 prefers meeting through friends",
+    "Conclusion: acceptable if people meet in public, tell a friend and keep information private"
+   ],
+   "id": "xsgd-6",
+   "audio": "audio/xsgd-6.wav"
+  },
+  {
+   "topic": "Should governments tax sugary drinks?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I support a sugar tax. Soft drinks contribute to obesity and diabetes, which cost health systems billions. Making them more expensive reduces consumption and raises money for healthcare."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I disagree. A tax punishes poorer families who spend a larger portion of their income on food and drink. And people can simply switch to other unhealthy snacks. Education is a better solution than higher prices."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "There is evidence from cities that introduced the tax. Sales of sugary drinks dropped, and some manufacturers reduced the sugar in their products to avoid it. But I agree with Speaker 2 that the effect on low-income families should be considered."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "We could use the revenue to fund free fruit in schools and to subsidise healthy food, which would help those same families."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That is a better plan than just taxing. If the revenue clearly goes to health programmes, I would be more open to it. But the public needs to see where the money goes."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "Let me give another angle. In some countries, sugar taxes have not changed consumption much, because shops cut prices on other products or customers simply buy larger bottles. So effectiveness depends on how the tax is designed."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "A tax based on the amount of sugar, rather than a flat tax, works better because it encourages manufacturers to reduce the sugar. That approach has succeeded in the United Kingdom."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "I think we should also monitor results for a few years, publish the data and adjust the policy. If the effect on health is small, then governments should try alternatives."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Transparency is important. We should also combine the tax with campaigns about nutrition, so that the policy educates people as well as changing prices."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I agree. A tax plus education plus transparent spending would be the strongest approach."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I can accept that package, as long as healthy food becomes more affordable."
+    }
+   ],
+   "keypoints": [
+    "Topic: sugar tax",
+    "Speaker 1: tax reduces consumption and raises healthcare money",
+    "Speaker 2: unfair to poor families; education is better",
+    "Speaker 3: sales dropped and makers cut sugar, but low-income impact matters",
+    "Speaker 1 suggests using revenue for healthy food; Speaker 2 wants transparency",
+    "Conclusion: tax plus education and transparent spending, with affordable healthy food"
+   ],
+   "id": "xsgd-7",
+   "audio": "audio/xsgd-7.wav"
+  },
+  {
+   "topic": "Are standardized tests a fair way to measure ability?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I think standardized tests are fair because every student answers the same questions under the same conditions. It's an objective method and avoids teacher bias."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "But they only measure certain skills, mainly memory and speed. Creativity, teamwork and practical skills are ignored. Some students also get very anxious in test conditions, which doesn't reflect their real ability."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "Another problem is that wealthier families can afford private tutoring and test preparation courses, so the results are not completely equal. On the other hand, I admit that without such tests, university selection might depend more on connections."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "That's a good point about connections. I accept that tests aren't perfect, but they are still more transparent than interviews or recommendation letters."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "I agree that they should be part of the decision. But the final result should combine test scores with school grades, projects and maybe an interview."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "Consider also how many universities now accept students without any test score. Studies at these universities suggest that high school grades predict success just as well, and the intake becomes more diverse."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "Grades can differ greatly between schools, however. An A at one school might mean something different at another. A common test at least provides a shared benchmark."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "That is why a combination makes sense. The test provides the benchmark, and the grades and portfolios show persistence and creativity over time."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "I support a combined system. Tests could count for around half, and other evidence for the rest. That would reduce the pressure of one exam."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I'm happy with that as long as the criteria are published clearly."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "Good. A balanced system with clear criteria is acceptable to me."
+    }
+   ],
+   "keypoints": [
+    "Topic: standardized testing",
+    "Speaker 1: tests are objective and treat everyone equally",
+    "Speaker 2: measure only memory and speed; cause anxiety",
+    "Speaker 3: tutoring gives rich families an advantage but tests limit connections",
+    "Speaker 1 accepts tests are imperfect; Speaker 2 wants grades, projects and interviews too",
+    "Conclusion: combined system with published criteria"
+   ],
+   "id": "xsgd-8",
+   "audio": "audio/xsgd-8.wav"
+  },
+  {
+   "topic": "Should cities build more high-rise apartments?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I believe cities need more high-rise buildings. Land is limited and housing is becoming unaffordable, so building upwards lets more people live close to jobs and public transport."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I understand that, but tall buildings can change the character of a neighbourhood. They block sunlight, strain local services like schools and clinics, and many residents feel isolated in large towers."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "I think good design can solve some of those problems. Buildings can include shops, gardens and community rooms, so that people interact. However, Speaker 2 is right that infrastructure has to grow together with the population."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Absolutely, planners should require developers to contribute to schools and transport. That is already done in several cities."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "If that happens, I could support high-rises in areas close to stations. But in historic districts, I would still prefer low buildings to preserve heritage."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "One more concern is the wind. High towers can create strong gusts at street level that make the surrounding areas uncomfortable, and they also need a lot of energy for elevators and heating."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Modern towers can be designed to cut wind effects and many are very energy efficient, with solar panels and good insulation. Per person, they often use less energy than suburban houses."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "That's an important comparison. Suburbs need more roads, pipes and cables for each household. So even with some drawbacks, towers might be the more sustainable choice overall."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "A zoning plan can handle that. Tall buildings go near transport hubs while historic areas are protected, and mid-rise buildings fill the space between."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I'm fine with that. Density in the right places is more important than density everywhere."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "Then we agree on a balanced zoning approach."
+    }
+   ],
+   "keypoints": [
+    "Topic: high-rise housing",
+    "Speaker 1: building up gives affordable housing near jobs and transport",
+    "Speaker 2: blocks sunlight, strains services, isolates residents",
+    "Speaker 3: good design with shops and gardens helps but infrastructure must grow",
+    "Speaker 1 says developers should contribute; Speaker 2 would accept near stations but not in historic districts",
+    "Conclusion: zoning plan with density near transport and heritage protected"
+   ],
+   "id": "xsgd-9",
+   "audio": "audio/xsgd-9.wav"
+  },
+  {
+   "topic": "Is it acceptable to use AI tools for university assignments?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I believe students should be allowed to use AI tools. They are part of modern working life, so learning to use them well is a valuable skill, like using a calculator or a search engine."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I'm worried about that. If a chatbot writes the essay, the student doesn't learn to think or write. Also, the tools sometimes invent facts and references, so students might submit false information."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "I think there's a middle ground. AI can help with brainstorming, checking grammar or explaining difficult concepts, but the final argument should be the student's own. Universities need clear rules about what is permitted."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I agree with clear rules. Students could be required to declare how they used AI, in the same way they list their sources."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "A declaration helps, but I still think some assessments should be done without AI, such as supervised exams and oral presentations, so teachers can check real understanding."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Let me mention one concrete risk. In a recent study, students who used AI heavily scored well on assignments but did poorly on exams that tested the same material. This suggests that they were not retaining knowledge."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "That supports the idea of teaching students how to use AI as a tutor rather than a replacement. For example, asking it to explain a topic and then writing the answer from memory."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I like that suggestion. If lecturers demonstrate good practice in class, students will see that AI should support learning and not replace it."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "That's sensible. Take-home work could allow AI for support, and in-class tasks could measure individual ability."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I can accept a mix of both, as long as the policy is explained properly from the start of the course."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "Same here. Clear rules, declarations and supervised tests would address my main worries."
+    }
+   ],
+   "keypoints": [
+    "Topic: AI tools in assignments",
+    "Speaker 1: AI is a valuable modern skill",
+    "Speaker 2: students may not learn; AI invents facts",
+    "Speaker 3: use for brainstorming and grammar, argument must be student's, need clear rules",
+    "Speaker 1 suggests declaring AI use; Speaker 2 wants some supervised assessments",
+    "Conclusion: mix of AI-supported coursework and supervised tasks with clear policy"
+   ],
+   "id": "xsgd-10",
+   "audio": "audio/xsgd-10.wav"
+  },
+  {
+   "topic": "Should people be required to vote?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I think voting should be compulsory. In countries like Australia, turnout is above ninety percent, and governments represent the whole population rather than only the most motivated voters."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "I disagree. Voting is a right, and a right includes the freedom not to use it. Forcing people to vote might produce random or uninformed choices and doesn't solve the reasons why people feel disconnected from politics."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "There is a balance here. Compulsory voting does raise turnout, but I think it also encourages parties to focus on moderate policies that appeal to everyone. On the other hand, fining people feels harsh, particularly for those with low income."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "The fine in Australia is small and can be avoided with a valid reason, such as illness. Also, people can leave the ballot blank, so no one is forced to choose a party."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "The blank ballot option does weaken my objection a little. Still, I think better civic education and easier voting by post or online would increase participation without legal pressure."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "There is also the question of information. Many people don't vote because they feel they don't know enough about the candidates, and forcing them to attend does not fix that."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "But compulsory voting makes the parties spend resources on explaining their policies to everyone, including people who were previously ignored. In that sense, it can improve the public debate."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "Or it could produce more advertising and slogans and less substance. I think the quality of information depends on the media and schools, not on the law."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bm_george",
+     "text": "I'd support improving access first. If turnout remains low after those changes, then compulsory voting could be reconsidered."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "am_adam",
+     "text": "I could accept that order of steps, although I believe that compulsory voting works well in practice."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "af_bella",
+     "text": "Then we agree to try easier voting first and review the results."
+    }
+   ],
+   "keypoints": [
+    "Topic: compulsory voting",
+    "Speaker 1: raises turnout and makes governments more representative",
+    "Speaker 2: voting is a right including the right not to vote",
+    "Speaker 3: moderates policies but fines are harsh for the poor",
+    "Speaker 1 notes small fines and blank ballots; Speaker 2 accepts this weakens his objection",
+    "Conclusion: improve access and education first, then reconsider compulsion"
+   ],
+   "id": "xsgd-11",
+   "audio": "audio/xsgd-11.wav"
+  },
+  {
+   "topic": "Is working abroad after graduation a good idea?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "I would encourage every graduate to work abroad for a few years. You learn a language, meet different cultures and develop independence. Employers value that kind of experience."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "It can be great, but it's also expensive and lonely. You may be far from family, face visa problems and struggle with cultural differences. And at home, there might be a shortage of skilled people because they leave."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "The brain drain issue is real, particularly in developing countries like Nepal where many graduates leave. But money sent home by workers abroad also supports families and the economy. So the effect is mixed."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Also, many people return with new skills and start businesses, so the home country benefits eventually."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "That is true for some, but not everybody returns. I'd like to see governments offer better jobs and salaries at home so that leaving is a choice and not a necessity."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "The cost of living abroad can be a big obstacle too. Rent in cities like Sydney or London takes much of a graduate salary, so saving money may be harder than expected."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "That's true, but the career benefits often outweigh the costs. A graduate who works in an international company can earn a much higher salary after returning than someone who stayed in the same job."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "For some professions that is right, but for others, such as teaching or law, local knowledge is more important than international experience. So the advice should depend on the profession."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "af_nicole",
+     "text": "I agree with that. Working abroad temporarily seems ideal, if there are good opportunities to return."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_sarah",
+     "text": "Yes, I'd call it a temporary adventure that benefits both the individual and the country."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "bm_lewis",
+     "text": "I can accept that, provided that the country invests in its young professionals."
+    }
+   ],
+   "keypoints": [
+    "Topic: working abroad after graduation",
+    "Speaker 1: gain language, culture, independence and valued experience",
+    "Speaker 2: expensive, lonely, visa problems, skills shortage at home",
+    "Speaker 3: brain drain but remittances help families and economy",
+    "Speaker 1: returnees bring skills and businesses; Speaker 2 wants better jobs at home",
+    "Conclusion: temporary work abroad is good if the country offers opportunities to return"
+   ],
+   "id": "xsgd-12",
+   "audio": "audio/xsgd-12.wav"
+  },
+  {
+   "topic": "Should museums return artefacts to their countries of origin?",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I believe museums should return artefacts to their original countries. Many items were taken during colonial times without consent, and the communities they belong to deserve to see their own heritage."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "I see the moral argument, but major museums protect objects and show them to millions of visitors from all over the world. If artefacts are returned, they might not be stored safely, and fewer people would see them."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "Security is not the problem it was. Many countries now have modern museums with proper climate control. But I do think that not every object should be returned automatically; some were bought legally."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "I agree that each case needs to be judged separately. Items taken by force or theft should go back first."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That's reasonable. And perhaps museums could lend objects to each other, so that both countries benefit. Long-term loans and joint exhibitions would keep access open."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "There's also the issue of where to put returned objects. If a country has no suitable museum, building a new one is expensive, and international partners would need to help with funding and training."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "Many museums already do that. Some have trained conservators from the countries concerned, and these experts then care for the objects after they return."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "That kind of partnership is exactly what I would support. It makes the return a collaboration instead of a dispute, and everyone's expertise is used."
+    },
+    {
+     "speaker": "Speaker 3",
+     "voice": "bf_emma",
+     "text": "I like long-term loans and shared research projects. Digital copies could also be provided so that people everywhere can study the objects."
+    },
+    {
+     "speaker": "Speaker 1",
+     "voice": "af_heart",
+     "text": "As long as stolen items are returned and the original communities have a real say, I can support those ideas."
+    },
+    {
+     "speaker": "Speaker 2",
+     "voice": "am_michael",
+     "text": "Then we agree that returning looted items and sharing others through loans is a fair compromise."
+    }
+   ],
+   "keypoints": [
+    "Topic: returning artefacts",
+    "Speaker 1: items taken in colonial times should go back",
+    "Speaker 2: major museums protect and display to millions; safety concern",
+    "Speaker 3: modern storage exists but some objects were bought legally",
+    "Speaker 1 accepts case-by-case; Speaker 2 suggests loans and joint exhibitions",
+    "Conclusion: return looted items, share others via loans and digital copies"
+   ],
+   "id": "xsgd-13",
+   "audio": "audio/xsgd-13.wav"
   }
  ],
  "describe_image": [
@@ -9356,7 +10770,8 @@
     2,
     3
    ],
-   "id": "xlmcma-1"
+   "id": "xlmcma-1",
+   "audio": "audio/xlmcma-1.wav"
   },
   {
    "voice": "am_michael",
@@ -9374,7 +10789,8 @@
     2,
     3
    ],
-   "id": "xlmcma-2"
+   "id": "xlmcma-2",
+   "audio": "audio/xlmcma-2.wav"
   },
   {
    "voice": "bf_emma",
@@ -9392,7 +10808,8 @@
     1,
     3
    ],
-   "id": "xlmcma-3"
+   "id": "xlmcma-3",
+   "audio": "audio/xlmcma-3.wav"
   },
   {
    "voice": "am_adam",
@@ -9410,7 +10827,8 @@
     2,
     3
    ],
-   "id": "xlmcma-4"
+   "id": "xlmcma-4",
+   "audio": "audio/xlmcma-4.wav"
   },
   {
    "voice": "af_bella",
@@ -9428,7 +10846,8 @@
     2,
     3
    ],
-   "id": "xlmcma-5"
+   "id": "xlmcma-5",
+   "audio": "audio/xlmcma-5.wav"
   },
   {
    "voice": "bm_george",
@@ -9446,7 +10865,8 @@
     2,
     3
    ],
-   "id": "xlmcma-6"
+   "id": "xlmcma-6",
+   "audio": "audio/xlmcma-6.wav"
   },
   {
    "voice": "af_sarah",
@@ -9464,7 +10884,8 @@
     1,
     2
    ],
-   "id": "xlmcma-7"
+   "id": "xlmcma-7",
+   "audio": "audio/xlmcma-7.wav"
   },
   {
    "voice": "bm_lewis",
@@ -9482,7 +10903,8 @@
     2,
     3
    ],
-   "id": "xlmcma-8"
+   "id": "xlmcma-8",
+   "audio": "audio/xlmcma-8.wav"
   },
   {
    "voice": "af_nicole",
@@ -9500,7 +10922,8 @@
     1,
     2
    ],
-   "id": "xlmcma-9"
+   "id": "xlmcma-9",
+   "audio": "audio/xlmcma-9.wav"
   },
   {
    "voice": "af_heart",
@@ -9518,7 +10941,8 @@
     2,
     3
    ],
-   "id": "xlmcma-10"
+   "id": "xlmcma-10",
+   "audio": "audio/xlmcma-10.wav"
   },
   {
    "voice": "am_michael",
@@ -9536,7 +10960,8 @@
     2,
     3
    ],
-   "id": "xlmcma-11"
+   "id": "xlmcma-11",
+   "audio": "audio/xlmcma-11.wav"
   },
   {
    "voice": "bf_emma",
@@ -9554,7 +10979,8 @@
     1,
     3
    ],
-   "id": "xlmcma-12"
+   "id": "xlmcma-12",
+   "audio": "audio/xlmcma-12.wav"
   },
   {
    "voice": "am_adam",
@@ -9572,7 +10998,8 @@
     1,
     2
    ],
-   "id": "xlmcma-13"
+   "id": "xlmcma-13",
+   "audio": "audio/xlmcma-13.wav"
   }
  ],
  "l_mcsa": [
@@ -9615,7 +11042,8 @@
     "To reduce the number of books"
    ],
    "answer": 2,
-   "id": "xlmcsa-1"
+   "id": "xlmcsa-1",
+   "audio": "audio/xlmcsa-1.wav"
   },
   {
    "voice": "af_bella",
@@ -9628,7 +11056,8 @@
     "The size of the hive"
    ],
    "answer": 0,
-   "id": "xlmcsa-2"
+   "id": "xlmcsa-2",
+   "audio": "audio/xlmcsa-2.wav"
   },
   {
    "voice": "bm_george",
@@ -9641,7 +11070,8 @@
     "Laboratory space is limited"
    ],
    "answer": 3,
-   "id": "xlmcsa-3"
+   "id": "xlmcsa-3",
+   "audio": "audio/xlmcsa-3.wav"
   },
   {
    "voice": "af_sarah",
@@ -9654,7 +11084,8 @@
     "To argue that population growth is harmful"
    ],
    "answer": 1,
-   "id": "xlmcsa-4"
+   "id": "xlmcsa-4",
+   "audio": "audio/xlmcsa-4.wav"
   },
   {
    "voice": "bm_lewis",
@@ -9667,7 +11098,8 @@
     "It applies only during sleep"
    ],
    "answer": 2,
-   "id": "xlmcsa-5"
+   "id": "xlmcsa-5",
+   "audio": "audio/xlmcsa-5.wav"
   },
   {
    "voice": "af_nicole",
@@ -9680,7 +11112,8 @@
     "They make sunlight stronger"
    ],
    "answer": 1,
-   "id": "xlmcsa-6"
+   "id": "xlmcsa-6",
+   "audio": "audio/xlmcsa-6.wav"
   },
   {
    "voice": "af_heart",
@@ -9693,7 +11126,8 @@
     "Apply for a visa on arrival"
    ],
    "answer": 0,
-   "id": "xlmcsa-7"
+   "id": "xlmcsa-7",
+   "audio": "audio/xlmcsa-7.wav"
   },
   {
    "voice": "am_michael",
@@ -9706,7 +11140,8 @@
     "His fame came after his death"
    ],
    "answer": 3,
-   "id": "xlmcsa-8"
+   "id": "xlmcsa-8",
+   "audio": "audio/xlmcsa-8.wav"
   },
   {
    "voice": "bf_emma",
@@ -9719,7 +11154,8 @@
     "Throw away old clothes sooner"
    ],
    "answer": 1,
-   "id": "xlmcsa-9"
+   "id": "xlmcsa-9",
+   "audio": "audio/xlmcsa-9.wav"
   },
   {
    "voice": "am_adam",
@@ -9732,7 +11168,8 @@
     "Fewer researchers"
    ],
    "answer": 2,
-   "id": "xlmcsa-10"
+   "id": "xlmcsa-10",
+   "audio": "audio/xlmcsa-10.wav"
   },
   {
    "voice": "af_bella",
@@ -9745,7 +11182,8 @@
     "Repairs would cost nearly as much as rebuilding"
    ],
    "answer": 3,
-   "id": "xlmcsa-11"
+   "id": "xlmcsa-11",
+   "audio": "audio/xlmcsa-11.wav"
   },
   {
    "voice": "bm_george",
@@ -9758,7 +11196,8 @@
     "Drinking more water"
    ],
    "answer": 0,
-   "id": "xlmcsa-12"
+   "id": "xlmcsa-12",
+   "audio": "audio/xlmcsa-12.wav"
   },
   {
    "voice": "af_sarah",
@@ -9771,7 +11210,8 @@
     "Higher salaries offered"
    ],
    "answer": 1,
-   "id": "xlmcsa-13"
+   "id": "xlmcsa-13",
+   "audio": "audio/xlmcsa-13.wav"
   }
  ],
  "hcs": [
@@ -9811,7 +11251,8 @@
     "Scholars stopped comparing texts because every country printed different books."
    ],
    "answer": 1,
-   "id": "xhcs-1"
+   "id": "xhcs-1",
+   "audio": "audio/xhcs-1.wav"
   },
   {
    "voice": "af_sarah",
@@ -9823,7 +11264,8 @@
     "Bacteria cannot evolve, so resistance is caused by doctors making mistakes."
    ],
    "answer": 2,
-   "id": "xhcs-2"
+   "id": "xhcs-2",
+   "audio": "audio/xhcs-2.wav"
   },
   {
    "voice": "bm_lewis",
@@ -9835,7 +11277,8 @@
     "The Amazon produces no oxygen and has few species, so clearing it is harmless."
    ],
    "answer": 0,
-   "id": "xhcs-3"
+   "id": "xhcs-3",
+   "audio": "audio/xhcs-3.wav"
   },
   {
    "voice": "af_nicole",
@@ -9847,7 +11290,8 @@
     "Only students living on campus may take online courses."
    ],
    "answer": 1,
-   "id": "xhcs-4"
+   "id": "xhcs-4",
+   "audio": "audio/xhcs-4.wav"
   },
   {
    "voice": "af_heart",
@@ -9859,7 +11303,8 @@
     "Curie avoided radiation because its dangers were well known."
    ],
    "answer": 2,
-   "id": "xhcs-5"
+   "id": "xhcs-5",
+   "audio": "audio/xhcs-5.wav"
   },
   {
    "voice": "am_michael",
@@ -9871,7 +11316,8 @@
     "Librarians say libraries weaken community life."
    ],
    "answer": 0,
-   "id": "xhcs-6"
+   "id": "xhcs-6",
+   "audio": "audio/xhcs-6.wav"
   },
   {
    "voice": "bf_emma",
@@ -9883,7 +11329,8 @@
     "Fertilisers boost yields but can cause pollution, so some farmers use crop rotation to protect soil with fewer chemicals."
    ],
    "answer": 3,
-   "id": "xhcs-7"
+   "id": "xhcs-7",
+   "audio": "audio/xhcs-7.wav"
   },
   {
    "voice": "am_adam",
@@ -9895,7 +11342,8 @@
     "Aqueducts were used to move armies across the empire."
    ],
    "answer": 2,
-   "id": "xhcs-8"
+   "id": "xhcs-8",
+   "audio": "audio/xhcs-8.wav"
   },
   {
    "voice": "af_bella",
@@ -9907,7 +11355,8 @@
     "Forgetting is harmful, so psychologists advise avoiding any breaks."
    ],
    "answer": 1,
-   "id": "xhcs-9"
+   "id": "xhcs-9",
+   "audio": "audio/xhcs-9.wav"
   },
   {
    "voice": "bm_george",
@@ -9919,7 +11368,8 @@
     "Coral is strengthened by large numbers of tourists, so islands encourage them."
    ],
    "answer": 2,
-   "id": "xhcs-10"
+   "id": "xhcs-10",
+   "audio": "audio/xhcs-10.wav"
   },
   {
    "voice": "af_sarah",
@@ -9931,7 +11381,8 @@
     "Refrigerators became common in the eighteenth century and made food last for months by drying it."
    ],
    "answer": 1,
-   "id": "xhcs-11"
+   "id": "xhcs-11",
+   "audio": "audio/xhcs-11.wav"
   },
   {
    "voice": "bm_lewis",
@@ -9943,7 +11394,8 @@
     "Pensions are growing stronger because fewer people are working."
    ],
    "answer": 0,
-   "id": "xhcs-12"
+   "id": "xhcs-12",
+   "audio": "audio/xhcs-12.wav"
   },
   {
    "voice": "af_nicole",
@@ -9955,7 +11407,8 @@
     "Jazz emerged in New Orleans from mixed traditions, prized improvisation, and later shaped many popular styles."
    ],
    "answer": 3,
-   "id": "xhcs-13"
+   "id": "xhcs-13",
+   "audio": "audio/xhcs-13.wav"
   }
  ],
  "smw": [
@@ -10008,7 +11461,8 @@
     "stadium"
    ],
    "answer": 1,
-   "id": "xsmw-1"
+   "id": "xsmw-1",
+   "audio": "audio/xsmw-1.wav"
   },
   {
    "voice": "am_adam",
@@ -10020,7 +11474,8 @@
     "opponent"
    ],
    "answer": 2,
-   "id": "xsmw-2"
+   "id": "xsmw-2",
+   "audio": "audio/xsmw-2.wav"
   },
   {
    "voice": "af_bella",
@@ -10032,7 +11487,8 @@
     "entrance"
    ],
    "answer": 0,
-   "id": "xsmw-3"
+   "id": "xsmw-3",
+   "audio": "audio/xsmw-3.wav"
   },
   {
    "voice": "bm_george",
@@ -10044,7 +11500,8 @@
     "rise"
    ],
    "answer": 3,
-   "id": "xsmw-4"
+   "id": "xsmw-4",
+   "audio": "audio/xsmw-4.wav"
   },
   {
    "voice": "af_sarah",
@@ -10056,7 +11513,8 @@
     "engine"
    ],
    "answer": 2,
-   "id": "xsmw-5"
+   "id": "xsmw-5",
+   "audio": "audio/xsmw-5.wav"
   },
   {
    "voice": "bm_lewis",
@@ -10068,7 +11526,8 @@
     "loud headphones"
    ],
    "answer": 1,
-   "id": "xsmw-6"
+   "id": "xsmw-6",
+   "audio": "audio/xsmw-6.wav"
   },
   {
    "voice": "af_nicole",
@@ -10080,7 +11539,8 @@
     "infection"
    ],
    "answer": 3,
-   "id": "xsmw-7"
+   "id": "xsmw-7",
+   "audio": "audio/xsmw-7.wav"
   },
   {
    "voice": "af_heart",
@@ -10092,7 +11552,8 @@
     "evening news"
    ],
    "answer": 0,
-   "id": "xsmw-8"
+   "id": "xsmw-8",
+   "audio": "audio/xsmw-8.wav"
   },
   {
    "voice": "am_michael",
@@ -10104,7 +11565,8 @@
     "refrigeration"
    ],
    "answer": 1,
-   "id": "xsmw-9"
+   "id": "xsmw-9",
+   "audio": "audio/xsmw-9.wav"
   },
   {
    "voice": "bf_emma",
@@ -10116,7 +11578,8 @@
     "musical"
    ],
    "answer": 2,
-   "id": "xsmw-10"
+   "id": "xsmw-10",
+   "audio": "audio/xsmw-10.wav"
   },
   {
    "voice": "am_adam",
@@ -10128,7 +11591,8 @@
     "furniture"
    ],
    "answer": 0,
-   "id": "xsmw-11"
+   "id": "xsmw-11",
+   "audio": "audio/xsmw-11.wav"
   },
   {
    "voice": "af_bella",
@@ -10140,7 +11604,8 @@
     "gradually"
    ],
    "answer": 3,
-   "id": "xsmw-12"
+   "id": "xsmw-12",
+   "audio": "audio/xsmw-12.wav"
   },
   {
    "voice": "bm_george",
@@ -10152,7 +11617,8 @@
     "engine"
    ],
    "answer": 2,
-   "id": "xsmw-13"
+   "id": "xsmw-13",
+   "audio": "audio/xsmw-13.wav"
   },
   {
    "voice": "af_sarah",
@@ -10164,7 +11630,8 @@
     "vehicles"
    ],
    "answer": 1,
-   "id": "xsmw-14"
+   "id": "xsmw-14",
+   "audio": "audio/xsmw-14.wav"
   },
   {
    "voice": "bm_lewis",
@@ -10176,7 +11643,8 @@
     "climate"
    ],
    "answer": 3,
-   "id": "xsmw-15"
+   "id": "xsmw-15",
+   "audio": "audio/xsmw-15.wav"
   },
   {
    "voice": "af_nicole",
@@ -10188,7 +11656,8 @@
     "beaches"
    ],
    "answer": 0,
-   "id": "xsmw-16"
+   "id": "xsmw-16",
+   "audio": "audio/xsmw-16.wav"
   },
   {
    "voice": "af_heart",
@@ -10200,7 +11669,8 @@
     "mile"
    ],
    "answer": 1,
-   "id": "xsmw-17"
+   "id": "xsmw-17",
+   "audio": "audio/xsmw-17.wav"
   }
  ],
  "l_fib": [
@@ -10246,7 +11716,8 @@
     20,
     29,
     34
-   ]
+   ],
+   "audio": "audio/xlfib-1.wav"
   },
   {
    "id": "xlfib-2",
@@ -10260,7 +11731,8 @@
     28,
     32,
     40
-   ]
+   ],
+   "audio": "audio/xlfib-2.wav"
   },
   {
    "id": "xlfib-3",
@@ -10273,7 +11745,8 @@
     27,
     39,
     42
-   ]
+   ],
+   "audio": "audio/xlfib-3.wav"
   },
   {
    "id": "xlfib-4",
@@ -10286,7 +11759,8 @@
     21,
     24,
     40
-   ]
+   ],
+   "audio": "audio/xlfib-4.wav"
   },
   {
    "id": "xlfib-5",
@@ -10300,7 +11774,8 @@
     37,
     38,
     42
-   ]
+   ],
+   "audio": "audio/xlfib-5.wav"
   },
   {
    "id": "xlfib-6",
@@ -10313,7 +11788,8 @@
     26,
     38,
     42
-   ]
+   ],
+   "audio": "audio/xlfib-6.wav"
   },
   {
    "id": "xlfib-7",
@@ -10326,7 +11802,8 @@
     26,
     28,
     38
-   ]
+   ],
+   "audio": "audio/xlfib-7.wav"
   },
   {
    "id": "xlfib-8",
@@ -10339,7 +11816,8 @@
     29,
     32,
     42
-   ]
+   ],
+   "audio": "audio/xlfib-8.wav"
   },
   {
    "id": "xlfib-9",
@@ -10352,7 +11830,8 @@
     33,
     36,
     40
-   ]
+   ],
+   "audio": "audio/xlfib-9.wav"
   },
   {
    "id": "xlfib-10",
@@ -10366,7 +11845,8 @@
     15,
     28,
     35
-   ]
+   ],
+   "audio": "audio/xlfib-10.wav"
   },
   {
    "id": "xlfib-11",
@@ -10379,7 +11859,8 @@
     31,
     33,
     41
-   ]
+   ],
+   "audio": "audio/xlfib-11.wav"
   },
   {
    "id": "xlfib-12",
@@ -10392,7 +11873,8 @@
     24,
     31,
     43
-   ]
+   ],
+   "audio": "audio/xlfib-12.wav"
   },
   {
    "id": "xlfib-13",
@@ -10406,7 +11888,8 @@
     35,
     37,
     40
-   ]
+   ],
+   "audio": "audio/xlfib-13.wav"
   },
   {
    "id": "xlfib-14",
@@ -10419,7 +11902,8 @@
     19,
     27,
     37
-   ]
+   ],
+   "audio": "audio/xlfib-14.wav"
   },
   {
    "id": "xlfib-15",
@@ -10432,7 +11916,8 @@
     30,
     36,
     42
-   ]
+   ],
+   "audio": "audio/xlfib-15.wav"
   },
   {
    "id": "xlfib-16",
@@ -10446,7 +11931,8 @@
     29,
     32,
     41
-   ]
+   ],
+   "audio": "audio/xlfib-16.wav"
   },
   {
    "id": "xlfib-17",
@@ -10459,7 +11945,8 @@
     16,
     24,
     34
-   ]
+   ],
+   "audio": "audio/xlfib-17.wav"
   },
   {
    "id": "xlfib-18",
@@ -10472,7 +11959,8 @@
     28,
     31,
     34
-   ]
+   ],
+   "audio": "audio/xlfib-18.wav"
   }
  ],
  "hiw": [
@@ -10545,7 +12033,8 @@
      "i": 28,
      "shown": "need"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-1.wav"
   },
   {
    "id": "xhiw-2",
@@ -10568,7 +12057,8 @@
      "i": 19,
      "shown": "difficult"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-2.wav"
   },
   {
    "id": "xhiw-3",
@@ -10591,7 +12081,8 @@
      "i": 23,
      "shown": "warm"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-3.wav"
   },
   {
    "id": "xhiw-4",
@@ -10614,7 +12105,8 @@
      "i": 20,
      "shown": "spend"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-4.wav"
   },
   {
    "id": "xhiw-5",
@@ -10637,7 +12129,8 @@
      "i": 23,
      "shown": "examples"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-5.wav"
   },
   {
    "id": "xhiw-6",
@@ -10660,7 +12153,8 @@
      "i": 29,
      "shown": "security."
     }
-   ]
+   ],
+   "audio": "audio/xhiw-6.wav"
   },
   {
    "id": "xhiw-7",
@@ -10683,7 +12177,8 @@
      "i": 24,
      "shown": "walking"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-7.wav"
   },
   {
    "id": "xhiw-8",
@@ -10706,7 +12201,8 @@
      "i": 21,
      "shown": "respond"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-8.wav"
   },
   {
    "id": "xhiw-9",
@@ -10729,7 +12225,8 @@
      "i": 20,
      "shown": "reviewing"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-9.wav"
   },
   {
    "id": "xhiw-10",
@@ -10752,7 +12249,8 @@
      "i": 28,
      "shown": "almost"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-10.wav"
   },
   {
    "id": "xhiw-11",
@@ -10775,7 +12273,8 @@
      "i": 26,
      "shown": "reduce"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-11.wav"
   },
   {
    "id": "xhiw-12",
@@ -10798,7 +12297,8 @@
      "i": 24,
      "shown": "sell"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-12.wav"
   },
   {
    "id": "xhiw-13",
@@ -10821,7 +12321,8 @@
      "i": 24,
      "shown": "encouraged"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-13.wav"
   },
   {
    "id": "xhiw-14",
@@ -10844,7 +12345,8 @@
      "i": 23,
      "shown": "appealing"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-14.wav"
   },
   {
    "id": "xhiw-15",
@@ -10867,7 +12369,8 @@
      "i": 25,
      "shown": "dependable"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-15.wav"
   },
   {
    "id": "xhiw-16",
@@ -10890,7 +12393,8 @@
      "i": 29,
      "shown": "powerful."
     }
-   ]
+   ],
+   "audio": "audio/xhiw-16.wav"
   },
   {
    "id": "xhiw-17",
@@ -10913,7 +12417,8 @@
      "i": 28,
      "shown": "length"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-17.wav"
   },
   {
    "id": "xhiw-18",
@@ -10936,7 +12441,8 @@
      "i": 23,
      "shown": "rare"
     }
-   ]
+   ],
+   "audio": "audio/xhiw-18.wav"
   }
  ]
 }
