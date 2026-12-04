@@ -189,24 +189,26 @@ def api_update(force: int = 0):
         try:
             import httpx
             hdr = {"User-Agent": "PTE-Master-App"}
-            # 1) the release page redirect has no rate limit: .../releases/latest -> .../releases/tag/v1.2.0
-            r = httpx.get(f"https://github.com/{REPO}/releases/latest", timeout=8, headers=hdr, follow_redirects=False)
-            loc = r.headers.get("location", "")
-            m = re.search(r"/releases/tag/v?([\w.\-]+)$", loc)
-            if not m:
-                raise ValueError("no release found")
-            tag = m.group(1)
-            d = {"latest": tag, "url": f"https://github.com/{REPO}/releases/tag/v{tag}",
-                 "installer": f"https://github.com/{REPO}/releases/download/v{tag}/PTE-Master-Setup-{tag}.exe", "notes": "", "name": f"PTE Master v{tag}"}
-            # 2) release notes from the API when it is not rate-limited (optional)
+            d = None
+            # 1) the releases API (exact and up to date; limited to 60 checks an hour per internet connection)
             try:
-                j = httpx.get(f"https://api.github.com/repos/{REPO}/releases/tags/v{tag}", timeout=5, headers=hdr).json()
+                j = httpx.get(f"https://api.github.com/repos/{REPO}/releases/latest", timeout=6, headers=hdr).json()
                 if j.get("tag_name"):
-                    d["notes"] = (j.get("body") or "")[:1500]
+                    tag = j["tag_name"].lstrip("v")
                     exe = next((a["browser_download_url"] for a in j.get("assets", []) if a["name"].lower().endswith(".exe")), None)
-                    d["installer"] = exe or d["url"]
+                    d = {"latest": tag, "url": j.get("html_url"), "installer": exe or j.get("html_url"),
+                         "notes": (j.get("body") or "")[:1500], "name": j.get("name") or f"PTE Master v{tag}"}
             except Exception:
                 pass
+            # 2) fallback with no rate limit: the release page redirect .../releases/latest -> .../releases/tag/v1.2.0
+            if d is None:
+                r = httpx.get(f"https://github.com/{REPO}/releases/latest", timeout=8, headers=hdr, follow_redirects=False)
+                m = re.search(r"/releases/tag/v?([\w.\-]+)$", r.headers.get("location", ""))
+                if not m:
+                    raise ValueError("no release found")
+                tag = m.group(1)
+                d = {"latest": tag, "url": f"https://github.com/{REPO}/releases/tag/v{tag}",
+                     "installer": f"https://github.com/{REPO}/releases/download/v{tag}/PTE-Master-Setup-{tag}.exe", "notes": "", "name": f"PTE Master v{tag}"}
             _upd.update(t=time.time(), data=d)
         except Exception as e:
             return {"current": current, "newer": False, "error": f"Could not check for updates ({type(e).__name__}). Check your internet connection."}
