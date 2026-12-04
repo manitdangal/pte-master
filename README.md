@@ -32,7 +32,7 @@ Everything runs **on your own computer**. No account, no internet needed after s
 Requirements: Python 3.12+, Node.js 18+, about 6 GB of disk space. An NVIDIA GPU is recommended.
 
 ```powershell
-git clone https://github.com/<you>/pte-master.git
+git clone https://github.com/manitdangal/pte-master.git
 cd pte-master
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
