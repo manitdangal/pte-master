@@ -1,10 +1,10 @@
 """PTE Master - local practice app server (FastAPI). Run: python server.py  -> http://127.0.0.1:8765"""
-import os, sys, json, re, time, hashlib, tempfile, threading, datetime, traceback
+import os, sys, json, re, time, hashlib, tempfile, threading, datetime, traceback, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "backend"))
-from fastapi import FastAPI, UploadFile, File, Form, Request
+from fastapi import FastAPI, UploadFile, File, Form, Request, Body
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 import uvicorn
@@ -21,7 +21,7 @@ app = FastAPI()
 
 # ------------------------------------------------------------------ TTS (Kokoro, offline)
 _tts = None
-_tts_lock = threading.Lock()
+_tts_lock = threading.RLock()  # re-entrant: synth() holds it while calling tts_engine()
 
 
 def tts_engine():
@@ -87,9 +87,46 @@ def api_ipa(words: str = ""):
     return out
 
 
+WARM = {"whisper": False, "sounds": False, "voice": False, "ai": False}
+
+
+def warm_all():
+    """Load and run every model once, so the first real answer is as fast as the rest."""
+    import numpy as np
+    try:
+        scoring.model()
+        rng = np.random.default_rng(0)
+        noise = (rng.standard_normal(16000 * 2) * 0.05).astype(np.float32)
+        list(scoring.model().transcribe(noise, language="en", beam_size=1)[0])
+        WARM["whisper"] = True
+    except Exception:
+        traceback.print_exc()
+    try:
+        synth("Hello, welcome to PTE Master.", "af_heart", 1.0)
+        WARM["voice"] = True
+    except Exception:
+        traceback.print_exc()
+    try:
+        import phonemes
+        if phonemes.available():
+            phonemes.expected("hello"); phonemes.ipa_with_stress("hello")
+            phonemes.recognise((np.random.default_rng(1).standard_normal(16000) * 0.05).astype(np.float32))
+            WARM["sounds"] = True
+    except Exception:
+        traceback.print_exc()
+    WARM["speech_done"] = True  # even if a part failed, stop showing "warming up"
+    try:
+        if llm.available():
+            llm.ask_json("Reply with JSON.", 'Return {"ok": true}', timeout=120)
+            WARM["ai"] = True
+    except Exception:
+        traceback.print_exc()
+    WARM["ai_done"] = True
+
+
 @app.get("/api/status")
 def api_status():
-    return {"llm": llm.available(), "whisper_loaded": scoring._model is not None,
+    return {"llm": llm.available(), "whisper_loaded": scoring._model is not None, "warm": WARM,
             "bank": (CONTENT / "bank.json").exists()}
 
 
@@ -136,9 +173,77 @@ def api_progress():
     return read_progress()
 
 
+REPO = "manitdangal/pte-master"
+_upd = {"t": 0, "data": None}
+
+
+def _ver(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v or "0")[:3]) or (0,)
+
+
+@app.get("/api/update")
+def api_update(force: int = 0):
+    """Is there a newer release on GitHub? Cached for 6 hours. Works offline (just says no update)."""
+    current = (ROOT / "VERSION").read_text(encoding="utf-8").strip() if (ROOT / "VERSION").exists() else "0"
+    if force or not _upd["data"] or time.time() - _upd["t"] > 6 * 3600:
+        try:
+            import httpx
+            hdr = {"User-Agent": "PTE-Master-App"}
+            # 1) the release page redirect has no rate limit: .../releases/latest -> .../releases/tag/v1.2.0
+            r = httpx.get(f"https://github.com/{REPO}/releases/latest", timeout=8, headers=hdr, follow_redirects=False)
+            loc = r.headers.get("location", "")
+            m = re.search(r"/releases/tag/v?([\w.\-]+)$", loc)
+            if not m:
+                raise ValueError("no release found")
+            tag = m.group(1)
+            d = {"latest": tag, "url": f"https://github.com/{REPO}/releases/tag/v{tag}",
+                 "installer": f"https://github.com/{REPO}/releases/download/v{tag}/PTE-Master-Setup-{tag}.exe", "notes": "", "name": f"PTE Master v{tag}"}
+            # 2) release notes from the API when it is not rate-limited (optional)
+            try:
+                j = httpx.get(f"https://api.github.com/repos/{REPO}/releases/tags/v{tag}", timeout=5, headers=hdr).json()
+                if j.get("tag_name"):
+                    d["notes"] = (j.get("body") or "")[:1500]
+                    exe = next((a["browser_download_url"] for a in j.get("assets", []) if a["name"].lower().endswith(".exe")), None)
+                    d["installer"] = exe or d["url"]
+            except Exception:
+                pass
+            _upd.update(t=time.time(), data=d)
+        except Exception as e:
+            return {"current": current, "newer": False, "error": f"Could not check for updates ({type(e).__name__}). Check your internet connection."}
+    d = _upd["data"]
+    return {"current": current, **d, "newer": _ver(d["latest"]) > _ver(current)}
+
+
+@app.post("/api/reset")
+def api_reset():
+    """Start again from zero. A backup is kept so the reset can be undone."""
+    with _plock:
+        bdir = DATA / "backups"; bdir.mkdir(exist_ok=True)
+        if PROGRESS.exists():
+            shutil.copy(PROGRESS, bdir / f"progress-{datetime.datetime.now():%Y%m%d-%H%M%S}.json")
+        write_progress({"start_date": None, "attempts": [], "plan_done": {}, "vocab": [], "weak_words": {}})
+        removed = 0
+        for f in (DATA / "recordings").glob("*.wav"):
+            try:
+                f.unlink(); removed += 1
+            except OSError:
+                pass
+    return {"ok": True, "recordings_removed": removed}
+
+
+@app.post("/api/reset/undo")
+def api_reset_undo():
+    bdir = DATA / "backups"
+    backups = sorted(bdir.glob("progress-*.json")) if bdir.exists() else []
+    if not backups:
+        return JSONResponse({"error": "No backup to restore."}, status_code=404)
+    with _plock:
+        shutil.copy(backups[-1], PROGRESS)
+    return {"ok": True, "restored": backups[-1].name}
+
+
 @app.post("/api/progress")
-async def api_progress_set(req: Request):
-    body = await req.json()
+def api_progress_set(body: dict = Body(...)):
     with _plock:
         p = read_progress()
         for k in ("start_date", "plan_done", "vocab", "settings", "weak_words"):
@@ -149,20 +254,66 @@ async def api_progress_set(req: Request):
 
 
 # ------------------------------------------------------------------ speaking
+def _prompt_info(task, it):
+    if task == "summarize_group_discussion":
+        return "\n".join(f"{t['speaker']}: {t['text']}" for t in it.get("turns", []))
+    return it.get("prompt_info") or it.get("description") or it.get("script") or it.get("situation") or ""
+
+
+def _grade_content(task, it, transcript):
+    if not transcript.strip():
+        return {"content": 0, "score": 0, "max": 6, "feedback": "No speech detected."}
+    if not llm.available():
+        return {"content": None, "score": None, "max": 6, "feedback": "Start the AI examiner (Ollama) to get content scoring."}
+    try:
+        c = llm.grade_speaking_content(task, _prompt_info(task, it), it.get("keypoints", []), transcript)
+        c["max"] = 6; c["score"] = c.get("content")
+        return c
+    except Exception as e:
+        return {"content": None, "score": None, "max": 6, "feedback": f"AI grading failed: {e}"}
+
+
+def _open_estimate(content, pron5, flu5, transcript):
+    if not transcript.strip():
+        return 10
+    c = content.get("score") if content else None
+    cfrac = (c / 6) if isinstance(c, (int, float)) else 0.5
+    return scoring.to90(0.34 * cfrac + 0.33 * pron5 / 5 + 0.33 * flu5 / 5)
+
+
+def _weak_words(res):
+    out = []
+    for r in res.get("rows", []):
+        if r["status"] in ("misheard", "unclear") or (r.get("score") is not None and r["score"] < 60 and r["status"] != "missed"):
+            out.append(r["word"])
+    if "rows" not in res:
+        out += [w["w"] for w in res.get("words", []) if w.get("p", 1) < 0.45 or (w.get("score") is not None and w["score"] < 60)]
+    return out
+
+
+def _log_speaking(task, it, res):
+    log_attempt(task, it.get("id"), res.get("estimate90"), {
+        "pron": res.get("pronunciation", {}).get("score"), "flu": res.get("fluency", {}).get("score"),
+        "content": res.get("content", {}).get("score") if isinstance(res.get("content"), dict) else None},
+        weak=_weak_words(res))
+
+
 @app.post("/api/speak")
-async def api_speak(audio: UploadFile = File(...), task: str = Form(...), item: str = Form("{}")):
+def api_speak(audio: UploadFile = File(...), task: str = Form(...), item: str = Form("{}"), defer: str = Form("")):
+    """Scores a spoken answer. With defer=1 the slow AI content grading is skipped here; the app then calls
+    /api/content so the speech scores appear at once and the content feedback a few seconds later."""
+    t0 = time.time()
     it = json.loads(item or "{}")
     raw = tempfile.NamedTemporaryFile(delete=False, suffix=".webm")
-    raw.write(await audio.read()); raw.close()
-    wav = str(DATA / "recordings" / f"{task}_{int(time.time())}.wav")
+    raw.write(audio.file.read()); raw.close()
+    wav = str(DATA / "recordings" / f"{task}_{int(time.time() * 1000)}.wav")
     try:
         scoring.to_wav(raw.name, wav)
     finally:
         os.unlink(raw.name)
     try:
         if task in ("read_aloud", "repeat_sentence", "pron_drill", "shadowing"):
-            ref = it.get("text", "")
-            res = scoring.score_reference(task if task != "shadowing" else "repeat_sentence", ref, wav)
+            res = scoring.score_reference(task if task != "shadowing" else "repeat_sentence", it.get("text", ""), wav)
             if task == "shadowing":
                 res["task"] = "shadowing"
         elif task == "answer_short_question":
@@ -171,36 +322,32 @@ async def api_speak(audio: UploadFile = File(...), task: str = Form(...), item: 
                 if res["transcript"] else {"correct": False, "why": "No answer heard."}
             res["estimate90"] = 90 if res["answer"]["correct"] else 10
         else:
-            rate = (1.9, 3.4)
-            res = scoring.score_open(task, wav, rate)
-            prompt_info = it.get("prompt_info") or it.get("description") or it.get("script") or it.get("situation") or ""
-            if task == "summarize_group_discussion":
-                prompt_info = "\n".join(f"{t['speaker']}: {t['text']}" for t in it.get("turns", []))
-            if res["transcript"].strip() and llm.available():
-                try:
-                    res["content"] = llm.grade_speaking_content(task, prompt_info, it.get("keypoints", []), res["transcript"])
-                    res["content"]["max"] = 6
-                except Exception as e:
-                    res["content"] = {"content": None, "feedback": f"LLM grading failed: {e}"}
+            res = scoring.score_open(task, wav, (1.9, 3.4))
+            if defer and res["transcript"].strip() and llm.available():
+                res["content"] = {"pending": True, "max": 6, "score": None}
             else:
-                res["content"] = {"content": 0 if not res["transcript"].strip() else None, "max": 6,
-                                  "feedback": "No speech detected." if not res["transcript"].strip() else "Start Ollama to get content scoring."}
-            c = res["content"].get("content")
-            cfrac = (c / 6) if isinstance(c, (int, float)) else 0.5
-            res["content"]["score"] = c
-            res["estimate90"] = scoring.to90(0.34 * cfrac + 0.33 * res["pronunciation"]["score"] / 5 + 0.33 * res["fluency"]["score"] / 5)
-            if not res["transcript"].strip():
-                res["estimate90"] = 10
+                res["content"] = _grade_content(task, it, res["transcript"])
+            res["estimate90"] = _open_estimate(res["content"], res["pronunciation"]["score"], res["fluency"]["score"], res["transcript"])
         res["recording"] = "/recordings/" + Path(wav).name
-        log_attempt(task, it.get("id"), res.get("estimate90"), {
-            "pron": res.get("pronunciation", {}).get("score"), "flu": res.get("fluency", {}).get("score"),
-            "content": res.get("content", {}).get("score") if isinstance(res.get("content"), dict) else None},
-            weak=[r["word"] for r in res.get("rows", []) if r["status"] in ("misheard", "unclear")] +
-                 [w["w"] for w in res.get("words", []) if w["p"] < 0.45 and "rows" not in res])
+        res["seconds"] = round(time.time() - t0, 2)
+        if not (isinstance(res.get("content"), dict) and res["content"].get("pending")):
+            _log_speaking(task, it, res)
         return res
     except Exception as e:
         traceback.print_exc()
         return JSONResponse({"error": str(e)}, status_code=500)
+
+
+@app.post("/api/content")
+def api_content(b: dict = Body(...)):
+    """Second half of a deferred /api/speak: AI content grading + final estimate, then the attempt is saved."""
+    task, it, res = b["task"], b.get("item", {}), b.get("result", {})
+    content = _grade_content(task, it, res.get("transcript", ""))
+    est = _open_estimate(content, res.get("pronunciation", {}).get("score", 0), res.get("fluency", {}).get("score", 0),
+                         res.get("transcript", ""))
+    res.update(content=content, estimate90=est)
+    _log_speaking(task, it, res)
+    return {"content": content, "estimate90": est}
 
 
 # ------------------------------------------------------------------ writing / typing
@@ -212,6 +359,9 @@ def spell():
     if _spell is None:
         from spellchecker import SpellChecker
         _spell = SpellChecker()
+        _spell.word_frequency.load_words(["apps", "app", "online", "email", "emails", "smartphone", "smartphones", "internet",
+                                          "website", "websites", "wifi", "blog", "blogs", "covid", "laptop", "laptops", "selfie",
+                                          "ebook", "ebooks", "podcast", "podcasts", "startup", "startups", "cyber", "cyberbullying"])
     return _spell
 
 
@@ -229,9 +379,33 @@ def norm_words(t):
     return [w.lower().strip("'") for w in words_of(t)]
 
 
+def _grade_with_measures(task, grade_fn, text, weights):
+    """Run the AI examiner and the measured analysis at the same time, then blend them."""
+    from concurrent.futures import ThreadPoolExecutor
+    import writing
+    with ThreadPoolExecutor(2) as ex:
+        f1 = ex.submit(grade_fn)
+        f2 = ex.submit(writing.analyse, text, task)
+        try:
+            g = f1.result()
+        except Exception as e:
+            traceback.print_exc(); g = {"feedback": f"AI examiner error: {e}"}
+        try:
+            m = f2.result()
+        except Exception:
+            traceback.print_exc(); m = {}
+    g = writing.blend(m, g, weights, text)
+    g["measures"] = {k: m.get(k) for k in ("errors_per_100", "linkers", "academic_words", "avg_sentence_len", "paragraphs", "sentences") if k in m}
+    if m.get("proofread"):
+        g["proofread"] = m["proofread"]
+    for k in ("content", "grammar", "vocabulary", "development_structure_coherence", "general_linguistic_range"):
+        if k in g and g[k] is None:
+            g[k] = 0
+    return g
+
+
 @app.post("/api/write")
-async def api_write(req: Request):
-    b = await req.json()
+def api_write(b: dict = Body(...)):
     task, it, text = b["task"], b.get("item", {}), b.get("text", "")
     wc = len(words_of(text))
     res = {"task": task, "words": wc}
@@ -266,13 +440,15 @@ async def api_write(req: Request):
             res["tips"] = tips
             res["estimate90"] = scoring.to90(got / max(1, len(ref)))
         elif task == "summarize_written_text":
-            sents = len([s for s in re.split(r"[.!?]+(?:\s|$)", text.strip()) if s.strip()])
+            t1 = re.sub(r"\b(e\.g|i\.e|etc|Dr|Mr|Mrs|Ms|Prof|vs|approx|U\.S|U\.K)\.", lambda m: m.group(0).replace(".", ""), text.strip(), flags=re.I)
+            sents = len([s for s in re.split(r"[.!?]+(?:\s|$)", t1) if s.strip()])
             form = 1 if (5 <= wc <= 75 and sents == 1) else 0
             res.update(form=form, sentences=sents, spelling=spelling_errors(text))
             if form == 0:
                 res["form_problem"] = "Must be exactly ONE sentence with 5-75 words (one full stop at the very end). Otherwise you score ZERO for everything."
             if llm.available() and wc:
-                g = llm.grade_swt(it.get("passage", ""), text, wc, sents)
+                g = _grade_with_measures(task, lambda: llm.grade_swt(it.get("passage", ""), text, wc, sents), text,
+                                         {"grammar": 1.0, "vocabulary": 0.5})
                 res.update(llm=g)
                 tot = (g["content"] / 4) * 0.5 + (g["grammar"] / 2) * 0.25 + (g["vocabulary"] / 2) * 0.25
                 res["estimate90"] = scoring.to90(tot * form)
@@ -283,10 +459,12 @@ async def api_write(req: Request):
             if form < 2:
                 res["form_problem"] = f"{wc} words. Aim for 200-300 words. Under 120 or over 380 words scores ZERO."
             if llm.available() and wc > 30:
-                g = llm.grade_essay(it.get("prompt", ""), text, wc)
+                g = _grade_with_measures(task, lambda: llm.grade_essay(it.get("prompt", ""), text, wc), text,
+                                         {"grammar": 1.0, "vocabulary": 0.6, "development_structure_coherence": 0.7, "general_linguistic_range": 0.7})
                 sp = max(0, 2 - len(res["spelling"]))
                 res.update(llm=g, spelling_score=sp)
-                tot = (g["content"] + g["development_structure_coherence"] + g["general_linguistic_range"] + g["grammar"] * 3 + g["vocabulary"] * 3 + form * 3 + sp * 3) / (6 + 6 + 6 + 6 + 6 + 6 + 6)
+                # real PTE essay traits: content 6, form 2, structure 6, grammar 2, range 6, vocabulary 2, spelling 2 = 26
+                tot = (g["content"] + form + g["development_structure_coherence"] + g["grammar"] + g["general_linguistic_range"] + g["vocabulary"] + sp) / 26
                 res["estimate90"] = scoring.to90(tot if form else 0)
         elif task == "summarize_spoken_text":
             form = 2 if 50 <= wc <= 70 else 1 if 40 <= wc <= 100 else 0
@@ -294,7 +472,8 @@ async def api_write(req: Request):
             if form < 2:
                 res["form_problem"] = f"{wc} words. Write 50-70 words. Under 40 or over 100 scores ZERO."
             if llm.available() and wc:
-                g = llm.grade_sst(it.get("script", ""), text, wc)
+                g = _grade_with_measures(task, lambda: llm.grade_sst(it.get("script", ""), text, wc), text,
+                                         {"grammar": 1.0, "vocabulary": 0.5})
                 sp = max(0, 2 - len(res["spelling"]))
                 res.update(llm=g, spelling_score=sp)
                 tot = (g["content"] / 4) * 0.4 + (g["grammar"] / 2) * 0.15 + (g["vocabulary"] / 2) * 0.15 + (form / 2) * 0.15 + (sp / 2) * 0.15
@@ -312,17 +491,15 @@ async def api_write(req: Request):
 
 
 @app.post("/api/objective")
-async def api_objective(req: Request):
+def api_objective(b: dict = Body(...)):
     """Reading / listening auto-marked tasks: client computes score, server just logs it."""
-    b = await req.json()
     log_attempt(b["task"], b.get("item_id"), b.get("estimate90"), {"score": b.get("score"), "max": b.get("max")})
     return {"ok": True}
 
 
 # ------------------------------------------------------------------ generate new practice items
 @app.post("/api/generate")
-async def api_generate(req: Request):
-    b = await req.json()
+def api_generate(b: dict = Body(...)):
     kind = b["kind"]
     if not llm.available():
         return JSONResponse({"error": "The local AI (Ollama) is not running."}, status_code=503)
@@ -336,8 +513,7 @@ async def api_generate(req: Request):
 
 
 @app.post("/api/grammar")
-async def api_grammar(req: Request):
-    b = await req.json()
+def api_grammar(b: dict = Body(...)):
     return llm.grammar_coach(b.get("text", ""))
 
 
@@ -348,5 +524,5 @@ app.mount("/", StaticFiles(directory=str(ROOT / "web"), html=True), name="web")
 
 if __name__ == "__main__":
     port = int(os.environ.get("PTE_PORT", "8765"))
-    threading.Thread(target=scoring.model, daemon=True).start()  # load Whisper in the background
+    threading.Thread(target=warm_all, daemon=True).start()  # load every model in the background
     uvicorn.run(app, host="127.0.0.1", port=port, log_level="warning")

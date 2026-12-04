@@ -1,6 +1,6 @@
 # PTE Master — offline PTE Academic practice app
 
-A free desktop app for preparing for **PTE Academic**: all **22 question types** with real exam timing, **word-by-word pronunciation scoring**, a local AI examiner, more than **1,100 practice questions**, a 30-day plan, and a full study book (PDF).
+A free desktop app for preparing for **PTE Academic**: all **22 question types** with real exam timing, **word-by-word pronunciation scoring**, a local AI examiner, more than **1,250 practice questions** (including exam-style questions on the topics that appear most often in the real test), a 30-day plan, and a full study book (PDF).
 
 Everything runs **on your own computer**. No account, no internet needed after setup, and your voice never leaves your PC.
 
@@ -27,9 +27,27 @@ Everything runs **on your own computer**. No account, no internet needed after s
 
 > Scores are **practice estimates** designed to behave like the PTE computer. They are not official Pearson scores.
 
-## Install (Windows 10/11)
+## Install (Windows 10/11): the easy way
 
-Requirements: Python 3.12+, Node.js 18+, about 6 GB of disk space. An NVIDIA GPU is recommended.
+1. Download **`PTE-Master-Setup-x.y.z.exe`** from the [latest release](https://github.com/manitdangal/pte-master/releases/latest).
+2. Run it. No admin rights are needed, and you don't need Python or Node.js.
+3. A setup window checks your computer and downloads what suits it (3–8 GB, one time only).
+
+| Your computer | Speech recogniser | AI examiner | Speed |
+|---|---|---|---|
+| NVIDIA GPU with 6 GB+ video memory | Whisper medium.en (GPU) | gemma3:4b | Speaking scored in about 1 s |
+| NVIDIA GPU with 4–6 GB | Whisper small.en (GPU) | gemma3:4b (16 GB RAM) or gemma3:1b | 1–3 s |
+| No NVIDIA GPU | Whisper small.en or base.en (CPU) | gemma3:4b (16 GB RAM) or gemma3:1b | 3–10 s; AI feedback 20–60 s |
+
+The choice is saved in `config.json` in the install folder. If a download fails, run **PTE Master - repair or re-download models** from the Start menu.
+
+**Updates:** the app checks GitHub when it starts. When a new version is out, it shows a banner with a **Download update** button. Run the new installer over the old one: your progress is kept.
+
+**Reset:** *My Progress → Reset all progress*. A backup is kept, so *Undo last reset* brings it back.
+
+## Install from source (developers)
+
+Requirements: Python 3.12+, Node.js 18+, about 6 GB of disk space.
 
 ```powershell
 git clone https://github.com/manitdangal/pte-master.git
@@ -37,7 +55,7 @@ cd pte-master
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
 
-Then open **PTE Master** from your desktop.
+Build the installer with Inno Setup 6: `ISCC.exe /DAppVersion=1.1.0 installer\pte-master.iss` (output in `dist\`).
 
 ## Project layout
 

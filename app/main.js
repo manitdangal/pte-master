@@ -19,7 +19,7 @@ function ping(url, timeout = 1500) {
 async function waitFor(url, ms) { const end = Date.now() + ms; while (Date.now() < end) { if (await ping(url)) return true; await new Promise(r => setTimeout(r, 500)); } return false; }
 
 function findPython() {
-  const cands = [process.env.PTE_PYTHON, "C:\\Python314\\python.exe", path.join(process.env.LOCALAPPDATA || "", "Programs\\Python\\Python314\\python.exe"), "python"];
+  const cands = [process.env.PTE_PYTHON, path.join(ROOT, "python", "python.exe"), "C:\\Python314\\python.exe", path.join(process.env.LOCALAPPDATA || "", "Programs\\Python\\Python314\\python.exe"), "python"];
   return cands.find(c => c && (c === "python" || fs.existsSync(c)));
 }
 
@@ -56,7 +56,15 @@ async function createWindows() {
     icon: path.join(__dirname, "icon.png"), webPreferences: { contextIsolation: true } });
   win.webContents.setWindowOpenHandler(({ url }) => { shell.openExternal(url); return { action: "deny" }; });
   if (!ok) {
-    dialog.showErrorBox("PTE Master", "The scoring server did not start. See data\\server.log in the app folder.");
+    const setup = path.join(ROOT, "installer", "setup_models.ps1");
+    const r = await dialog.showMessageBox({ type: "error", title: "PTE Master", buttons: ["Run setup now", "Close"], defaultId: 0,
+      message: "The speech checker did not start.",
+      detail: "Setup may not have finished downloading the models. Click 'Run setup now' to download what is missing (needs internet). Details are in data\\server.log." });
+    if (r.response === 0 && fs.existsSync(setup)) {
+      spawn("powershell.exe", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", setup], { detached: true, stdio: "ignore" }).unref();
+    }
+    if (splash) { splash.close(); splash = null; }
+    app.quit(); return;
   }
   await win.loadURL(URL);
   win.once("ready-to-show", () => {});

@@ -226,7 +226,7 @@ def build():
 
     # daily timetable + plan
     st += [Paragraph("Your daily time table", S["h1"]), P(plan.get("intro", ""))]
-    rows = [["Time", "Block", "What to do"]] + [[b["time"], b["what"], b["detail"]] for b in plan.get("daily_template", [])]
+    rows = [["Time", "Block", "What to do"]] + [[b["time"], b["what"].replace("🍽 ", ""), b["detail"]] for b in plan.get("daily_template", [])]
     st += [table(rows, [26 * mm, 40 * mm, 108 * mm]), Spacer(1, 4 * mm),
            P("Blocks marked core in the app are the ones never to skip. If you have less time on a day, keep the speaking blocks and Write From Dictation first.", "small"),
            PageBreak()]
@@ -234,7 +234,10 @@ def build():
     for i, d in enumerate(plan.get("days", []), 1):
         blk = [Paragraph(f"Day {i}: {clean(d.get('title', ''))}", S["h2"])]
         if d.get("focus"): blk.append(Paragraph("<b>Focus:</b> " + clean(d["focus"]), S["body"]))
-        rows = [["Time", "Task", "How"]] + [[b.get("time", ""), b.get("what", ""), b.get("detail", "")] for b in d.get("blocks", [])]
+        bl = list(d.get("blocks", []))
+        if all(re.match(r"\d\d:\d\d", b.get("time", "")) for b in bl):
+            bl = sorted(bl + plan.get("meals", []), key=lambda b: b["time"])
+        rows = [["Time", "Task", "How"]] + [[b.get("time", ""), b.get("what", "").replace("🍽 ", ""), b.get("detail", "")] for b in bl]
         blk.append(table(rows, [24 * mm, 56 * mm, 94 * mm]))
         if d.get("tips"): blk += [Spacer(1, 2 * mm)] + bullets(["Tip: " + t for t in d["tips"]])
         st += [KeepTogether(blk[:2])] + blk[2:]

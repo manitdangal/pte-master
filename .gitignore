@@ -9,3 +9,6 @@ data/
 __pycache__/
 *.pyc
 .claude/
+dist/
+config.json
+python/

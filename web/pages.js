@@ -10,6 +10,13 @@ const SKILL_OF = {
 const PAGES = {};
 
 /* ---------------- Today ---------------- */
+/* merge the two meal times into a day's schedule by time; meals get index -1 (not checklist items) */
+function withMeals(blocks) {
+  const rows = blocks.map((b, i) => [b, i]);
+  if (!blocks.every(b => /^\d\d:\d\d/.test(b.time || ""))) return rows;
+  (STATE.plan.meals || []).forEach(m => rows.push([m, -1]));
+  return rows.sort((a, b) => a[0].time.localeCompare(b[0].time));
+}
 PAGES.home = async (main) => {
   const p = await refreshProgress();
   const plan = STATE.plan;
@@ -28,7 +35,8 @@ PAGES.home = async (main) => {
   main.innerHTML = `<div class="row"><div><h2>Day ${dayN} of 30 — ${esc(day.title)}</h2><p class="sub">${esc(day.focus || "")}</p></div><span class="spacer"></span>
       <div class="kpi" style="text-align:right"><div class="big-num">${todays.length}</div><div class="k">attempts today</div></div></div>
     <div class="grid g4">${["Speaking", "Writing", "Reading", "Listening"].map(s => `<div class="card kpi"><div class="k">${s} (last 7 days)</div><div class="big-num" style="font-size:30px">${bySkill[s] ? Math.round(bySkill[s]) : "–"}</div></div>`).join("")}</div>
-    <div class="card"><h3 style="margin-top:0">Today's schedule</h3><div class="blocks">${(day.blocks || []).map((b, i) => `
+    <div class="card"><h3 style="margin-top:0">Today's schedule</h3><div class="blocks">${withMeals(day.blocks || []).map(([b, i]) => i < 0 ? `
+      <div class="block meal"><div class="time">${esc(b.time)}</div><div><b>${esc(b.what)}</b>${b.detail ? ` — ${esc(b.detail)}` : ""}</div></div>` : `
       <div class="block"><div class="time">${esc(b.time)}</div><div><label class="check ${done.includes(i) ? "done" : ""}"><input type="checkbox" data-i="${i}" ${done.includes(i) ? "checked" : ""}><span><b>${esc(b.what)}</b>${b.detail ? ` — ${esc(b.detail)}` : ""}</span></label>
       ${b.task ? `<button class="btn small ghost" data-open="${b.task}">Open ${esc(TASK[b.task]?.name || b.task)}</button>` : ""}${b.page ? `<button class="btn small ghost" data-page="${b.page}">Open</button>` : ""}</div></div>`).join("")}</div></div>
     ${day.tips ? `<div class="card"><h3 style="margin-top:0">Today's key technique</h3>${day.tips.map(t => `<p>• ${esc(t)}</p>`).join("")}</div>` : ""}
@@ -288,10 +296,20 @@ PAGES.progress = async (main) => {
   const dk = Object.keys(days).sort();
   const recent = p.attempts.filter(a => a.ts >= Date.now() / 1000 - 14 * 86400);
   main.innerHTML = `${scoreReportHTML("My predicted PTE score", examScores(recent), "Your last 14 days of practice, combined the way PTE combines task scores into the four skills.")}
-    <p class="sub">${p.attempts.length} attempts in total.</p>
+    <div class="row"><p class="sub" style="margin:0">${p.attempts.length} attempts in total.</p><span class="spacer"></span>
+      <button class="btn small ghost" id="undoReset">↩ Undo last reset</button><button class="btn small danger" id="resetAll">🗑 Reset all progress</button></div>
     <div class="card"><h3 style="margin-top:0">Average score per day</h3><canvas class="chart" id="ch" width="1000" height="220"></canvas></div>
     <div class="card"><h3 style="margin-top:0">By task</h3><table class="hist"><tr><th>Task</th><th>Attempts</th><th>Average</th><th>Last 5 average</th><th>Best</th></tr>
     ${TASKS.filter(t => by[t.key]).map(t => { const s = by[t.key].map(a => a.score); const l5 = s.slice(-5); return `<tr><td><a href="#/task/${t.key}">${esc(t.name)}</a></td><td>${s.length}</td><td>${Math.round(s.reduce((a, b) => a + b, 0) / s.length)}</td><td>${Math.round(l5.reduce((a, b) => a + b, 0) / l5.length)}</td><td>${Math.max(...s)}</td></tr>`; }).join("") || `<tr><td colspan=5>No attempts yet.</td></tr>`}</table></div>`;
+  $("#resetAll").onclick = async () => {
+    if (!confirm("Reset ALL progress?\n\nThis clears every score, your 30-day checklist, your problem words, your start date and your saved recordings.\n\nA backup is kept, so you can undo this with 'Undo last reset'.")) return;
+    const r = await API.post("/api/reset", {}); STATE.progress = null;
+    toast(`Progress reset (${r.recordings_removed} recordings removed). Starting fresh!`, 3500); location.hash = "#/home";
+  };
+  $("#undoReset").onclick = async () => {
+    try { const r = await API.post("/api/reset/undo", {}); if (r.error) throw new Error(r.error); toast("Your progress was restored.", 3000); route(); }
+    catch (e) { toast("Nothing to restore: " + e.message, 3000); }
+  };
   const c = $("#ch").getContext("2d"); const W = 1000, H = 220; c.clearRect(0, 0, W, H);
   c.strokeStyle = "#e3e7ee"; c.fillStyle = "#667085"; c.font = "12px Segoe UI";
   [10, 30, 50, 70, 90].forEach(v => { const y = H - 20 - (v - 10) / 80 * (H - 40); c.beginPath(); c.moveTo(40, y); c.lineTo(W - 10, y); c.stroke(); c.fillText(v, 10, y + 4); });
@@ -313,13 +331,36 @@ async function route() {
   try { await fn(main, arg); } catch (e) { console.error(e); main.innerHTML = `<div class="card">Error: ${esc(e.message)}</div>`; }
   window.scrollTo(0, 0);
 }
+/* ---------- updates from GitHub ---------- */
+async function checkUpdate(force) {
+  const v = $("#ver");
+  try {
+    const u = await API.get("/api/update" + (force ? "?force=1" : ""));
+    v.innerHTML = `Version ${esc(u.current)} · <a href="#" id="chkupd">${u.newer ? "<b>update available</b>" : "check for updates"}</a>`;
+    $("#chkupd").onclick = e => { e.preventDefault(); checkUpdate(true).then(r => { if (r && !r.newer) toast(r.error || "You have the latest version."); }); };
+    if (u.newer) showUpdateBanner(u);
+    return u;
+  } catch (e) { v.textContent = ""; }
+}
+function showUpdateBanner(u) {
+  if ($("#updbar") || sessionStorage.getItem("upd-later") === u.latest) return;
+  const bar = h(`<div id="updbar" class="updbar"><b>🎉 New version ${esc(u.latest)} is available</b> (you have ${esc(u.current)}).
+    <span class="spacer"></span>${u.notes ? `<button class="btn small ghost" id="updnotes">What's new</button>` : ""}
+    <button class="btn small" id="updget">⬇ Download update</button><button class="btn small ghost" id="updlater">Later</button></div>`);
+  document.body.prepend(bar);
+  $("#updget", bar).onclick = () => { window.open(u.installer || u.url, "_blank"); toast("The installer is downloading in your browser. Close PTE Master, then run it — your progress is kept.", 7000); };
+  $("#updlater", bar).onclick = () => { sessionStorage.setItem("upd-later", u.latest); bar.remove(); };
+  if ($("#updnotes", bar)) $("#updnotes", bar).onclick = () => alert(u.notes);
+}
 async function pollStatus() {
   try { const s = await API.get("/api/status");
-    $("#status").innerHTML = `<div><span class="status-dot ${s.whisper_loaded ? "on" : "off"}"></span>Speech checker ${s.whisper_loaded ? "ready" : "loading…"}</div><div><span class="status-dot ${s.llm ? "on" : "off"}"></span>AI examiner ${s.llm ? "ready" : "offline"}</div>`;
-    if (!s.whisper_loaded) setTimeout(pollStatus, 3000); else setTimeout(pollStatus, 30000);
+    const W = s.warm || {}; const speechReady = W.speech_done || (W.whisper && W.sounds && W.voice);
+    const n = ["whisper", "sounds", "voice"].filter(k => W[k]).length;
+    $("#status").innerHTML = `<div><span class="status-dot ${speechReady ? "on" : "off"}"></span>Speech checker ${speechReady ? "ready" : `warming up (${n}/3)…`}</div><div><span class="status-dot ${s.llm ? "on" : "off"}"></span>AI examiner ${s.llm ? (W.ai || W.ai_done ? "ready" : "warming up…") : "offline"}</div>`;
+    setTimeout(pollStatus, speechReady && (W.ai || W.ai_done || !s.llm) ? 30000 : 2500);
   } catch (e) { setTimeout(pollStatus, 3000); }
 }
 (async function init() {
   [STATE.bank, STATE.plan, STATE.guide] = await Promise.all([API.get("/api/bank"), API.get("/api/plan"), API.get("/api/guide")]);
-  window.addEventListener("hashchange", route); route(); pollStatus();
+  window.addEventListener("hashchange", route); route(); pollStatus(); checkUpdate(false);
 })();

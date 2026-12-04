@@ -23,6 +23,7 @@ let CURRENT_REC = null;
 function cancelAll() {
   RUN++;
   if (CURRENT_AUDIO) { try { CURRENT_AUDIO.pause(); } catch (e) { } CURRENT_AUDIO = null; }
+  if (typeof stopSound === "function") stopSound();
   if (CURRENT_REC) { try { CURRENT_REC.abort(); } catch (e) { } CURRENT_REC = null; }
   if (window.speechSynthesis) speechSynthesis.cancel();
 }
@@ -62,7 +63,57 @@ async function playInBox(box, url, { countdown = 3, label = "Audio" } = {}) {
   bar.style.width = "100%"; st.textContent = "Status: Completed";
   return true;
 }
-function playOnce(url) { const a = new Audio(url); a.play().catch(() => { }); return a; }
+/* ---------------- one reliable sound player (Web Audio) ----------------
+   Every "play" button goes through here: the file is downloaded and decoded once, the previous sound stops,
+   a word segment plays exactly from start to end, and a failure shows a message instead of silence. */
+const SND = { ctx: null, cache: new Map(), src: null, btn: null };
+function soundCtx() {
+  if (!SND.ctx) SND.ctx = new (window.AudioContext || window.webkitAudioContext)();
+  if (SND.ctx.state === "suspended") SND.ctx.resume();
+  return SND.ctx;
+}
+function loadSound(url) {
+  if (SND.cache.has(url)) { const p = SND.cache.get(url); SND.cache.delete(url); SND.cache.set(url, p); return p; }
+  const p = (async () => {
+    let lastErr;
+    for (let i = 0; i < 2; i++) {  // one retry: the voice engine can be busy for a moment
+      try {
+        const r = await fetch(url);
+        if (!r.ok) throw new Error("server said " + r.status);
+        const buf = await r.arrayBuffer();
+        if (buf.byteLength < 100) throw new Error("empty sound");
+        return await soundCtx().decodeAudioData(buf);
+      } catch (e) { lastErr = e; await sleep(400); }
+    }
+    throw lastErr;
+  })();
+  SND.cache.set(url, p);
+  p.catch(() => SND.cache.delete(url));
+  while (SND.cache.size > 40) SND.cache.delete(SND.cache.keys().next().value);
+  return p;
+}
+function stopSound() { try { SND.src && SND.src.stop(); } catch { } SND.src = null; if (SND.btn) SND.btn.classList.remove("playing"); SND.btn = null; }
+/** Play url (optionally only start..end seconds). Resolves when the sound ends. */
+async function playSound(url, start = 0, end = null, btn = null) {
+  if (!url) return;
+  stopSound();
+  const ctx = soundCtx();
+  if (btn) { SND.btn = btn; btn.classList.add("playing"); }
+  try {
+    const buf = await loadSound(url);
+    if (SND.btn !== btn) return;  // another sound was started while this one loaded
+    const st = Math.max(0, Math.min(start || 0, buf.duration - 0.05));
+    const en = end == null ? buf.duration : Math.min(buf.duration, Math.max(end, st + 0.15));
+    const src = ctx.createBufferSource(); src.buffer = buf; src.connect(ctx.destination);
+    SND.src = src;
+    await new Promise(res => { src.onended = res; src.start(0, st, en - st); });
+  } catch (e) {
+    toast("Could not play the sound (" + e.message + "). Try again.", 3500);
+  } finally {
+    if (SND.btn === btn && btn) btn.classList.remove("playing");
+  }
+}
+function playOnce(url) { const btn = document.activeElement && document.activeElement.tagName === "BUTTON" ? document.activeElement : null; playSound(url, 0, null, btn); }
 
 /* ---------------- timers ---------------- */
 function fmt(s) { s = Math.max(0, Math.ceil(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }
@@ -168,11 +219,19 @@ class ExamRecorder {
   finish(r) { this.reason = r; }
 }
 
-async function sendSpeech(task, item, blob) {
+async function sendSpeech(task, item, blob, defer) {
   const fd = new FormData();
   fd.append("audio", blob, "answer.webm"); fd.append("task", task); fd.append("item", JSON.stringify(item));
+  if (defer) fd.append("defer", "1");
   const r = await fetch("/api/speak", { method: "POST", body: fd });
   const j = await r.json(); if (!r.ok) throw new Error(j.error || "scoring failed"); return j;
+}
+/* second half of a deferred answer: the AI examiner marks content while the speech scores are already on screen */
+async function finishContent(task, item, res) {
+  const r = await fetch("/api/content", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ task, item, result: { transcript: res.transcript, pronunciation: res.pronunciation, fluency: res.fluency, words: res.words } }) });
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || "content check failed");
+  return Object.assign(res, j);
 }
 
 /* ---------------- results rendering ---------------- */
@@ -184,11 +243,11 @@ function scoreBox(k, v, max, big) {
 function renderSpeakingResult(el, res, item) {
   if (res.error) { el.innerHTML = `<div class="card"><b>Error:</b> ${esc(res.error)}</div>`; return; }
   const c = res.content || {};
-  const cval = (c.score !== undefined ? c.score : c.content);
+  const cval = c.pending ? "…" : (c.score !== undefined ? c.score : c.content);
   const silent = !String(res.transcript || "").trim();
   let html = `<div class="card results"><h3 style="margin-top:0">Your result</h3>
     ${silent ? `<p><span class="pill bad">No speech heard</span> The computer heard nothing. Start speaking within 3 seconds of the beep, and check that the headset microphone is selected in Windows sound settings and sits two fingers from your mouth.</p>` : ""}<div class="scores">
-    ${scoreBox("Estimated score (10–90)", res.estimate90, "", true)}
+    ${scoreBox(c.pending ? "Estimated score (so far)" : "Estimated score (10–90)", res.estimate90, "", true)}
     ${res.task === "answer_short_question" ? scoreBox("Answer", res.answer?.correct ? "✔" : "✘", "") : scoreBox("Content", cval, c.max)}
     ${scoreBox("Pronunciation", res.pronunciation?.score, 5)}
     ${scoreBox("Oral fluency", res.fluency?.score, 5)}</div>`;
@@ -202,6 +261,7 @@ function renderSpeakingResult(el, res, item) {
   }
   html += `<h4>What the computer heard</h4><div class="passage" style="font-size:16px">${esc(res.transcript) || "<i>(nothing)</i>"}</div>`;
   if (res.answer) html += `<p>${res.answer.correct ? '<span class="pill ok">Correct</span>' : '<span class="pill bad">Not correct</span>'} Accepted answer: <b>${esc((item.answers || [])[0] || "")}</b> ${esc(res.answer.why || "")}</p>`;
+  if (c.pending) html += `<h4>Content feedback (local AI examiner)</h4><p><span class="spinner"></span>The AI examiner is checking what you said. Your pronunciation and fluency scores are ready below — content and the final estimate appear in a few seconds.</p>`;
   if (c.feedback || c.covered) {
     html += `<h4>Content feedback (local AI examiner)</h4>`;
     if (c.covered?.length) html += `<p><span class="pill ok">Covered</span> ${c.covered.map(esc).join("; ")}</p>`;
@@ -239,7 +299,12 @@ function renderWritingResult(el, res, task) {
   s += `</div><p>Words: <b>${res.words}</b>${res.sentences !== undefined ? ` · Sentences: <b>${res.sentences}</b>` : ""}${res.paragraphs !== undefined ? ` · Paragraphs: <b>${res.paragraphs}</b>` : ""}</p>`;
   if (res.form_problem) s += `<p><span class="pill bad">Form</span> ${esc(res.form_problem)}</p>`;
   if (res.spelling?.length) s += `<p><span class="pill warn">Spelling</span> ${res.spelling.map(x => `<b>${esc(x.word)}</b> → ${esc(x.suggest || "?")}`).join(", ")}</p>`;
-  if (g.grammar_errors?.length) s += `<h4>Grammar fixes</h4>${renderFixes(g.grammar_errors)}`;
+  if (g.grammar_errors?.length) s += `<h4>Grammar fixes (${g.grammar_errors.length})</h4>${renderFixes(g.grammar_errors)}`;
+  else if (g.proofread) s += `<p><span class="pill ok">Grammar</span> No grammar mistakes found. Excellent!</p>`;
+  const M = g.measures || {};
+  if (M.linkers) s += `<p><span class="pill ${M.linkers.length >= 6 ? "ok" : "warn"}">Linking words: ${M.linkers.length}</span> ${M.linkers.length ? M.linkers.map(esc).join(", ") : "none — use Firstly, However, For example, As a result, In conclusion"}</p>`;
+  if (M.academic_words) s += `<p><span class="pill ${M.academic_words.length >= 8 ? "ok" : "warn"}">Academic words: ${M.academic_words.length}</span> ${M.academic_words.slice(0, 20).map(esc).join(", ") || "try words like significant, impact, benefit, crucial, consequently"}</p>`;
+  if (g.proofread && g.grammar_errors?.length) s += `<details><summary><b>See your text with the corrections made</b></summary><div class="passage" style="font-size:15px;white-space:pre-wrap">${esc(g.proofread)}</div></details>`;
   if (g.missed_points?.length) s += `<p><span class="pill bad">Missed points</span> ${g.missed_points.map(esc).join("; ")}</p>`;
   if (g.strengths?.length) s += `<p><span class="pill ok">Strengths</span> ${g.strengths.map(esc).join("; ")}</p>`;
   if (g.improve?.length) s += `<p><span class="pill warn">Improve</span> ${g.improve.map(esc).join("; ")}</p>`;

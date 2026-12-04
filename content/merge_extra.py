@@ -89,6 +89,18 @@ def main():
             print("skip hiw", i); continue
         add("hiw", [with_audio({"id": f"xhiw-{i+1}", "script": r["script"], "voice": r["voice"], "changes": ch},
                                f"xhiw-{i+1}.wav", r["script"], r["voice"])])
+    # exam-style questions on the most common real-test topics (original wording), shown first and tagged in the app
+    hf = json.loads((EXTRA / "high_frequency.json").read_text(encoding="utf-8")) if (EXTRA / "high_frequency.json").exists() else {}
+    HF = []
+    for key, pre in (("repeat_sentence", "xhfrs"), ("write_from_dictation", "xhfwfd")):
+        HF.append((key, [with_audio({"id": f"{pre}-{i+1}", "text": t, "voice": (v := next(VOICES)), "hf": True}, f"{pre}-{i+1}.wav", t, v)
+                         for i, t in enumerate(hf.get(key, []))]))
+    HF.append(("answer_short_question", [with_audio({"id": f"xhfasq-{i+1}", "question": q["question"], "answers": q["answers"], "voice": (v := next(VOICES)), "hf": True},
+                                                    f"xhfasq-{i+1}.wav", q["question"], v) for i, q in enumerate(hf.get("answer_short_question", []))]))
+    HF.append(("write_essay", [{"id": f"xhfwe-{i+1}", "prompt": p, "hf": True} for i, p in enumerate(hf.get("write_essay", []))]))
+    HF.append(("read_aloud", [{"id": f"xhfra-{i+1}", "text": t, "hf": True} for i, t in enumerate(hf.get("read_aloud", []))]))
+    for key, items in HF:
+        B[key] = items + B.get(key, [])  # exam-style items first
     (HERE / "bank.json").write_text(json.dumps(B, ensure_ascii=False, indent=1), encoding="utf-8")
     print("bank.json:", {k: len(v) for k, v in B.items()}, "total", sum(len(v) for v in B.values()))
 

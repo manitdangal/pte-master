@@ -1,6 +1,81 @@
 {
  "read_aloud": [
   {
+   "id": "xhfra-1",
+   "text": "Universities play an important role in modern society. They not only provide students with knowledge and skills for their future careers, but also carry out research that leads to new technologies, medicines and ideas. Many of the products we use every day began as research projects in university laboratories.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-2",
+   "text": "Bees are essential to agriculture because they pollinate a large proportion of the crops that humans eat. However, bee populations have declined in many regions due to pesticides, disease and the loss of natural habitats. Scientists warn that without urgent action, food production could be seriously affected.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-3",
+   "text": "The industrial revolution began in Britain in the late eighteenth century. New machines and factories changed the way goods were produced, and millions of people moved from the countryside to rapidly growing cities. Although it created great wealth, it also caused overcrowding, pollution and poor working conditions.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-4",
+   "text": "Sleep is essential for both physical and mental health. During sleep, the brain organises memories and removes waste products, while the body repairs muscles and tissues. Studies show that adults who regularly sleep less than seven hours a night have a higher risk of heart disease, obesity and depression.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-5",
+   "text": "Renewable energy sources such as wind and solar power are now cheaper than coal in many countries. As a result, governments and companies are investing heavily in clean energy. The main challenge is storage, because the sun does not always shine and the wind does not always blow.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-6",
+   "text": "Language learning has many benefits beyond communication. Research suggests that people who speak more than one language are better at solving problems, switching between tasks and paying attention. Learning a new language may even delay the effects of ageing on the brain.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-7",
+   "text": "The library is no longer simply a place to borrow books. Modern libraries provide computers, quiet study rooms, group work spaces and access to online databases. Many also offer workshops on research skills, academic writing and referencing, which are particularly useful for new university students.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-8",
+   "text": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Rising ocean temperatures cause coral bleaching, a process in which corals lose the algae that give them colour and food. If temperatures remain high, the corals eventually die.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-9",
+   "text": "Urbanisation is one of the most significant trends of the past century. More than half of the world's population now lives in cities, and this figure is expected to rise. Well planned cities can offer better jobs, education and health care, but poor planning leads to traffic, pollution and housing shortages.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-10",
+   "text": "Artificial intelligence is changing the way many industries operate. Computers can now recognise speech, translate languages and identify diseases in medical images. While these technologies offer many benefits, experts warn that they also raise important questions about privacy, employment and fairness.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-11",
+   "text": "Water covers most of the Earth's surface, but only a small percentage is fresh water that people can drink. In many dry regions, rising populations and climate change are putting pressure on limited supplies. Solutions include recycling waste water, reducing leaks and using more efficient irrigation in farming.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-12",
+   "text": "Effective time management is one of the most important skills for university students. Successful students usually plan their week in advance, break large assignments into smaller tasks and set clear deadlines for themselves. They also make time for rest, exercise and social activities.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-13",
+   "text": "The invention of the printing press in the fifteenth century transformed the spread of knowledge. Before printing, books were copied by hand and were extremely expensive. Printed books made information available to many more people, which helped to increase literacy and encouraged new scientific and religious ideas.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-14",
+   "text": "Exercise does not have to be intense to be beneficial. Health experts recommend at least one hundred and fifty minutes of moderate activity each week, such as brisk walking or cycling. Even short periods of activity during the day can improve mood, energy levels and long term health.",
+   "hf": true
+  },
+  {
+   "id": "xhfra-15",
+   "text": "Museums help to preserve the history and culture of a society. By collecting and displaying objects, artworks and documents, they allow people to learn about the past and understand how communities have changed. Many museums now use digital technology to make their collections available online.",
+   "hf": true
+  },
+  {
    "id": "ra-1",
    "text": "Climate scientists have warned that rising sea levels could affect millions of people living in coastal cities. Governments are therefore investing in stronger sea walls, improved drainage systems and early warning technology, although many experts believe that reducing carbon emissions remains the most effective long-term solution."
   },
@@ -482,6 +557,286 @@
   }
  ],
  "repeat_sentence": [
+  {
+   "id": "xhfrs-1",
+   "text": "The library will be closed on Sunday for maintenance.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfrs-1.wav"
+  },
+  {
+   "id": "xhfrs-2",
+   "text": "Please hand in your essays to the department office by Friday.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfrs-2.wav"
+  },
+  {
+   "id": "xhfrs-3",
+   "text": "The bookshop is located next to the student union building.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfrs-3.wav"
+  },
+  {
+   "id": "xhfrs-4",
+   "text": "You can find the timetable on the university website.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfrs-4.wav"
+  },
+  {
+   "id": "xhfrs-5",
+   "text": "Make sure you include a list of references at the end of your essay.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfrs-5.wav"
+  },
+  {
+   "id": "xhfrs-6",
+   "text": "The bus to the main campus leaves every twenty minutes.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfrs-6.wav"
+  },
+  {
+   "id": "xhfrs-7",
+   "text": "Our next lecture will focus on the causes of the industrial revolution.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfrs-7.wav"
+  },
+  {
+   "id": "xhfrs-8",
+   "text": "The computer lab is open until ten o'clock on weekdays.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfrs-8.wav"
+  },
+  {
+   "id": "xhfrs-9",
+   "text": "Students should check their email regularly for important updates.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfrs-9.wav"
+  },
+  {
+   "id": "xhfrs-10",
+   "text": "The tutor asked us to work in groups of four for the project.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfrs-10.wav"
+  },
+  {
+   "id": "xhfrs-11",
+   "text": "Most of the questions in the final exam will come from the lectures.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfrs-11.wav"
+  },
+  {
+   "id": "xhfrs-12",
+   "text": "If you need extra help, you can book an appointment with a learning adviser.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfrs-12.wav"
+  },
+  {
+   "id": "xhfrs-13",
+   "text": "The seminar room is on the third floor of the science building.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfrs-13.wav"
+  },
+  {
+   "id": "xhfrs-14",
+   "text": "Many students find part-time jobs to help pay for their studies.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfrs-14.wav"
+  },
+  {
+   "id": "xhfrs-15",
+   "text": "The results of the survey were surprisingly positive.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfrs-15.wav"
+  },
+  {
+   "id": "xhfrs-16",
+   "text": "Remember to bring your student card to the examination.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfrs-16.wav"
+  },
+  {
+   "id": "xhfrs-17",
+   "text": "The research team collected data from more than five hundred people.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfrs-17.wav"
+  },
+  {
+   "id": "xhfrs-18",
+   "text": "The cafeteria offers a wide range of healthy meals at low prices.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfrs-18.wav"
+  },
+  {
+   "id": "xhfrs-19",
+   "text": "We will discuss the reading in detail during the tutorial.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfrs-19.wav"
+  },
+  {
+   "id": "xhfrs-20",
+   "text": "The sports centre has a swimming pool and a modern gym.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfrs-20.wav"
+  },
+  {
+   "id": "xhfrs-21",
+   "text": "Climate scientists are worried about rising sea levels.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfrs-21.wav"
+  },
+  {
+   "id": "xhfrs-22",
+   "text": "The assignment must be between two and three thousand words.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfrs-22.wav"
+  },
+  {
+   "id": "xhfrs-23",
+   "text": "Please turn off your phones before the lecture begins.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfrs-23.wav"
+  },
+  {
+   "id": "xhfrs-24",
+   "text": "International students can get advice from the student support office.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfrs-24.wav"
+  },
+  {
+   "id": "xhfrs-25",
+   "text": "The professor recommended three books for further reading.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfrs-25.wav"
+  },
+  {
+   "id": "xhfrs-26",
+   "text": "Our field trip has been postponed because of bad weather.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfrs-26.wav"
+  },
+  {
+   "id": "xhfrs-27",
+   "text": "You will need to register for the course before the end of the month.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfrs-27.wav"
+  },
+  {
+   "id": "xhfrs-28",
+   "text": "The art gallery is free for all students and staff.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfrs-28.wav"
+  },
+  {
+   "id": "xhfrs-29",
+   "text": "Late submissions will lose five percent of the mark each day.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfrs-29.wav"
+  },
+  {
+   "id": "xhfrs-30",
+   "text": "The economy grew faster than expected last year.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfrs-30.wav"
+  },
+  {
+   "id": "xhfrs-31",
+   "text": "The orientation week includes campus tours and social events.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfrs-31.wav"
+  },
+  {
+   "id": "xhfrs-32",
+   "text": "The lab report should describe the method in detail.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfrs-32.wav"
+  },
+  {
+   "id": "xhfrs-33",
+   "text": "There are several ways to reduce plastic waste at home.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfrs-33.wav"
+  },
+  {
+   "id": "xhfrs-34",
+   "text": "The university parking area is full most mornings.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfrs-34.wav"
+  },
+  {
+   "id": "xhfrs-35",
+   "text": "Please complete the online quiz before Thursday's class.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfrs-35.wav"
+  },
+  {
+   "id": "xhfrs-36",
+   "text": "The guest speaker is a famous expert in marine biology.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfrs-36.wav"
+  },
+  {
+   "id": "xhfrs-37",
+   "text": "Students living on campus can use the laundry service for free.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfrs-37.wav"
+  },
+  {
+   "id": "xhfrs-38",
+   "text": "The new policy will come into effect next semester.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfrs-38.wav"
+  },
+  {
+   "id": "xhfrs-39",
+   "text": "Good notes will make your revision much easier.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfrs-39.wav"
+  },
+  {
+   "id": "xhfrs-40",
+   "text": "The exhibition shows how the city has changed over a hundred years.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfrs-40.wav"
+  },
   {
    "id": "rs-1",
    "text": "Please submit your assignment through the online portal before Friday.",
@@ -1685,6 +2040,286 @@
  ],
  "write_from_dictation": [
   {
+   "id": "xhfwfd-1",
+   "text": "Students must submit their assignments before the end of the week.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfwfd-1.wav"
+  },
+  {
+   "id": "xhfwfd-2",
+   "text": "The library offers free workshops on academic writing every semester.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfwfd-2.wav"
+  },
+  {
+   "id": "xhfwfd-3",
+   "text": "Climate change is one of the greatest challenges facing modern society.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfwfd-3.wav"
+  },
+  {
+   "id": "xhfwfd-4",
+   "text": "All new students are required to attend the orientation session.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfwfd-4.wav"
+  },
+  {
+   "id": "xhfwfd-5",
+   "text": "The lecture has been moved to the main hall because of the large audience.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfwfd-5.wav"
+  },
+  {
+   "id": "xhfwfd-6",
+   "text": "Research shows that regular exercise improves memory and concentration.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfwfd-6.wav"
+  },
+  {
+   "id": "xhfwfd-7",
+   "text": "The professor will discuss the results of the experiment next week.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfwfd-7.wav"
+  },
+  {
+   "id": "xhfwfd-8",
+   "text": "Many plants and animals depend on each other to survive.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfwfd-8.wav"
+  },
+  {
+   "id": "xhfwfd-9",
+   "text": "Please make sure your mobile phones are switched off during the exam.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfwfd-9.wav"
+  },
+  {
+   "id": "xhfwfd-10",
+   "text": "The university has introduced new scholarships for international students.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfwfd-10.wav"
+  },
+  {
+   "id": "xhfwfd-11",
+   "text": "Economic growth depends largely on investment in education and technology.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfwfd-11.wav"
+  },
+  {
+   "id": "xhfwfd-12",
+   "text": "Group projects help students develop important communication skills.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfwfd-12.wav"
+  },
+  {
+   "id": "xhfwfd-13",
+   "text": "The tutorial will focus on the main theories covered in the textbook.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfwfd-13.wav"
+  },
+  {
+   "id": "xhfwfd-14",
+   "text": "Renewable energy sources are becoming cheaper and more popular around the world.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfwfd-14.wav"
+  },
+  {
+   "id": "xhfwfd-15",
+   "text": "Students can borrow up to ten books from the library at one time.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfwfd-15.wav"
+  },
+  {
+   "id": "xhfwfd-16",
+   "text": "The deadline for the final essay has been extended by two days.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfwfd-16.wav"
+  },
+  {
+   "id": "xhfwfd-17",
+   "text": "Scientists have discovered a new species of frog in the rainforest.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfwfd-17.wav"
+  },
+  {
+   "id": "xhfwfd-18",
+   "text": "Good time management is essential for success at university.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfwfd-18.wav"
+  },
+  {
+   "id": "xhfwfd-19",
+   "text": "The history department is organising a field trip to the national museum.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfwfd-19.wav"
+  },
+  {
+   "id": "xhfwfd-20",
+   "text": "Ancient civilisations developed complex systems of writing and trade.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfwfd-20.wav"
+  },
+  {
+   "id": "xhfwfd-21",
+   "text": "Most of the reading materials are available on the course website.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfwfd-21.wav"
+  },
+  {
+   "id": "xhfwfd-22",
+   "text": "Social media has changed the way people communicate with each other.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfwfd-22.wav"
+  },
+  {
+   "id": "xhfwfd-23",
+   "text": "The survey results will be published in the next issue of the journal.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfwfd-23.wav"
+  },
+  {
+   "id": "xhfwfd-24",
+   "text": "Water shortages are a serious problem in many parts of the world.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfwfd-24.wav"
+  },
+  {
+   "id": "xhfwfd-25",
+   "text": "Students who miss more than three classes must speak to their tutor.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfwfd-25.wav"
+  },
+  {
+   "id": "xhfwfd-26",
+   "text": "The new building will include laboratories, classrooms and a large cafeteria.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfwfd-26.wav"
+  },
+  {
+   "id": "xhfwfd-27",
+   "text": "Healthy eating habits should be encouraged from an early age.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfwfd-27.wav"
+  },
+  {
+   "id": "xhfwfd-28",
+   "text": "Architecture reflects the culture and values of the society that creates it.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfwfd-28.wav"
+  },
+  {
+   "id": "xhfwfd-29",
+   "text": "Your presentation should last no longer than fifteen minutes.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfwfd-29.wav"
+  },
+  {
+   "id": "xhfwfd-30",
+   "text": "Urban areas are growing rapidly as people move from the countryside.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfwfd-30.wav"
+  },
+  {
+   "id": "xhfwfd-31",
+   "text": "The data suggests a strong link between income and level of education.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfwfd-31.wav"
+  },
+  {
+   "id": "xhfwfd-32",
+   "text": "Feedback on your assignment will be available online within two weeks.",
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfwfd-32.wav"
+  },
+  {
+   "id": "xhfwfd-33",
+   "text": "Global trade has increased dramatically over the past fifty years.",
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfwfd-33.wav"
+  },
+  {
+   "id": "xhfwfd-34",
+   "text": "The museum contains a large collection of paintings from the eighteenth century.",
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfwfd-34.wav"
+  },
+  {
+   "id": "xhfwfd-35",
+   "text": "Artificial intelligence is expected to change many industries in the future.",
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfwfd-35.wav"
+  },
+  {
+   "id": "xhfwfd-36",
+   "text": "Please read the first two chapters before the next seminar.",
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfwfd-36.wav"
+  },
+  {
+   "id": "xhfwfd-37",
+   "text": "Volunteers play an important role in protecting the local environment.",
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfwfd-37.wav"
+  },
+  {
+   "id": "xhfwfd-38",
+   "text": "The results of the study were presented at an international conference.",
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfwfd-38.wav"
+  },
+  {
+   "id": "xhfwfd-39",
+   "text": "Learning a second language can improve problem solving skills.",
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfwfd-39.wav"
+  },
+  {
+   "id": "xhfwfd-40",
+   "text": "Careful planning is the key to writing a successful research paper.",
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfwfd-40.wav"
+  },
+  {
    "id": "wfd-1",
    "text": "The university library provides access to thousands of academic journals.",
    "voice": "am_adam",
@@ -2886,6 +3521,338 @@
   }
  ],
  "answer_short_question": [
+  {
+   "id": "xhfasq-1",
+   "question": "What do we call a person who designs buildings?",
+   "answers": [
+    "architect",
+    "an architect"
+   ],
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfasq-1.wav"
+  },
+  {
+   "id": "xhfasq-2",
+   "question": "Which organ in the human body pumps blood?",
+   "answers": [
+    "heart",
+    "the heart"
+   ],
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfasq-2.wav"
+  },
+  {
+   "id": "xhfasq-3",
+   "question": "What do you call the list of books and articles at the end of an essay?",
+   "answers": [
+    "bibliography",
+    "references",
+    "reference list"
+   ],
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfasq-3.wav"
+  },
+  {
+   "id": "xhfasq-4",
+   "question": "How many sides does a triangle have?",
+   "answers": [
+    "three",
+    "3"
+   ],
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfasq-4.wav"
+  },
+  {
+   "id": "xhfasq-5",
+   "question": "What instrument is used to look at stars and planets?",
+   "answers": [
+    "telescope",
+    "a telescope"
+   ],
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfasq-5.wav"
+  },
+  {
+   "id": "xhfasq-6",
+   "question": "Which season comes after winter?",
+   "answers": [
+    "spring"
+   ],
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfasq-6.wav"
+  },
+  {
+   "id": "xhfasq-7",
+   "question": "What do you call the person who leads an orchestra?",
+   "answers": [
+    "conductor",
+    "the conductor"
+   ],
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfasq-7.wav"
+  },
+  {
+   "id": "xhfasq-8",
+   "question": "What is the frozen form of water called?",
+   "answers": [
+    "ice"
+   ],
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfasq-8.wav"
+  },
+  {
+   "id": "xhfasq-9",
+   "question": "Where do students usually go to borrow books?",
+   "answers": [
+    "library",
+    "the library"
+   ],
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfasq-9.wav"
+  },
+  {
+   "id": "xhfasq-10",
+   "question": "What do we call a period of ten years?",
+   "answers": [
+    "decade",
+    "a decade"
+   ],
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfasq-10.wav"
+  },
+  {
+   "id": "xhfasq-11",
+   "question": "Which planet is known as the red planet?",
+   "answers": [
+    "Mars"
+   ],
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfasq-11.wav"
+  },
+  {
+   "id": "xhfasq-12",
+   "question": "What do you call a doctor who treats teeth?",
+   "answers": [
+    "dentist",
+    "a dentist"
+   ],
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfasq-12.wav"
+  },
+  {
+   "id": "xhfasq-13",
+   "question": "What is the opposite of 'maximum'?",
+   "answers": [
+    "minimum"
+   ],
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfasq-13.wav"
+  },
+  {
+   "id": "xhfasq-14",
+   "question": "Which gas do plants take in from the air to make food?",
+   "answers": [
+    "carbon dioxide",
+    "CO2"
+   ],
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfasq-14.wav"
+  },
+  {
+   "id": "xhfasq-15",
+   "question": "What do you call a book of maps?",
+   "answers": [
+    "atlas",
+    "an atlas"
+   ],
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfasq-15.wav"
+  },
+  {
+   "id": "xhfasq-16",
+   "question": "How many minutes are there in an hour?",
+   "answers": [
+    "sixty",
+    "60"
+   ],
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfasq-16.wav"
+  },
+  {
+   "id": "xhfasq-17",
+   "question": "What do we call the money a student pays to study at a university?",
+   "answers": [
+    "tuition fees",
+    "tuition",
+    "fees",
+    "tuition fee"
+   ],
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfasq-17.wav"
+  },
+  {
+   "id": "xhfasq-18",
+   "question": "Which device shows you direction using a magnetic needle?",
+   "answers": [
+    "compass",
+    "a compass"
+   ],
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfasq-18.wav"
+  },
+  {
+   "id": "xhfasq-19",
+   "question": "What is the name for a short summary at the beginning of a research paper?",
+   "answers": [
+    "abstract",
+    "an abstract"
+   ],
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfasq-19.wav"
+  },
+  {
+   "id": "xhfasq-20",
+   "question": "What do you call the person who writes a book?",
+   "answers": [
+    "author",
+    "the author",
+    "writer",
+    "the writer"
+   ],
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfasq-20.wav"
+  },
+  {
+   "id": "xhfasq-21",
+   "question": "In which room of a house do people usually cook?",
+   "answers": [
+    "kitchen",
+    "the kitchen"
+   ],
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfasq-21.wav"
+  },
+  {
+   "id": "xhfasq-22",
+   "question": "What do bees make?",
+   "answers": [
+    "honey"
+   ],
+   "voice": "bm_george",
+   "hf": true,
+   "audio": "audio/xhfasq-22.wav"
+  },
+  {
+   "id": "xhfasq-23",
+   "question": "What do we call the meal eaten in the middle of the day?",
+   "answers": [
+    "lunch"
+   ],
+   "voice": "af_sarah",
+   "hf": true,
+   "audio": "audio/xhfasq-23.wav"
+  },
+  {
+   "id": "xhfasq-24",
+   "question": "How many legs does an insect have?",
+   "answers": [
+    "six",
+    "6"
+   ],
+   "voice": "bm_lewis",
+   "hf": true,
+   "audio": "audio/xhfasq-24.wav"
+  },
+  {
+   "id": "xhfasq-25",
+   "question": "What do you call the place where planes take off and land?",
+   "answers": [
+    "airport",
+    "an airport",
+    "the airport"
+   ],
+   "voice": "af_nicole",
+   "hf": true,
+   "audio": "audio/xhfasq-25.wav"
+  },
+  {
+   "id": "xhfasq-26",
+   "question": "What is the coldest season of the year?",
+   "answers": [
+    "winter"
+   ],
+   "voice": "af_heart",
+   "hf": true,
+   "audio": "audio/xhfasq-26.wav"
+  },
+  {
+   "id": "xhfasq-27",
+   "question": "What do you call a person who studies the past?",
+   "answers": [
+    "historian",
+    "a historian"
+   ],
+   "voice": "am_michael",
+   "hf": true,
+   "audio": "audio/xhfasq-27.wav"
+  },
+  {
+   "id": "xhfasq-28",
+   "question": "Which part of a plant is usually under the ground?",
+   "answers": [
+    "roots",
+    "root",
+    "the roots"
+   ],
+   "voice": "bf_emma",
+   "hf": true,
+   "audio": "audio/xhfasq-28.wav"
+  },
+  {
+   "id": "xhfasq-29",
+   "question": "What do you call a graph shaped like a circle divided into parts?",
+   "answers": [
+    "pie chart",
+    "a pie chart"
+   ],
+   "voice": "am_adam",
+   "hf": true,
+   "audio": "audio/xhfasq-29.wav"
+  },
+  {
+   "id": "xhfasq-30",
+   "question": "What do we call a building where scientists do experiments?",
+   "answers": [
+    "laboratory",
+    "lab",
+    "a laboratory",
+    "a lab"
+   ],
+   "voice": "af_bella",
+   "hf": true,
+   "audio": "audio/xhfasq-30.wav"
+  },
   {
    "id": "asq-1",
    "question": "What do we call a person who designs buildings?",
@@ -7068,6 +8035,106 @@
   }
  ],
  "write_essay": [
+  {
+   "id": "xhfwe-1",
+   "prompt": "Some people think that universities should provide graduates with the knowledge and skills needed in the workplace. Others think that the true function of a university should be to give access to knowledge for its own sake. Discuss both views and give your own opinion.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-2",
+   "prompt": "Online learning is becoming more popular than traditional classroom learning. Do the advantages of online learning outweigh the disadvantages? Support your answer with reasons and examples.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-3",
+   "prompt": "Governments should spend more money on public transport and less on building new roads. To what extent do you agree or disagree?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-4",
+   "prompt": "Some people believe that it is better to work for a large company, while others prefer to work for a small business. Discuss the advantages of both and give your opinion.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-5",
+   "prompt": "Climate change is the biggest problem facing the world today. What can individuals and governments do to reduce its effects?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-6",
+   "prompt": "Children today spend too much time using smartphones and computers. What problems does this cause, and what can parents do about it?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-7",
+   "prompt": "Many people believe that international tourism brings more problems than benefits to local communities. Do you agree or disagree?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-8",
+   "prompt": "Some people think that a gap year between school and university is a waste of time. Others think it is a valuable experience. Discuss both sides and give your opinion.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-9",
+   "prompt": "Should higher education be free for all students? Give reasons for your answer and include relevant examples.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-10",
+   "prompt": "Advertising has a strong influence on what people buy. Is this a positive or negative development?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-11",
+   "prompt": "Working from home is becoming common in many industries. What are the advantages and disadvantages of this trend for employees and employers?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-12",
+   "prompt": "Some people argue that the best way to improve public health is to increase the number of sports facilities. Others believe other measures are more effective. Discuss both views.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-13",
+   "prompt": "Large cities face problems such as traffic, pollution and high housing costs. What are the causes of these problems, and how can they be solved?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-14",
+   "prompt": "Technology has made it easier for people to communicate, but it has also made people more isolated. To what extent do you agree?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-15",
+   "prompt": "Some people believe that students should be allowed to evaluate and criticise their teachers. Others think this would lead to a loss of respect. Discuss both views and give your opinion.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-16",
+   "prompt": "Is it more important to protect the environment or to promote economic growth? Support your opinion with examples.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-17",
+   "prompt": "Many countries are experiencing an increase in the number of older people. What problems does this cause for society, and how can they be solved?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-18",
+   "prompt": "Some people think that competition at school and at work is good, while others believe that cooperation is more important. Discuss both views.",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-19",
+   "prompt": "Space exploration is a waste of money that should be spent on problems on Earth. Do you agree or disagree?",
+   "hf": true
+  },
+  {
+   "id": "xhfwe-20",
+   "prompt": "Should governments make laws to control what people eat in order to reduce obesity? Give your opinion with reasons and examples.",
+   "hf": true
+  },
   {
    "id": "we-1",
    "prompt": "Some people believe that university education should be free for all students, while others think students should pay for their own studies. Discuss both views and give your own opinion."

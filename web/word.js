@@ -28,14 +28,9 @@ function wireWordChips(el, recUrl) {
   $$("[data-ws]", el).forEach(c => c.onclick = () => openWordCard(WORDSETS[c.dataset.ws][+c.dataset.wi], recUrl));
 }
 
-let _segAudio = null;
 function playSegment(url, start, end) {
-  if (!url || start == null) return;
-  if (_segAudio) _segAudio.pause();
-  const a = new Audio(url); _segAudio = a;
-  const s = Math.max(0, start - 0.08), e = (end ?? start + 0.6) + 0.12;
-  a.addEventListener("loadedmetadata", () => { a.currentTime = s; a.play().catch(() => { }); });
-  a.addEventListener("timeupdate", () => { if (a.currentTime >= e) a.pause(); });
+  if (!url || start == null) { toast("This word was not heard in your recording."); return; }
+  playSound(url, Math.max(0, start - 0.08), (end ?? start + 0.6) + 0.12);
 }
 
 function phonesHTML(phones) {
@@ -62,6 +57,8 @@ async function openWordCard(r, recUrl) {
     ${(r.ptips || []).length || (r.tips || []).length ? `<h4>How to fix it</h4><ul class="tips">${[...(r.ptips || []), ...(r.tips || [])].map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
     <div class="recbox" style="display:none"></div><div class="wres"></div></div>`;
   document.body.appendChild(ov);
+  // fetch the sounds now so the buttons play instantly
+  [ttsUrl(word, "af_heart", 1), ttsUrl(word, "af_heart", 0.7), recUrl].forEach(u => u && loadSound(u).catch(() => { }));
   ov.onclick = e => { if (e.target === ov) ov.remove(); };
   $(".x", ov).onclick = () => ov.remove();
   $("[data-a=n]", ov).onclick = () => playOnce(ttsUrl(word, "af_heart", 1));

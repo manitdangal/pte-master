@@ -55,7 +55,7 @@ function frame(t, item, idx, total) {
   return h(`<div>
     <div class="row" style="margin-bottom:10px"><a href="#/practice">← All tasks</a><span class="spacer"></span>
       <span class="pill">${t.sec}</span><span class="pill">${t.skills}</span></div>
-    <div class="exam"><div class="exam-head"><span class="t">${t.name}</span><span class="sub" style="color:#b9c6da;margin:0">${item.generated ? "AI-generated item" : `Item ${idx + 1} of ${total}`}</span><span class="timer" id="timer">–</span></div>
+    <div class="exam"><div class="exam-head"><span class="t">${t.name}</span><span class="sub" style="color:#b9c6da;margin:0">${item.generated ? "AI-generated item" : `Item ${idx + 1} of ${total}`}${item.hf ? ` <span class="pill ok" title="Written in the real exam format on a topic that appears often in the real test">★ Exam-style topic</span>` : ""}</span><span class="timer" id="timer">–</span></div>
       <div class="exam-body"><p class="instr">${t.instr}</p><div id="task-area"></div></div></div>
     <div class="row" style="margin-top:12px">
       <button class="btn ghost small" id="prev">← Previous</button>
@@ -100,8 +100,17 @@ async function speakFlow(task, item, box, timer, result, { prep, max, useBeep = 
   (async () => { const end = Date.now() + (prep + max) * 1000; while (my === RUN && Date.now() < end && box.isConnected) { timer.textContent = fmt((end - Date.now()) / 1000); await sleep(250); } })();
   const out = await rec.run();
   if (!out || my !== RUN) return null;
-  result.innerHTML = `<div class="card"><span class="spinner"></span>Checking your speech… (pronunciation, fluency${["describe_image", "retell_lecture", "summarize_group_discussion", "respond_to_situation"].includes(task) ? ", content with the local AI examiner — this can take 20–40 seconds" : ""})</div>`;
-  try { const res = await sendSpeech(task, item, out.blob); if (my === RUN) renderSpeakingResult(result, res, item); return res; }
+  result.innerHTML = `<div class="card"><span class="spinner"></span>Checking your speech… (pronunciation and fluency take about a second)</div>`;
+  try {
+    const res = await sendSpeech(task, item, out.blob, true);
+    if (my === RUN) renderSpeakingResult(result, res, item);
+    if (res.content && res.content.pending) {
+      try { await finishContent(task, item, res); }
+      catch (e) { res.content = { score: null, max: 6, feedback: "AI content check failed: " + e.message }; }
+      if (my === RUN && result.isConnected) renderSpeakingResult(result, res, item);
+    }
+    return res;
+  }
   catch (e) { result.innerHTML = `<div class="card">Error while scoring: ${esc(e.message)}</div>`; }
 }
 

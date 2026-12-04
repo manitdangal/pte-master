@@ -8,7 +8,8 @@ All scores are ESTIMATES for practice, not official Pearson scores.
 import os, glob, site, re, subprocess, difflib, threading, wave
 import numpy as np
 
-for d in glob.glob(site.getusersitepackages() + "/nvidia/*/bin"):
+_sp = [site.getusersitepackages()] + (site.getsitepackages() if hasattr(site, "getsitepackages") else [])
+for d in [x for p in _sp for x in glob.glob(p + "/nvidia/*/bin")]:  # CUDA libraries from the nvidia-* pip packages
     try:
         os.add_dll_directory(d); os.environ["PATH"] = d + ";" + os.environ["PATH"]
     except Exception:
@@ -23,10 +24,17 @@ def model():
     with _lock:
         if _model is None:
             from faster_whisper import WhisperModel
+            def load(name, **kw):
+                try:  # use the downloaded copy first, so the app starts fast and works offline
+                    return WhisperModel(name, local_files_only=True, **kw)
+                except Exception:
+                    return WhisperModel(name, **kw)
+            import config
+            c = config.get()
             try:
-                _model = WhisperModel("medium.en", device="cuda", compute_type="float16")
+                _model = load(c["whisper_model"], device=c["device"], compute_type=c["whisper_compute"])
             except Exception:
-                _model = WhisperModel("small.en", device="cpu", compute_type="int8")
+                _model = load("small.en", device="cpu", compute_type="int8")
         return _model
 
 
@@ -34,7 +42,15 @@ FILLERS = {"um", "uh", "er", "ah", "hmm", "erm", "eh", "mm", "uhm", "umm", "uhh"
 
 
 def to_wav(src, dst):
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
+    """Any recording (webm/ogg/wav) -> 16 kHz mono 16-bit wav. Uses PyAV (bundled with faster-whisper), so no ffmpeg install is needed."""
+    try:
+        from faster_whisper.audio import decode_audio
+        a = decode_audio(src, sampling_rate=16000)
+        with wave.open(dst, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
+            w.writeframes((np.clip(a, -1, 1) * 32767).astype("<i2").tobytes())
+    except Exception:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
 
 
 def load_wav(p):

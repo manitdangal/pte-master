@@ -1,0 +1,14 @@
+# What the app needs to run (the installer adds torch for your PC: CUDA build with an NVIDIA GPU, CPU build otherwise)
+fastapi
+uvicorn
+python-multipart
+httpx
+numpy
+soundfile
+faster-whisper
+kokoro-onnx
+phonemizer-fork
+espeakng-loader
+transformers
+huggingface_hub
+pyspellchecker

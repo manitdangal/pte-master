@@ -68,11 +68,20 @@ def _load():
         import torch
         from huggingface_hub import hf_hub_download
         from transformers import Wav2Vec2ForCTC
-        dev = "cuda" if torch.cuda.is_available() else "cpu"
-        model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID).to(dev).eval()
+        import config
+        dev = "cuda" if torch.cuda.is_available() and config.get()["device"] == "cuda" else "cpu"
+        if dev == "cpu":
+            torch.set_num_threads(max(2, (__import__("os").cpu_count() or 4) - 1))
+        try:  # use the downloaded copy; only go online if it is missing
+            model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID, local_files_only=True)
+            vocab_path = hf_hub_download(MODEL_ID, "vocab.json", local_files_only=True)
+        except Exception:
+            model = Wav2Vec2ForCTC.from_pretrained(MODEL_ID)
+            vocab_path = hf_hub_download(MODEL_ID, "vocab.json")
+        model = model.to(dev).eval()
         if dev == "cuda":
             model = model.half()
-        vocab = json.load(open(hf_hub_download(MODEL_ID, "vocab.json"), encoding="utf-8"))
+        vocab = json.load(open(vocab_path, encoding="utf-8"))
         inv = {v: k for k, v in vocab.items()}
         _m["model"] = (model, inv, dev, torch)
         return _m["model"]
