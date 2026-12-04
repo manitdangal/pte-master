@@ -1,0 +1,9 @@
+{
+  "name": "pte-master",
+  "productName": "PTE Master",
+  "version": "1.0.0",
+  "description": "Offline PTE Academic practice with live pronunciation and fluency checking",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^33.0.0" }
+}

@@ -1,0 +1,189 @@
+[
+ {
+  "voice": "bf_emma",
+  "script": "The best way to reduce the amount of plastic in the oceans is to stop it from entering the water in the first place. Cleaning up beaches helps, but the main solution is to improve waste collection and recycling, so that bottles and bags never reach the",
+  "options": [
+   "kitchen",
+   "sea",
+   "library",
+   "stadium"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "am_adam",
+  "script": "Please remember that your assignment is due on Friday at noon. Late submissions will lose five percent of the mark for each day, unless you have a medical certificate or have been granted an",
+  "options": [
+   "invitation",
+   "exhibition",
+   "extension",
+   "opponent"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_bella",
+  "script": "A volcano forms when hot melted rock, called magma, rises through cracks in the Earth's crust. When pressure becomes too great, the magma is forced out in an",
+  "options": [
+   "eruption",
+   "election",
+   "exercise",
+   "entrance"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "bm_george",
+  "script": "In economics, the law of supply and demand states that when a product becomes scarce and many people want it, its price will usually",
+  "options": [
+   "vanish",
+   "sleep",
+   "apologise",
+   "rise"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "af_sarah",
+  "script": "To write a good conclusion, you should briefly summarise your main points and restate your position. You should not introduce completely new ideas at this",
+  "options": [
+   "carpet",
+   "guitar",
+   "stage",
+   "engine"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Antarctica is the coldest continent on Earth. Temperatures there can fall below minus eighty degrees Celsius, so scientists who work at the research stations must wear very",
+  "options": [
+   "light sandals",
+   "warm clothing",
+   "bright makeup",
+   "loud headphones"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Regular handwashing is one of the simplest ways of preventing illness. By cleaning your hands with soap before meals, you remove germs that could otherwise cause",
+  "options": [
+   "applause",
+   "traffic",
+   "jealousy",
+   "infection"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "af_heart",
+  "script": "The new student accommodation will open in September. It will include single rooms with private bathrooms, a shared kitchen on each floor and a quiet study area on the",
+  "options": [
+   "ground floor",
+   "distant planet",
+   "local radio",
+   "evening news"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "am_michael",
+  "script": "Bats are the only mammals capable of true flight. They navigate in darkness by sending out high-pitched sounds and listening to the echoes, a method known as",
+  "options": [
+   "translation",
+   "echolocation",
+   "photography",
+   "refrigeration"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "bf_emma",
+  "script": "During the lecture, the professor explained that renewable resources, such as wind and sunlight, will never run out, whereas fossil fuels such as coal are",
+  "options": [
+   "endless",
+   "invisible",
+   "limited",
+   "musical"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "am_adam",
+  "script": "When you are searching for a job, it is important to tailor your CV to each position. Highlight the skills and experience that match the requirements in the job",
+  "options": [
+   "advertisement",
+   "painting",
+   "weather",
+   "furniture"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "af_bella",
+  "script": "The marathon is a long distance race of just over forty-two kilometres. To complete it successfully, runners must train for several months and increase their distance",
+  "options": [
+   "suddenly",
+   "silently",
+   "politely",
+   "gradually"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "bm_george",
+  "script": "Many languages have borrowed words from one another. English, for example, uses the word pyjamas from Hindi and the word cafe from",
+  "options": [
+   "carpet",
+   "summer",
+   "French",
+   "engine"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_sarah",
+  "script": "The professor asked us to read the first three chapters before the next seminar, so that we would be ready to discuss the main",
+  "options": [
+   "sandwiches",
+   "arguments",
+   "holidays",
+   "vehicles"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Scientists believe that dinosaurs disappeared about sixty-six million years ago, probably after a huge asteroid struck the Earth and caused dramatic changes in the",
+  "options": [
+   "furniture",
+   "orchestra",
+   "dictionary",
+   "climate"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Public transport reduces pollution because one bus can carry as many passengers as many cars. Cities that invest in reliable and affordable services often see fewer vehicles on the",
+  "options": [
+   "roads",
+   "clouds",
+   "shelves",
+   "beaches"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "af_heart",
+  "script": "If you are feeling overwhelmed by your workload, it is a good idea to make a list, decide which tasks are most urgent, and tackle them one at a",
+  "options": [
+   "price",
+   "time",
+   "song",
+   "mile"
+  ],
+  "answer": 1
+ }
+]

@@ -1,0 +1,223 @@
+[
+ {
+  "voice": "af_heart",
+  "script": "Sleep is far more than simple rest. During deep sleep, the brain consolidates the day's memories, moving information from short-term to long-term storage. Sleep also strengthens the immune system, which is why people who sleep badly catch more colds. In addition, a good night's rest improves mood and concentration. However, sleeping late at weekends cannot fully repay the sleep lost during the week.",
+  "question": "According to the speaker, what are the benefits of sleep?",
+  "options": [
+   "It helps store memories",
+   "It removes the need to eat",
+   "It supports the immune system",
+   "It improves mood and concentration",
+   "It can be fully repaid at weekends"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "am_michael",
+  "script": "Urban planners increasingly encourage the creation of small parks within crowded cities. These green spaces cool the surrounding air during hot summers and absorb rainwater, which reduces the risk of flooding. They also give residents a place to meet and relax, and research suggests that people living near parks report lower stress. Building them, however, is expensive because land in city centres is scarce.",
+  "question": "What advantages of urban parks does the speaker mention?",
+  "options": [
+   "They cool the air in summer",
+   "They are cheap to build",
+   "They reduce the risk of flooding",
+   "They lower residents' stress",
+   "They increase traffic speed"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "The Industrial Revolution changed Britain in several ways. Factories replaced small workshops, and thousands of families moved from villages to growing towns in search of work. Cities expanded rapidly, but housing was poor and the air was heavily polluted. On the positive side, the production of goods became much cheaper, and over time wages and living standards gradually rose.",
+  "question": "Which of the following were effects of the Industrial Revolution?",
+  "options": [
+   "People moved from villages to towns",
+   "Factories replaced small workshops",
+   "Cities became less crowded",
+   "Goods became cheaper to produce",
+   "Air quality improved at once"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "If you want to give a successful presentation, preparation is essential. Begin by identifying your audience and what they already know. Then organise your talk into a clear opening, a middle and a conclusion. Rehearse out loud, ideally in front of a friend, so that you can check your timing. Finally, avoid reading directly from your slides, because this makes you appear unprepared.",
+  "question": "What does the speaker advise for a successful presentation?",
+  "options": [
+   "Learn about your audience",
+   "Read directly from the slides",
+   "Organise the talk clearly",
+   "Practise aloud and check timing",
+   "Speak as quickly as possible"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "af_bella",
+  "script": "Coral reefs support about a quarter of all marine species, even though they cover less than one percent of the ocean floor. They protect shorelines from powerful waves, and they provide food and income for millions of people who fish and run tourism businesses. Sadly, rising sea temperatures cause corals to lose their colour, a process known as bleaching, which can eventually kill them.",
+  "question": "Why are coral reefs important?",
+  "options": [
+   "They shelter many marine species",
+   "They cover most of the ocean floor",
+   "They protect coastlines from waves",
+   "They provide livelihoods for people",
+   "They lower sea temperatures"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "bm_george",
+  "script": "Learning a second language offers surprising advantages. Bilingual people often switch between tasks more easily, since their brains are used to managing two systems. Some studies also suggest that speaking two languages can delay the symptoms of dementia by several years. Naturally, there are social benefits too, such as being able to make friends and work in other countries.",
+  "question": "According to the lecture, what are the benefits of learning a second language?",
+  "options": [
+   "Easier switching between tasks",
+   "A guaranteed higher salary",
+   "Possible delay of dementia symptoms",
+   "Better opportunities to work abroad",
+   "A larger vocabulary in your first language"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Inflation means that prices in an economy rise over time, so each unit of money buys fewer goods. Moderate inflation is often considered healthy, as it encourages people to spend rather than hoard cash. However, when prices rise very quickly, savings lose value and ordinary families struggle to pay for food and housing. Central banks therefore try to control inflation by adjusting interest rates.",
+  "question": "What does the speaker say about inflation?",
+  "options": [
+   "Money buys fewer goods as prices rise",
+   "Moderate inflation may encourage spending",
+   "Rapid inflation reduces the value of savings",
+   "Central banks never influence inflation",
+   "Inflation always benefits families"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Before submitting an essay, there are three checks worth making. First, read it aloud, because your ears will catch awkward sentences that your eyes miss. Second, confirm that every source you used appears in your reference list. Third, make sure you have answered the exact question in the title, rather than a similar one. These steps take only twenty minutes but can raise your grade considerably.",
+  "question": "Which checks does the speaker recommend before submitting an essay?",
+  "options": [
+   "Reading the essay aloud",
+   "Asking a lecturer to rewrite it",
+   "Checking all sources are referenced",
+   "Confirming the title question is answered",
+   "Making the essay longer"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Electric cars are becoming popular for several reasons. They produce no exhaust fumes, which improves air quality in busy cities. Their running costs are lower, because electricity is generally cheaper than petrol and the engines need less maintenance. The main drawback is the limited number of charging points, particularly in rural areas, although this is slowly improving.",
+  "question": "What advantages of electric cars does the speaker mention?",
+  "options": [
+   "No exhaust fumes",
+   "Lower running costs",
+   "Less maintenance is needed",
+   "A very large number of charging points",
+   "Higher top speeds"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "voice": "af_heart",
+  "script": "The Silk Road was not a single road but a network of trade routes linking China with the Mediterranean. Merchants carried silk, spices and paper westward, while horses, glass and precious metals travelled east. Ideas travelled too, and religions such as Buddhism spread along these routes. Few traders journeyed the whole distance; goods were usually passed from one merchant to another.",
+  "question": "What is true about the Silk Road?",
+  "options": [
+   "It was a network of routes",
+   "It was one paved road",
+   "Religious ideas spread along it",
+   "Goods were often passed between merchants",
+   "Most traders travelled its full length"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "am_michael",
+  "script": "Anxiety before an examination is common, and a little stress can actually improve performance by keeping you alert. To manage it, try slow breathing for a few minutes before you start. Regular exercise during the revision period also helps, as does getting enough sleep the night before. Staying up all night to memorise facts is usually counterproductive.",
+  "question": "What does the speaker suggest for managing exam anxiety?",
+  "options": [
+   "Practise slow breathing",
+   "Stay awake all night revising",
+   "Exercise regularly",
+   "Sleep well the night before",
+   "Avoid all stress completely"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "Wind power has grown quickly over the past decade. Turbines produce electricity without burning fuel, so they emit no greenhouse gases while operating. Once built, the wind itself is free. Critics, however, point out that turbines can harm birds and that wind is unpredictable, meaning that other power sources are still needed on calm days.",
+  "question": "According to the speaker, which statements about wind power are correct?",
+  "options": [
+   "Turbines emit no greenhouse gases in operation",
+   "The wind costs nothing",
+   "Wind is a completely reliable source",
+   "Turbines may harm birds",
+   "Wind power has declined recently"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "Good teamwork at university depends on a few simple habits. Agree at the first meeting who will do which task, and write the deadlines down. Communicate regularly, even if only through a short message, so that problems are noticed early. Finally, give each other honest but polite feedback, since unspoken frustration often damages group projects.",
+  "question": "What habits does the speaker recommend for group projects?",
+  "options": [
+   "Divide tasks at the first meeting",
+   "Communicate regularly",
+   "Give honest and polite feedback",
+   "Let one person do all the work",
+   "Avoid setting deadlines"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ]
+ }
+]

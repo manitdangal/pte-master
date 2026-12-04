@@ -1,0 +1,407 @@
+[
+ {
+  "text": "Renewable energy has become increasingly {{0}} in recent years as the cost of solar panels has {{1}}. Many governments now offer {{2}} to households that install them, which has {{3}} demand even further.",
+  "answers": [
+   "affordable",
+   "fallen",
+   "subsidies",
+   "boosted"
+  ],
+  "distractors": [
+   "afford",
+   "fell",
+   "subsidise"
+  ],
+  "explain": "Adjective after 'become'; present perfect 'has fallen'; plural noun 'subsidies' after 'offer'; past participle 'has boosted'."
+ },
+ {
+  "text": "The human immune system {{0}} the body against harmful bacteria and viruses. When a pathogen enters the body, specialised cells {{1}} to identify and destroy it. A vaccine works by {{2}} the immune system to recognise a disease before a person is actually {{3}} to it.",
+  "answers": [
+   "defends",
+   "respond",
+   "training",
+   "exposed"
+  ],
+  "distractors": [
+   "defence",
+   "response",
+   "trained"
+  ],
+  "explain": "Singular verb 'defends'; plural verb 'respond'; 'by' + gerund 'training'; passive 'is exposed to'."
+ },
+ {
+  "text": "Economic growth is usually measured by the {{0}} of goods and services a country produces. However, critics argue that this figure does not {{1}} important factors such as inequality and environmental {{2}}. They suggest that governments should also {{3}} the wellbeing of their citizens.",
+  "answers": [
+   "value",
+   "reflect",
+   "damage",
+   "consider"
+  ],
+  "distractors": [
+   "valuable",
+   "reflection",
+   "damaged"
+  ],
+  "explain": "'the value of'; modal-free verb 'does not reflect'; noun after adjective 'environmental damage'; 'should also consider' (base verb)."
+ },
+ {
+  "text": "Students who read widely tend to have a larger {{0}} than those who do not. Exposure to different styles of writing also improves their ability to {{1}} ideas clearly. For this {{2}}, teachers often encourage young people to read for pleasure, {{3}} of whether the books are fiction or non-fiction.",
+  "answers": [
+   "vocabulary",
+   "express",
+   "reason",
+   "regardless"
+  ],
+  "distractors": [
+   "vocabularies",
+   "expression",
+   "cause"
+  ],
+  "explain": "Singular uncountable 'vocabulary'; 'ability to' + verb; fixed phrase 'For this reason'; 'regardless of'."
+ },
+ {
+  "text": "The invention of the telephone in 1876 {{0}} long-distance communication. Before then, messages had to be sent by letter or {{1}}, which could take days or even weeks. Within a few decades, telephone networks had spread {{2}} the major cities of Europe and North America, and people began to {{3}} on them for business and social contact.",
+  "answers": [
+   "revolutionised",
+   "telegraph",
+   "across",
+   "depend"
+  ],
+  "distractors": [
+   "revolution",
+   "telegram",
+   "between"
+  ],
+  "explain": "Past simple verb; noun as an alternative to 'letter'; 'across the cities'; 'depend on'."
+ },
+ {
+  "text": "Polar bears are {{0}} to the Arctic and rely on sea ice to hunt seals. As global temperatures rise, the ice is {{1}} earlier each spring and forming later each autumn, forcing the bears to {{2}} longer periods without food. Conservationists fear that their numbers could decline {{3}} if the warming continues.",
+  "answers": [
+   "native",
+   "melting",
+   "endure",
+   "sharply"
+  ],
+  "distractors": [
+   "nature",
+   "melted",
+   "endurance"
+  ],
+  "explain": "'native to'; present continuous 'is melting'; 'forcing ... to' + base verb; adverb 'sharply' modifies 'decline'."
+ },
+ {
+  "text": "A good presentation is more than a list of facts. The speaker should begin with a clear {{0}} and organise the main points in a logical {{1}}. Using simple visuals can help the audience {{2}} complex information, while a confident delivery makes the message more {{3}}.",
+  "answers": [
+   "introduction",
+   "order",
+   "understand",
+   "convincing"
+  ],
+  "distractors": [
+   "introduce",
+   "ordered",
+   "understanding"
+  ],
+  "explain": "Noun after 'clear'; noun after 'logical'; 'help the audience' + base verb; adjective after 'more'."
+ },
+ {
+  "text": "In many parts of the world, wetlands have been drained to make {{0}} for farms and housing. This is a serious problem because wetlands act as natural {{1}} that absorb floodwater and filter pollution. Their loss also {{2}} wildlife, since many species of birds and fish depend on them for {{3}}.",
+  "answers": [
+   "space",
+   "sponges",
+   "threatens",
+   "survival"
+  ],
+  "distractors": [
+   "spacious",
+   "sponge",
+   "threat"
+  ],
+  "explain": "'make space for'; plural noun 'sponges' (wetlands = plural); singular verb 'loss threatens'; noun after 'for'."
+ },
+ {
+  "text": "Researchers have developed a new type of battery that can be charged in just a few {{0}}. The technology could {{1}} electric vehicles much more practical for long journeys. However, the batteries are still very {{2}} to produce, and it may be several years before they become {{3}} available.",
+  "answers": [
+   "minutes",
+   "make",
+   "expensive",
+   "commercially"
+  ],
+  "distractors": [
+   "minute",
+   "made",
+   "expense"
+  ],
+  "explain": "Plural after 'a few'; 'could' + base verb; adjective after 'very'; adverb before the adjective 'available'."
+ },
+ {
+  "text": "The Renaissance was a period of great cultural {{0}} in Europe between the fourteenth and seventeenth centuries. Artists such as Leonardo da Vinci combined art with science, and scholars rediscovered the {{1}} of ancient Greece and Rome. The spread of printed books allowed these new ideas to be {{2}} to a much wider {{3}}.",
+  "answers": [
+   "achievement",
+   "philosophy",
+   "communicated",
+   "audience"
+  ],
+  "distractors": [
+   "achieve",
+   "philosophical",
+   "communicating"
+  ],
+  "explain": "Noun after 'cultural'; noun after 'the'; passive 'to be communicated'; noun after 'wider'."
+ },
+ {
+  "text": "Some people find it difficult to {{0}} a healthy lifestyle because of their busy schedules. Experts advise starting with small changes, such as walking to work or {{1}} fruit instead of biscuits. Over time, these habits become part of a daily {{2}} and require less {{3}}.",
+  "answers": [
+   "maintain",
+   "choosing",
+   "routine",
+   "effort"
+  ],
+  "distractors": [
+   "maintenance",
+   "choose",
+   "routinely"
+  ],
+  "explain": "'difficult to' + verb; gerund after 'or' parallel to 'walking'; noun after 'daily'; uncountable noun 'effort'."
+ },
+ {
+  "text": "Ocean currents play a vital {{0}} in regulating the climate. Warm water from the tropics is carried towards the poles, {{1}} heat to colder regions, while cold water flows back towards the equator. Changes in these currents could therefore have {{2}} consequences for weather patterns {{3}} the world.",
+  "answers": [
+   "role",
+   "delivering",
+   "serious",
+   "throughout"
+  ],
+  "distractors": [
+   "roll",
+   "delivered",
+   "seriously"
+  ],
+  "explain": "'play a role'; participle phrase 'delivering heat'; adjective before 'consequences'; preposition 'throughout the world'."
+ },
+ {
+  "text": "Many teenagers {{0}} a great deal of time on social media, which can have both positive and negative {{1}}. On the one hand, it helps them stay in touch with friends. On the other hand, constant comparison with others may {{2}} their self-esteem and {{3}} anxiety.",
+  "answers": [
+   "spend",
+   "effects",
+   "damage",
+   "increase"
+  ],
+  "distractors": [
+   "spent",
+   "affects",
+   "damaged"
+  ],
+  "explain": "Plural verb 'spend'; noun 'effects'; modal 'may' + base verb 'damage' and 'increase'."
+ },
+ {
+  "text": "The city council has announced plans to {{0}} a new cycle path along the river. The project is expected to {{1}} traffic in the city centre and encourage more people to {{2}} healthier forms of {{3}}.",
+  "answers": [
+   "construct",
+   "reduce",
+   "adopt",
+   "transport"
+  ],
+  "distractors": [
+   "construction",
+   "reduction",
+   "adoption"
+  ],
+  "explain": "'plans to' + verb; 'expected to' + verb; 'encourage people to' + verb; noun 'transport'."
+ },
+ {
+  "text": "Honesty is a quality that most employers value highly. Employees who admit their mistakes {{0}} the trust of their colleagues and are more likely to receive {{1}} when problems arise. In contrast, those who try to {{2}} errors often make the situation {{3}}.",
+  "answers": [
+   "gain",
+   "support",
+   "conceal",
+   "worse"
+  ],
+  "distractors": [
+   "gained",
+   "supportive",
+   "concealment"
+  ],
+  "explain": "Plural verb 'gain'; noun after 'receive'; 'try to' + verb; comparative adjective after 'make the situation'."
+ },
+ {
+  "text": "Archaeological evidence shows that humans have been making music for at least forty thousand years. Flutes made from bird {{0}} and animal ivory have been discovered in caves in Germany. These finds {{1}} that music was an important part of early human {{2}} and may have helped to {{3}} social bonds.",
+  "answers": [
+   "bones",
+   "indicate",
+   "culture",
+   "strengthen"
+  ],
+  "distractors": [
+   "bone",
+   "indicates",
+   "cultural"
+  ],
+  "explain": "Plural noun 'bones'; plural verb 'finds indicate'; noun after 'human'; 'helped to' + verb."
+ },
+ {
+  "text": "Children who grow up in bilingual households usually learn both languages {{0}} without formal teaching. They may mix words from the two languages at first, but this is a normal stage and does not {{1}} that they are confused. In fact, bilingual children often have a stronger {{2}} of how language works and tend to {{3}} well at school.",
+  "answers": [
+   "naturally",
+   "mean",
+   "awareness",
+   "perform"
+  ],
+  "distractors": [
+   "natural",
+   "meaning",
+   "aware"
+  ],
+  "explain": "Adverb modifies 'learn'; 'does not' + base verb; noun after 'stronger'; 'tend to' + base verb."
+ },
+ {
+  "text": "Earthquakes are among the most destructive natural {{0}}, but their impact can be reduced by careful {{1}}. In earthquake-prone regions, buildings are designed to {{2}} the shaking, and emergency services regularly {{3}} rescue operations.",
+  "answers": [
+   "disasters",
+   "planning",
+   "withstand",
+   "rehearse"
+  ],
+  "distractors": [
+   "disaster",
+   "planned",
+   "withstanding"
+  ],
+  "explain": "Plural noun after 'among the most'; noun after 'careful'; 'designed to' + base verb; plural present verb."
+ },
+ {
+  "text": "The rapid growth of online shopping has forced many traditional shops to change the way they {{0}}. Some have introduced websites of their own, while others focus on providing a more {{1}} experience in the store. Whatever strategy they choose, retailers must be {{2}} to adapt to new technology if they wish to {{3}}.",
+  "answers": [
+   "operate",
+   "personal",
+   "willing",
+   "survive"
+  ],
+  "distractors": [
+   "operation",
+   "person",
+   "willingly"
+  ],
+  "explain": "Verb after 'they'; adjective before 'experience'; 'be willing to'; 'wish to' + verb."
+ },
+ {
+  "text": "Volunteering offers benefits to both the community and the {{0}}. Volunteers gain valuable work experience, meet new people and often {{1}} a sense of purpose. Employers {{2}} favour candidates who have volunteered, because it demonstrates commitment and {{3}}.",
+  "answers": [
+   "volunteer",
+   "develop",
+   "tend to",
+   "initiative"
+  ],
+  "distractors": [
+   "volunteering",
+   "development",
+   "tends"
+  ],
+  "explain": "Person noun 'volunteer'; verb after 'often'; plural 'employers tend to'; noun in a pair 'commitment and initiative'."
+ },
+ {
+  "text": "Before beginning a research project, it is essential to {{0}} a clear question. A well-defined question guides the {{1}} of sources and prevents the researcher from {{2}} time on irrelevant material. Once the evidence has been collected, it must be {{3}} carefully.",
+  "answers": [
+   "formulate",
+   "selection",
+   "wasting",
+   "analysed"
+  ],
+  "distractors": [
+   "formulation",
+   "select",
+   "waste"
+  ],
+  "explain": "'essential to' + verb; noun after 'the'; 'from' + gerund; passive 'must be analysed'."
+ },
+ {
+  "text": "The Mediterranean diet, which is rich in vegetables, olive oil and fish, has been linked to a lower {{0}} of heart disease. Researchers believe that its benefits come from the combination of foods rather than any single {{1}}. They also point out that people in these regions tend to be more physically {{2}} and to eat meals {{3}} with family and friends.",
+  "answers": [
+   "risk",
+   "ingredient",
+   "active",
+   "together"
+  ],
+  "distractors": [
+   "risky",
+   "ingredients",
+   "activity"
+  ],
+  "explain": "Noun after 'lower'; singular noun after 'any single'; adjective after 'physically'; adverb 'together'."
+ },
+ {
+  "text": "Airports are among the busiest and most complex {{0}} in the world. Every day, thousands of flights must be scheduled so that planes can land and take off safely without {{1}} each other. Delays are often {{2}} by bad weather, but technical faults and staff shortages can also {{3}} the schedule.",
+  "answers": [
+   "facilities",
+   "colliding with",
+   "caused",
+   "disrupt"
+  ],
+  "distractors": [
+   "facility",
+   "collide",
+   "causing"
+  ],
+  "explain": "Plural noun after 'among the'; 'without' + gerund; passive 'are caused by'; modal 'can' + base verb."
+ },
+ {
+  "text": "Tea was first cultivated in China, where it was originally used as a {{0}} before it became a popular drink. Over the centuries, it spread to Japan, India and Europe, and today it is the second most widely consumed {{1}} in the world after water. Different regions have developed their own traditions of {{2}} and serving it, many of which are {{3}} important.",
+  "answers": [
+   "medicine",
+   "beverage",
+   "preparing",
+   "culturally"
+  ],
+  "distractors": [
+   "medical",
+   "beverages",
+   "prepared"
+  ],
+  "explain": "Noun after 'a'; singular noun after 'most widely consumed'; gerund after 'of'; adverb before adjective 'important'."
+ },
+ {
+  "text": "The ability to speak in public with confidence is a skill that can be {{0}} through practice. Beginners are often advised to start by speaking to small {{1}} before moving on to larger audiences. It is also helpful to record oneself and then {{2}} the recording, in order to identify areas for {{3}}.",
+  "answers": [
+   "improved",
+   "groups",
+   "review",
+   "improvement"
+  ],
+  "distractors": [
+   "improving",
+   "group",
+   "reviewing"
+  ],
+  "explain": "Passive 'can be improved'; plural noun 'groups'; infinitive 'review' parallel with 'record'; noun after 'for'."
+ },
+ {
+  "text": "Coastal erosion is a growing problem for communities that live close to the sea. As sea levels rise and storms become more {{0}}, waves remove sand and rock from the shore at a faster {{1}}. Authorities are therefore building sea walls and {{2}} beaches artificially, although these measures are costly and do not always {{3}}.",
+  "answers": [
+   "frequent",
+   "rate",
+   "restoring",
+   "succeed"
+  ],
+  "distractors": [
+   "frequently",
+   "rating",
+   "restored"
+  ],
+  "explain": "Adjective after 'become more'; noun after 'faster'; gerund parallel with 'building'; verb 'do not always succeed'."
+ },
+ {
+  "text": "Newspapers are finding it harder to {{0}} readers in the digital age. Many people now prefer to {{1}} news free of charge online rather than pay for a printed copy. To {{2}} their income, several publishers have introduced subscription services, which provide extra content to those who are willing to {{3}}.",
+  "answers": [
+   "attract",
+   "consume",
+   "increase",
+   "subscribe"
+  ],
+  "distractors": [
+   "attraction",
+   "consumption",
+   "increasing"
+  ],
+  "explain": "'harder to' + verb; 'prefer to' + verb; 'To' + verb; 'willing to' + verb."
+ }
+]

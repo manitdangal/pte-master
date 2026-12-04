@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "di-x-bar-rice",
+  "kind": "bar",
+  "title": "Rice production by country, 2022 (million tonnes)",
+  "labels": [
+   "China",
+   "India",
+   "Bangladesh",
+   "Indonesia",
+   "Vietnam",
+   "Thailand"
+  ],
+  "values": [
+   208,
+   196,
+   57,
+   54,
+   43,
+   34
+  ],
+  "ylabel": "Million tonnes"
+ },
+ {
+  "id": "di-x-bar-library",
+  "kind": "bar",
+  "title": "Library visits by month at a university, 2023",
+  "labels": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "values": [
+   4200,
+   5100,
+   6300,
+   5800,
+   7600,
+   3900
+  ],
+  "ylabel": "Number of visits"
+ },
+ {
+  "id": "di-x-bar-water",
+  "kind": "bar",
+  "title": "Average daily household water use by activity (litres)",
+  "labels": [
+   "Showering",
+   "Toilet",
+   "Laundry",
+   "Kitchen",
+   "Garden",
+   "Cleaning"
+  ],
+  "values": [
+   60,
+   45,
+   30,
+   25,
+   20,
+   10
+  ],
+  "ylabel": "Litres per day"
+ },
+ {
+  "id": "di-x-bar-unemp",
+  "kind": "bar",
+  "title": "Unemployment rate in selected countries, 2023 (%)",
+  "labels": [
+   "Japan",
+   "Germany",
+   "Canada",
+   "Australia",
+   "Spain",
+   "South Africa"
+  ],
+  "values": [
+   2.6,
+   3.0,
+   5.4,
+   3.7,
+   12.2,
+   32.1
+  ],
+  "ylabel": "Unemployment rate (%)"
+ },
+ {
+  "id": "di-x-bar-books",
+  "kind": "bar",
+  "title": "Books read per year by age group",
+  "labels": [
+   "15-24",
+   "25-34",
+   "35-44",
+   "45-54",
+   "55-64",
+   "65+"
+  ],
+  "values": [
+   11,
+   9,
+   7,
+   8,
+   12,
+   15
+  ],
+  "ylabel": "Books per person"
+ },
+ {
+  "id": "di-x-bar-mobile",
+  "kind": "bar",
+  "title": "Smartphone ownership by region, 2022 (%)",
+  "labels": [
+   "North America",
+   "Europe",
+   "East Asia",
+   "South Asia",
+   "Africa",
+   "Latin America"
+  ],
+  "values": [
+   85,
+   78,
+   80,
+   46,
+   33,
+   64
+  ],
+  "ylabel": "Percentage of adults"
+ },
+ {
+  "id": "di-x-bar-medals",
+  "kind": "bar",
+  "title": "Gold medals won at the 2020 Summer Olympics",
+  "labels": [
+   "USA",
+   "China",
+   "Japan",
+   "Great Britain",
+   "ROC",
+   "Australia"
+  ],
+  "values": [
+   39,
+   38,
+   27,
+   22,
+   20,
+   17
+  ],
+  "ylabel": "Gold medals"
+ },
+ {
+  "id": "di-x-hbar-lang",
+  "kind": "hbar",
+  "title": "Most spoken first languages (millions of speakers)",
+  "labels": [
+   "Mandarin",
+   "Spanish",
+   "English",
+   "Hindi",
+   "Arabic",
+   "Bengali"
+  ],
+  "values": [
+   920,
+   485,
+   380,
+   345,
+   275,
+   240
+  ],
+  "ylabel": "Millions of speakers"
+ },
+ {
+  "id": "di-x-hbar-sports",
+  "kind": "hbar",
+  "title": "Favourite sports among university students (%)",
+  "labels": [
+   "Football",
+   "Cricket",
+   "Basketball",
+   "Swimming",
+   "Badminton",
+   "Running"
+  ],
+  "values": [
+   32,
+   25,
+   14,
+   10,
+   11,
+   8
+  ],
+  "ylabel": "Percentage of students"
+ },
+ {
+  "id": "di-x-hbar-waste",
+  "kind": "hbar",
+  "title": "Household waste composition (%)",
+  "labels": [
+   "Food",
+   "Paper",
+   "Plastic",
+   "Glass",
+   "Metal",
+   "Other"
+  ],
+  "values": [
+   34,
+   22,
+   16,
+   8,
+   5,
+   15
+  ],
+  "ylabel": "Percentage of waste"
+ },
+ {
+  "id": "di-x-hbar-reasons",
+  "kind": "hbar",
+  "title": "Main reasons students choose to study abroad (%)",
+  "labels": [
+   "Better quality education",
+   "Career prospects",
+   "Experience a new culture",
+   "Learn English",
+   "Scholarship offered"
+  ],
+  "values": [
+   38,
+   27,
+   16,
+   12,
+   7
+  ],
+  "ylabel": "Percentage of respondents"
+ },
+ {
+  "id": "di-x-hbar-height",
+  "kind": "hbar",
+  "title": "Height of the world's tallest buildings (metres)",
+  "labels": [
+   "Burj Khalifa",
+   "Merdeka 118",
+   "Shanghai Tower",
+   "Abraj Al-Bait",
+   "Ping An Centre"
+  ],
+  "values": [
+   828,
+   679,
+   632,
+   601,
+   599
+  ],
+  "ylabel": "Height (metres)"
+ },
+ {
+  "id": "di-x-line-pop",
+  "kind": "line",
+  "title": "Population of Nepal and Bangladesh, 1990-2020 (millions)",
+  "x": [
+   1990,
+   2000,
+   2010,
+   2020
+  ],
+  "series": {
+   "Nepal": [
+    19,
+    24,
+    27,
+    29
+   ],
+   "Bangladesh": [
+    107,
+    129,
+    148,
+    165
+   ]
+  },
+  "ylabel": "Population (millions)"
+ },
+ {
+  "id": "di-x-line-gas",
+  "kind": "line",
+  "title": "Petrol price per litre over the year (dollars)",
+  "x": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug"
+  ],
+  "series": {
+   "Station A": [
+    1.4,
+    1.42,
+    1.5,
+    1.58,
+    1.62,
+    1.55,
+    1.48,
+    1.45
+   ],
+   "Station B": [
+    1.44,
+    1.45,
+    1.52,
+    1.6,
+    1.66,
+    1.59,
+    1.5,
+    1.47
+   ]
+  },
+  "ylabel": "Price per litre ($)"
+ },
+ {
+  "id": "di-x-line-rain",
+  "kind": "line",
+  "title": "Monthly rainfall in Pokhara and Kathmandu (mm)",
+  "x": [
+   "Jan",
+   "Mar",
+   "May",
+   "Jul",
+   "Sep",
+   "Nov"
+  ],
+  "series": {
+   "Pokhara": [
+    20,
+    60,
+    310,
+    720,
+    490,
+    15
+   ],
+   "Kathmandu": [
+    15,
+    35,
+    120,
+    370,
+    230,
+    10
+   ]
+  },
+  "ylabel": "Rainfall (mm)"
+ },
+ {
+  "id": "di-x-line-enrol",
+  "kind": "line",
+  "title": "University enrolment in three faculties, 2015-2023",
+  "x": [
+   2015,
+   2017,
+   2019,
+   2021,
+   2023
+  ],
+  "series": {
+   "Science": [
+    3200,
+    3300,
+    3500,
+    3800,
+    4100
+   ],
+   "Arts": [
+    2800,
+    2700,
+    2500,
+    2300,
+    2200
+   ],
+   "Computing": [
+    1500,
+    1900,
+    2500,
+    3200,
+    4000
+   ]
+  },
+  "ylabel": "Number of students"
+ },
+ {
+  "id": "di-x-line-co2",
+  "kind": "line",
+  "title": "Carbon dioxide emissions per person (tonnes)",
+  "x": [
+   1990,
+   2000,
+   2010,
+   2020
+  ],
+  "series": {
+   "USA": [
+    20,
+    20,
+    17,
+    14
+   ],
+   "China": [
+    2,
+    3,
+    7,
+    8
+   ],
+   "India": [
+    0.8,
+    1.0,
+    1.6,
+    1.9
+   ]
+  },
+  "ylabel": "Tonnes per person"
+ },
+ {
+  "id": "di-x-line-sales",
+  "kind": "line",
+  "title": "Online and in-store sales, 2018-2023 (billion dollars)",
+  "x": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "series": {
+   "Online": [
+    45,
+    52,
+    78,
+    92,
+    98,
+    105
+   ],
+   "In-store": [
+    180,
+    182,
+    150,
+    160,
+    168,
+    170
+   ]
+  },
+  "ylabel": "Sales (billion $)"
+ },
+ {
+  "id": "di-x-line-lifeexp",
+  "kind": "line",
+  "title": "Life expectancy at birth, 1960-2020 (years)",
+  "x": [
+   1960,
+   1980,
+   2000,
+   2020
+  ],
+  "series": {
+   "Japan": [
+    68,
+    76,
+    81,
+    85
+   ],
+   "Nepal": [
+    40,
+    48,
+    63,
+    71
+   ],
+   "Brazil": [
+    55,
+    62,
+    70,
+    75
+   ]
+  },
+  "ylabel": "Years"
+ },
+ {
+  "id": "di-x-pie-time",
+  "kind": "pie",
+  "title": "How a typical student spends 24 hours",
+  "labels": [
+   "Sleeping",
+   "Classes and study",
+   "Eating",
+   "Social media and leisure",
+   "Travel",
+   "Exercise"
+  ],
+  "values": [
+   33,
+   25,
+   8,
+   20,
+   9,
+   5
+  ]
+ },
+ {
+  "id": "di-x-pie-energy-home",
+  "kind": "pie",
+  "title": "Energy use in a typical home",
+  "labels": [
+   "Heating and cooling",
+   "Water heating",
+   "Appliances",
+   "Lighting",
+   "Cooking",
+   "Electronics"
+  ],
+  "values": [
+   42,
+   18,
+   13,
+   10,
+   9,
+   8
+  ]
+ },
+ {
+  "id": "di-x-pie-income",
+  "kind": "pie",
+  "title": "Sources of income for a university",
+  "labels": [
+   "Student fees",
+   "Government funding",
+   "Research grants",
+   "Donations",
+   "Other"
+  ],
+  "values": [
+   45,
+   30,
+   15,
+   6,
+   4
+  ]
+ },
+ {
+  "id": "di-x-pie-diet",
+  "kind": "pie",
+  "title": "Share of students by diet type",
+  "labels": [
+   "Meat eaters",
+   "Vegetarian",
+   "Vegan",
+   "Pescatarian",
+   "Flexitarian"
+  ],
+  "values": [
+   60,
+   18,
+   6,
+   5,
+   11
+  ]
+ },
+ {
+  "id": "di-x-pie-crime",
+  "kind": "pie",
+  "title": "Types of reported crime in a city",
+  "labels": [
+   "Theft",
+   "Burglary",
+   "Vehicle crime",
+   "Assault",
+   "Fraud",
+   "Other"
+  ],
+  "values": [
+   38,
+   14,
+   16,
+   12,
+   13,
+   7
+  ]
+ },
+ {
+  "id": "di-x-pie-budget",
+  "kind": "pie",
+  "title": "How a city council spends its annual budget",
+  "labels": [
+   "Education",
+   "Roads and transport",
+   "Health",
+   "Parks and culture",
+   "Administration",
+   "Emergency services"
+  ],
+  "values": [
+   28,
+   22,
+   20,
+   8,
+   10,
+   12
+  ]
+ },
+ {
+  "id": "di-x-gb-pass",
+  "kind": "groupbar",
+  "title": "Exam pass rates by subject and year (%)",
+  "labels": [
+   "Maths",
+   "Physics",
+   "Chemistry",
+   "Biology",
+   "History"
+  ],
+  "series": {
+   "2021": [
+    72,
+    65,
+    68,
+    74,
+    81
+   ],
+   "2023": [
+    76,
+    70,
+    66,
+    79,
+    84
+   ]
+  },
+  "ylabel": "Pass rate (%)"
+ },
+ {
+  "id": "di-x-gb-income",
+  "kind": "groupbar",
+  "title": "Average monthly salary by qualification and gender ($)",
+  "labels": [
+   "High school",
+   "Diploma",
+   "Bachelor",
+   "Master",
+   "PhD"
+  ],
+  "series": {
+   "Men": [
+    2400,
+    3100,
+    4200,
+    5300,
+    6500
+   ],
+   "Women": [
+    2000,
+    2700,
+    3800,
+    5000,
+    6300
+   ]
+  },
+  "ylabel": "Monthly salary ($)"
+ },
+ {
+  "id": "di-x-gb-sleep",
+  "kind": "groupbar",
+  "title": "Average hours of sleep on weekdays and weekends by age",
+  "labels": [
+   "13-17",
+   "18-24",
+   "25-34",
+   "35-49",
+   "50+"
+  ],
+  "series": {
+   "Weekdays": [
+    7.2,
+    6.8,
+    6.9,
+    6.7,
+    7.1
+   ],
+   "Weekends": [
+    9.0,
+    8.6,
+    8.1,
+    7.5,
+    7.4
+   ]
+  },
+  "ylabel": "Hours of sleep"
+ },
+ {
+  "id": "di-x-gb-exports",
+  "kind": "groupbar",
+  "title": "Exports of two countries by sector (billion $)",
+  "labels": [
+   "Agriculture",
+   "Textiles",
+   "Machinery",
+   "Electronics",
+   "Tourism"
+  ],
+  "series": {
+   "Country A": [
+    12,
+    25,
+    8,
+    5,
+    18
+   ],
+   "Country B": [
+    6,
+    10,
+    22,
+    30,
+    9
+   ]
+  },
+  "ylabel": "Billion dollars"
+ },
+ {
+  "id": "di-x-gb-social",
+  "kind": "groupbar",
+  "title": "Time spent on social platforms per day by gender (minutes)",
+  "labels": [
+   "Instagram",
+   "YouTube",
+   "TikTok",
+   "Facebook",
+   "X"
+  ],
+  "series": {
+   "Male": [
+    45,
+    70,
+    50,
+    25,
+    20
+   ],
+   "Female": [
+    62,
+    58,
+    65,
+    22,
+    12
+   ]
+  },
+  "ylabel": "Minutes per day"
+ },
+ {
+  "id": "di-x-gb-grad",
+  "kind": "groupbar",
+  "title": "Graduation rates before and after a tutoring programme (%)",
+  "labels": [
+   "Year 1",
+   "Year 2",
+   "Year 3",
+   "Year 4"
+  ],
+  "series": {
+   "Before": [
+    62,
+    66,
+    71,
+    74
+   ],
+   "After": [
+    70,
+    75,
+    80,
+    83
+   ]
+  },
+  "ylabel": "Graduation rate (%)"
+ },
+ {
+  "id": "di-x-tab-uni",
+  "kind": "table",
+  "title": "University tuition fees per year ($)",
+  "cols": [
+   "Country",
+   "Undergraduate",
+   "Postgraduate",
+   "Living costs"
+  ],
+  "rows": [
+   [
+    "Australia",
+    "28000",
+    "30000",
+    "21000"
+   ],
+   [
+    "Canada",
+    "22000",
+    "20000",
+    "15000"
+   ],
+   [
+    "Germany",
+    "400",
+    "400",
+    "12000"
+   ],
+   [
+    "United Kingdom",
+    "25000",
+    "27000",
+    "16000"
+   ],
+   [
+    "Nepal",
+    "3000",
+    "3500",
+    "2500"
+   ]
+  ]
+ },
+ {
+  "id": "di-x-tab-cities",
+  "kind": "table",
+  "title": "Population and average commute of selected cities",
+  "cols": [
+   "City",
+   "Population (millions)",
+   "Commute (minutes)",
+   "Public transport use (%)"
+  ],
+  "rows": [
+   [
+    "Tokyo",
+    "37",
+    "48",
+    "57"
+   ],
+   [
+    "London",
+    "9",
+    "42",
+    "45"
+   ],
+   [
+    "Sydney",
+    "5",
+    "35",
+    "27"
+   ],
+   [
+    "Mumbai",
+    "21",
+    "55",
+    "52"
+   ]
+  ]
+ },
+ {
+  "id": "di-x-tab-nutrition",
+  "kind": "table",
+  "title": "Nutritional content per 100 g of common foods",
+  "cols": [
+   "Food",
+   "Calories",
+   "Protein (g)",
+   "Fibre (g)"
+  ],
+  "rows": [
+   [
+    "Lentils",
+    "116",
+    "9",
+    "8"
+   ],
+   [
+    "White rice",
+    "130",
+    "2.7",
+    "0.4"
+   ],
+   [
+    "Chicken breast",
+    "165",
+    "31",
+    "0"
+   ],
+   [
+    "Banana",
+    "89",
+    "1.1",
+    "2.6"
+   ],
+   [
+    "Almonds",
+    "579",
+    "21",
+    "12"
+   ]
+  ]
+ },
+ {
+  "id": "di-x-tab-airports",
+  "kind": "table",
+  "title": "Busiest airports by passenger numbers (millions)",
+  "cols": [
+   "Airport",
+   "2019",
+   "2020",
+   "2022"
+  ],
+  "rows": [
+   [
+    "Atlanta",
+    "110",
+    "43",
+    "94"
+   ],
+   [
+    "Dubai",
+    "86",
+    "26",
+    "66"
+   ],
+   [
+    "Tokyo Haneda",
+    "87",
+    "31",
+    "51"
+   ],
+   [
+    "London Heathrow",
+    "81",
+    "23",
+    "61"
+   ]
+  ]
+ },
+ {
+  "id": "di-x-tab-phones",
+  "kind": "table",
+  "title": "Phone sales by brand (million units)",
+  "cols": [
+   "Brand",
+   "2020",
+   "2021",
+   "2022"
+  ],
+  "rows": [
+   [
+    "Brand A",
+    "200",
+    "230",
+    "226"
+   ],
+   [
+    "Brand B",
+    "255",
+    "272",
+    "260"
+   ],
+   [
+    "Brand C",
+    "150",
+    "191",
+    "151"
+   ],
+   [
+    "Brand D",
+    "60",
+    "88",
+    "110"
+   ]
+  ]
+ },
+ {
+  "id": "di-x-proc-paper",
+  "kind": "process",
+  "title": "How paper is made from wood",
+  "steps": [
+   "Logging trees",
+   "Removing bark",
+   "Chipping the wood",
+   "Boiling into pulp",
+   "Bleaching and cleaning",
+   "Pressing and drying",
+   "Rolling into sheets"
+  ]
+ },
+ {
+  "id": "di-x-proc-water",
+  "kind": "process",
+  "title": "How tap water is treated",
+  "steps": [
+   "Collection from river",
+   "Screening out debris",
+   "Adding chemicals to clump dirt",
+   "Settling",
+   "Filtering through sand",
+   "Disinfecting with chlorine",
+   "Storage and supply"
+  ]
+ },
+ {
+  "id": "di-x-proc-rain",
+  "kind": "process",
+  "title": "The water cycle",
+  "steps": [
+   "Evaporation from oceans",
+   "Condensation into clouds",
+   "Precipitation as rain or snow",
+   "Run-off into rivers",
+   "Collection in the sea"
+  ]
+ },
+ {
+  "id": "di-x-proc-essay",
+  "kind": "process",
+  "title": "The steps of writing a research paper",
+  "steps": [
+   "Choose a topic",
+   "Review the literature",
+   "Collect data",
+   "Analyse results",
+   "Write the draft",
+   "Peer review and revision",
+   "Publication"
+  ]
+ }
+]

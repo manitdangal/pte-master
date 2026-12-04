@@ -1,0 +1,145 @@
+[
+ {
+  "voice": "bm_george",
+  "script": "Printing with movable type was developed in China, but it was Johannes Gutenberg's press in fifteenth-century Germany that transformed Europe. Books, once copied slowly by hand, could now be produced in large numbers at lower cost. As a result, literacy rose, new ideas spread rapidly, and scholars could compare identical texts across different countries.",
+  "options": [
+   "Gutenberg invented paper, which made books expensive and rare in Germany.",
+   "Movable type began in China, and Gutenberg's press made books cheaper and more numerous, which spread literacy and ideas across Europe.",
+   "Hand copying became more popular after the press arrived, so literacy fell.",
+   "Scholars stopped comparing texts because every country printed different books."
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Antibiotics have saved millions of lives since the discovery of penicillin in 1928. However, bacteria evolve, and when antibiotics are overused, resistant strains survive and multiply. Doctors now warn that common infections may become untreatable unless people take medicines only when prescribed and finish the full course.",
+  "options": [
+   "Penicillin was discovered recently and is rarely used because bacteria are weak.",
+   "Antibiotics should be taken as often as possible to prevent all illness.",
+   "Antibiotics are valuable, but overuse creates resistant bacteria, so medicines should be taken only as prescribed and completed.",
+   "Bacteria cannot evolve, so resistance is caused by doctors making mistakes."
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "The Amazon rainforest produces a significant share of the world's oxygen and is home to millions of species. Yet each year large areas are cleared for cattle farming and soybean fields. Scientists fear that if too much forest disappears, the region could dry out and turn into grassland, releasing huge quantities of stored carbon.",
+  "options": [
+   "The Amazon is being cleared for farming, and scientists fear that losing too much could dry the region and release carbon.",
+   "The Amazon is expanding every year because farmers are planting more trees.",
+   "Scientists believe cattle farming increases rainfall and stores more carbon.",
+   "The Amazon produces no oxygen and has few species, so clearing it is harmless."
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Many universities now offer online courses alongside traditional lectures. Students value the flexibility of studying at any hour, and those who live far from campus can still earn a degree. Nevertheless, completion rates for fully online courses are often lower, since learners must motivate themselves without regular face-to-face contact.",
+  "options": [
+   "Online courses are cheaper, so every university has stopped teaching lectures.",
+   "Online study offers flexibility and access, but completion rates are often lower because students lack face-to-face contact.",
+   "Students prefer online courses because completion rates are always higher.",
+   "Only students living on campus may take online courses."
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "af_heart",
+  "script": "Marie Curie was the first person to win Nobel Prizes in two different sciences, physics in 1903 and chemistry in 1911. Her research on radioactivity opened new fields in medicine and physics. Tragically, long exposure to radiation, whose dangers were not yet understood, probably contributed to her death in 1934.",
+  "options": [
+   "Curie won two Nobel Prizes in the same subject and died of an unrelated disease.",
+   "Curie's work on radioactivity was ignored, so she never won a prize.",
+   "Curie won Nobel Prizes in physics and chemistry, her research advanced medicine and physics, and radiation exposure probably shortened her life.",
+   "Curie avoided radiation because its dangers were well known."
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "am_michael",
+  "script": "Public libraries have changed greatly. Alongside books, many now lend tools, host job-skills workshops and provide free internet access. Librarians say that these services matter most to people who cannot afford a computer at home, and that busy libraries strengthen the sense of community in a neighbourhood.",
+  "options": [
+   "Libraries now offer more than books, which helps people without home computers and strengthens communities.",
+   "Libraries have stopped lending books and now charge for internet access.",
+   "Only wealthy people use libraries because they provide expensive tools.",
+   "Librarians say libraries weaken community life."
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "bf_emma",
+  "script": "Traditional farming often relies on heavy use of chemical fertilisers. While these raise crop yields, they can pollute rivers and harm soil life over time. Some farmers are therefore returning to crop rotation, which means growing different plants in turn, to keep the soil healthy using fewer chemicals.",
+  "options": [
+   "Chemical fertilisers always improve rivers and soil, so farmers avoid crop rotation.",
+   "Crop rotation increases pollution because it needs more chemicals.",
+   "Farmers have stopped growing crops in favour of soil life.",
+   "Fertilisers boost yields but can cause pollution, so some farmers use crop rotation to protect soil with fewer chemicals."
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "am_adam",
+  "script": "Ancient Romans built roads, aqueducts and public baths throughout their empire. The roads allowed armies and traders to move quickly, while aqueducts carried fresh water into cities. Many of these structures were so well made that parts of them are still standing and even in use two thousand years later.",
+  "options": [
+   "Roman buildings collapsed quickly because they were poorly made.",
+   "The Romans built only baths, and traders avoided the roads.",
+   "Roman engineering, including roads and aqueducts, served the empire's needs and was so durable that some of it survives today.",
+   "Aqueducts were used to move armies across the empire."
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_bella",
+  "script": "Psychologists have found that people remember information better when it is spaced out over several days rather than studied in one long session. This effect, known as spaced repetition, works because forgetting a little and then recalling the material strengthens memory. Students who cram the night before usually forget most of what they learned within a week.",
+  "options": [
+   "Studying in a single long session is the most effective way to build lasting memory.",
+   "Spaced study over several days strengthens memory, while cramming leads to rapid forgetting.",
+   "Students who cram remember more after a week than those who space their study.",
+   "Forgetting is harmful, so psychologists advise avoiding any breaks."
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "bm_george",
+  "script": "Tourism brings income to many small island nations, providing jobs in hotels, restaurants and transport. At the same time, large numbers of visitors strain water supplies, produce waste and damage fragile coral. Some islands now limit visitor numbers or charge environmental fees to protect their natural attractions.",
+  "options": [
+   "Tourism on islands has no benefits, so visitors are banned.",
+   "Hotels provide jobs only for visitors who pay environmental fees.",
+   "Tourism earns income but harms the environment, so some islands restrict visitors or charge fees.",
+   "Coral is strengthened by large numbers of tourists, so islands encourage them."
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Before the invention of refrigerators, people preserved food by salting, drying or smoking it. These methods changed the flavour but allowed meat and fish to be kept for months. The refrigerator, which became common in homes during the twentieth century, made it possible to store fresh food safely and transformed the way families shop and cook.",
+  "options": [
+   "Refrigerators were invented before salting, so people stopped drying food.",
+   "Salting and smoking were replaced by refrigerators, which let households keep fresh food safely and changed shopping and cooking.",
+   "Smoking improved the flavour of fresh food and made refrigerators unnecessary.",
+   "Refrigerators became common in the eighteenth century and made food last for months by drying it."
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "The population of many wealthy countries is ageing, because people live longer and have fewer children. This puts pressure on pension systems and health services, since fewer workers support more retired people. Governments are responding by raising the retirement age and encouraging older people to stay in work part time.",
+  "options": [
+   "Ageing populations strain pensions and health care, so governments are raising retirement ages and encouraging older workers to remain.",
+   "Wealthy countries have younger populations because families are larger.",
+   "Governments are lowering the retirement age so that more workers support retirees.",
+   "Pensions are growing stronger because fewer people are working."
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Jazz began in New Orleans in the early twentieth century, blending African rhythms with European instruments and harmony. Musicians valued improvisation, creating melodies spontaneously rather than reading every note. From there the style spread to Chicago and New York, and later influenced rock, pop and hip-hop around the world.",
+  "options": [
+   "Jazz started in Europe and strictly followed written music before reaching New Orleans.",
+   "Jazz was never influenced by African music and disappeared before rock.",
+   "Improvisation was forbidden in jazz, so it stayed in New Orleans.",
+   "Jazz emerged in New Orleans from mixed traditions, prized improvisation, and later shaped many popular styles."
+  ],
+  "answer": 3
+ }
+]

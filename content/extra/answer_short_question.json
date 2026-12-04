@@ -1,0 +1,705 @@
+[
+ {
+  "question": "What do we call a person who writes books?",
+  "answers": [
+   "author",
+   "writer",
+   "an author",
+   "a writer"
+  ]
+ },
+ {
+  "question": "Which planet is closest to the sun?",
+  "answers": [
+   "mercury"
+  ]
+ },
+ {
+  "question": "What is the name of the largest mammal in the world?",
+  "answers": [
+   "blue whale",
+   "whale",
+   "the blue whale"
+  ]
+ },
+ {
+  "question": "How many days are there in a week?",
+  "answers": [
+   "seven",
+   "7"
+  ]
+ },
+ {
+  "question": "What do we call the study of living things?",
+  "answers": [
+   "biology"
+  ]
+ },
+ {
+  "question": "Which animal produces wool?",
+  "answers": [
+   "sheep",
+   "a sheep"
+  ]
+ },
+ {
+  "question": "What do you call a person who flies an aeroplane?",
+  "answers": [
+   "pilot",
+   "a pilot"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'expensive'?",
+  "answers": [
+   "cheap",
+   "inexpensive"
+  ]
+ },
+ {
+  "question": "What do we call water that falls from the clouds?",
+  "answers": [
+   "rain",
+   "rainfall"
+  ]
+ },
+ {
+  "question": "Which month comes after July?",
+  "answers": [
+   "august"
+  ]
+ },
+ {
+  "question": "What is the capital city of Japan?",
+  "answers": [
+   "tokyo"
+  ]
+ },
+ {
+  "question": "Which metal is liquid at room temperature?",
+  "answers": [
+   "mercury"
+  ]
+ },
+ {
+  "question": "What do you call a person who cuts hair?",
+  "answers": [
+   "hairdresser",
+   "barber",
+   "a hairdresser",
+   "a barber"
+  ]
+ },
+ {
+  "question": "How many months are there in a year?",
+  "answers": [
+   "twelve",
+   "12"
+  ]
+ },
+ {
+  "question": "What do we call a young dog?",
+  "answers": [
+   "puppy",
+   "a puppy"
+  ]
+ },
+ {
+  "question": "Which part of the body do we use to hear?",
+  "answers": [
+   "ear",
+   "ears",
+   "the ear"
+  ]
+ },
+ {
+  "question": "What do you call frozen rain that falls as small balls of ice?",
+  "answers": [
+   "hail"
+  ]
+ },
+ {
+  "question": "What is the name of the star at the centre of our solar system?",
+  "answers": [
+   "sun",
+   "the sun"
+  ]
+ },
+ {
+  "question": "Which gas do humans need to breathe?",
+  "answers": [
+   "oxygen"
+  ]
+ },
+ {
+  "question": "What do we call a person who studies the stars?",
+  "answers": [
+   "astronomer",
+   "an astronomer"
+  ]
+ },
+ {
+  "question": "Where do fish live?",
+  "answers": [
+   "water",
+   "in water",
+   "the sea",
+   "ocean"
+  ]
+ },
+ {
+  "question": "What is the plural of 'child'?",
+  "answers": [
+   "children"
+  ]
+ },
+ {
+  "question": "What instrument has black and white keys?",
+  "answers": [
+   "piano",
+   "the piano",
+   "a piano"
+  ]
+ },
+ {
+  "question": "What do we call the edge of a circle?",
+  "answers": [
+   "circumference",
+   "perimeter"
+  ]
+ },
+ {
+  "question": "Which season is the hottest?",
+  "answers": [
+   "summer"
+  ]
+ },
+ {
+  "question": "What do you call a person who grows crops?",
+  "answers": [
+   "farmer",
+   "a farmer"
+  ]
+ },
+ {
+  "question": "What is the past tense of 'go'?",
+  "answers": [
+   "went"
+  ]
+ },
+ {
+  "question": "What do we call a book that explains the meanings of words?",
+  "answers": [
+   "dictionary",
+   "a dictionary"
+  ]
+ },
+ {
+  "question": "How many legs does a spider have?",
+  "answers": [
+   "eight",
+   "8"
+  ]
+ },
+ {
+  "question": "What is the chemical symbol for water?",
+  "answers": [
+   "h2o"
+  ]
+ },
+ {
+  "question": "Which continent is Egypt in?",
+  "answers": [
+   "africa"
+  ]
+ },
+ {
+  "question": "What do we call the first meal of the day?",
+  "answers": [
+   "breakfast"
+  ]
+ },
+ {
+  "question": "What do you call a room where food is cooked?",
+  "answers": [
+   "kitchen",
+   "the kitchen"
+  ]
+ },
+ {
+  "question": "Which animal is known as the king of the jungle?",
+  "answers": [
+   "lion",
+   "the lion",
+   "a lion"
+  ]
+ },
+ {
+  "question": "What do you call someone who repairs cars?",
+  "answers": [
+   "mechanic",
+   "a mechanic"
+  ]
+ },
+ {
+  "question": "What do we use to cut paper?",
+  "answers": [
+   "scissors",
+   "a pair of scissors"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'accept'?",
+  "answers": [
+   "reject",
+   "refuse",
+   "decline"
+  ]
+ },
+ {
+  "question": "How many hours are there in a day?",
+  "answers": [
+   "twenty four",
+   "24"
+  ]
+ },
+ {
+  "question": "What do we call a large area of salt water?",
+  "answers": [
+   "ocean",
+   "sea"
+  ]
+ },
+ {
+  "question": "Which direction is opposite to north?",
+  "answers": [
+   "south"
+  ]
+ },
+ {
+  "question": "What do you call a person who treats sick animals?",
+  "answers": [
+   "vet",
+   "veterinarian",
+   "a vet"
+  ]
+ },
+ {
+  "question": "What is a baby cat called?",
+  "answers": [
+   "kitten",
+   "a kitten"
+  ]
+ },
+ {
+  "question": "What do we call the layer of gas around the Earth?",
+  "answers": [
+   "atmosphere",
+   "the atmosphere"
+  ]
+ },
+ {
+  "question": "Which sense do we use our tongue for?",
+  "answers": [
+   "taste"
+  ]
+ },
+ {
+  "question": "What is the word for a person who does not eat meat?",
+  "answers": [
+   "vegetarian",
+   "a vegetarian"
+  ]
+ },
+ {
+  "question": "What is the longest river in Africa?",
+  "answers": [
+   "nile",
+   "the nile"
+  ]
+ },
+ {
+  "question": "What do you call a place where you can buy medicine?",
+  "answers": [
+   "pharmacy",
+   "chemist",
+   "a pharmacy",
+   "a chemist"
+  ]
+ },
+ {
+  "question": "How many sides does a square have?",
+  "answers": [
+   "four",
+   "4"
+  ]
+ },
+ {
+  "question": "What is the main language spoken in Brazil?",
+  "answers": [
+   "portuguese"
+  ]
+ },
+ {
+  "question": "What do we call a collection of paintings displayed to the public?",
+  "answers": [
+   "gallery",
+   "exhibition",
+   "an exhibition",
+   "a gallery"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'increase'?",
+  "answers": [
+   "decrease",
+   "reduce",
+   "decline"
+  ]
+ },
+ {
+  "question": "What do we call the person who teaches at a university?",
+  "answers": [
+   "lecturer",
+   "professor",
+   "a lecturer",
+   "a professor"
+  ]
+ },
+ {
+  "question": "Which organ do we use to breathe?",
+  "answers": [
+   "lungs",
+   "lung",
+   "the lungs"
+  ]
+ },
+ {
+  "question": "What is the name of the machine that takes photographs?",
+  "answers": [
+   "camera",
+   "a camera"
+  ]
+ },
+ {
+  "question": "What do we call the money that a government collects from citizens?",
+  "answers": [
+   "tax",
+   "taxes"
+  ]
+ },
+ {
+  "question": "Which fruit is traditionally associated with Isaac Newton?",
+  "answers": [
+   "apple",
+   "an apple"
+  ]
+ },
+ {
+  "question": "What do we call a word that describes a noun?",
+  "answers": [
+   "adjective",
+   "an adjective"
+  ]
+ },
+ {
+  "question": "How many players are there in a football team on the field?",
+  "answers": [
+   "eleven",
+   "11"
+  ]
+ },
+ {
+  "question": "What do you call the time when the sun goes down?",
+  "answers": [
+   "sunset",
+   "dusk",
+   "evening"
+  ]
+ },
+ {
+  "question": "What do we call a person who is learning at school?",
+  "answers": [
+   "student",
+   "pupil",
+   "a student",
+   "a pupil"
+  ]
+ },
+ {
+  "question": "Which country is famous for the pyramids of Giza?",
+  "answers": [
+   "egypt"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'strong'?",
+  "answers": [
+   "weak"
+  ]
+ },
+ {
+  "question": "What do we call a scientist who studies rocks?",
+  "answers": [
+   "geologist",
+   "a geologist"
+  ]
+ },
+ {
+  "question": "How many centimetres are there in a metre?",
+  "answers": [
+   "one hundred",
+   "100",
+   "hundred"
+  ]
+ },
+ {
+  "question": "What do you call a large group of ships?",
+  "answers": [
+   "fleet",
+   "a fleet"
+  ]
+ },
+ {
+  "question": "What is the process of water turning into vapour?",
+  "answers": [
+   "evaporation"
+  ]
+ },
+ {
+  "question": "What do we call an animal that eats only plants?",
+  "answers": [
+   "herbivore",
+   "a herbivore"
+  ]
+ },
+ {
+  "question": "What do we call an animal that eats both plants and meat?",
+  "answers": [
+   "omnivore",
+   "an omnivore"
+  ]
+ },
+ {
+  "question": "What is the name of the place where aeroplanes take off and land?",
+  "answers": [
+   "airport",
+   "an airport",
+   "the airport"
+  ]
+ },
+ {
+  "question": "Which month has the fewest days?",
+  "answers": [
+   "february"
+  ]
+ },
+ {
+  "question": "What do you call a very long period of dry weather?",
+  "answers": [
+   "drought"
+  ]
+ },
+ {
+  "question": "What is a person who buys goods in a shop called?",
+  "answers": [
+   "customer",
+   "shopper",
+   "a customer"
+  ]
+ },
+ {
+  "question": "Which device do we use to see very small objects?",
+  "answers": [
+   "microscope",
+   "a microscope"
+  ]
+ },
+ {
+  "question": "What is the capital city of Australia?",
+  "answers": [
+   "canberra"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'junior'?",
+  "answers": [
+   "senior"
+  ]
+ },
+ {
+  "question": "What do you call a letter that is not a vowel?",
+  "answers": [
+   "consonant",
+   "a consonant"
+  ]
+ },
+ {
+  "question": "What do we call a cold, frozen dessert made from cream?",
+  "answers": [
+   "ice cream"
+  ]
+ },
+ {
+  "question": "Which planet has rings around it that are easy to see?",
+  "answers": [
+   "saturn"
+  ]
+ },
+ {
+  "question": "What do we call the study of the past?",
+  "answers": [
+   "history"
+  ]
+ },
+ {
+  "question": "How many wheels does a bicycle have?",
+  "answers": [
+   "two",
+   "2"
+  ]
+ },
+ {
+  "question": "What is a piece of land completely surrounded by water called?",
+  "answers": [
+   "island",
+   "an island"
+  ]
+ },
+ {
+  "question": "What do you call a person who plays in a band with a guitar?",
+  "answers": [
+   "guitarist",
+   "a guitarist"
+  ]
+ },
+ {
+  "question": "Which season has the shortest days?",
+  "answers": [
+   "winter"
+  ]
+ },
+ {
+  "question": "What is the word for the number after nine?",
+  "answers": [
+   "ten",
+   "10"
+  ]
+ },
+ {
+  "question": "What is a person who studies plants called?",
+  "answers": [
+   "botanist",
+   "a botanist"
+  ]
+ },
+ {
+  "question": "What do you call the sweet substance made from sugar cane?",
+  "answers": [
+   "sugar"
+  ]
+ },
+ {
+  "question": "What do you wear on your feet inside your shoes?",
+  "answers": [
+   "socks",
+   "sock"
+  ]
+ },
+ {
+  "question": "What do we call a doctor who performs operations?",
+  "answers": [
+   "surgeon",
+   "a surgeon"
+  ]
+ },
+ {
+  "question": "What do we call the ability to see?",
+  "answers": [
+   "sight",
+   "vision",
+   "eyesight"
+  ]
+ },
+ {
+  "question": "Which mountain range separates Nepal from Tibet?",
+  "answers": [
+   "himalayas",
+   "the himalayas",
+   "himalaya"
+  ]
+ },
+ {
+  "question": "How many seconds are there in a minute?",
+  "answers": [
+   "sixty",
+   "60"
+  ]
+ },
+ {
+  "question": "What is the opposite of 'victory'?",
+  "answers": [
+   "defeat",
+   "loss"
+  ]
+ },
+ {
+  "question": "What do we call a place where scientists carry out experiments?",
+  "answers": [
+   "laboratory",
+   "lab",
+   "a laboratory"
+  ]
+ },
+ {
+  "question": "What do you call a scheduled list of classes?",
+  "answers": [
+   "timetable",
+   "schedule",
+   "a timetable"
+  ]
+ },
+ {
+  "question": "What is the name of the currency used in Japan?",
+  "answers": [
+   "yen",
+   "the yen"
+  ]
+ },
+ {
+  "question": "What kind of animal is a dolphin?",
+  "answers": [
+   "mammal",
+   "a mammal",
+   "sea mammal"
+  ]
+ },
+ {
+  "question": "What do we call a person who is studying for a first degree?",
+  "answers": [
+   "undergraduate",
+   "an undergraduate",
+   "student"
+  ]
+ },
+ {
+  "question": "Which gas makes up most of the air we breathe?",
+  "answers": [
+   "nitrogen"
+  ]
+ },
+ {
+  "question": "What do you call the study of money and trade?",
+  "answers": [
+   "economics"
+  ]
+ },
+ {
+  "question": "What do you call a very strong wind with a rotating centre over the sea?",
+  "answers": [
+   "hurricane",
+   "cyclone",
+   "typhoon"
+  ]
+ }
+]

@@ -1,0 +1,331 @@
+"""Speech scoring for PTE practice.
+
+Uses faster-whisper as an "unbiased machine listener": if Whisper does not hear the
+word you meant, the PTE computer very likely will not either. From the word timings and
+confidences we estimate Content, Pronunciation and Oral Fluency the way PTE describes them.
+All scores are ESTIMATES for practice, not official Pearson scores.
+"""
+import os, glob, site, re, subprocess, difflib, threading, wave
+import numpy as np
+
+for d in glob.glob(site.getusersitepackages() + "/nvidia/*/bin"):
+    try:
+        os.add_dll_directory(d); os.environ["PATH"] = d + ";" + os.environ["PATH"]
+    except Exception:
+        pass
+
+_model = None
+_lock = threading.RLock()  # re-entrant: transcribe() holds it while calling model()
+
+
+def model():
+    global _model
+    with _lock:
+        if _model is None:
+            from faster_whisper import WhisperModel
+            try:
+                _model = WhisperModel("medium.en", device="cuda", compute_type="float16")
+            except Exception:
+                _model = WhisperModel("small.en", device="cpu", compute_type="int8")
+        return _model
+
+
+FILLERS = {"um", "uh", "er", "ah", "hmm", "erm", "eh", "mm", "uhm", "umm", "uhh"}
+
+
+def to_wav(src, dst):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
+
+
+def load_wav(p):
+    w = wave.open(p)
+    a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    w.close()
+    return a
+
+
+def norm(w):
+    w = w.lower().replace("’", "'")
+    w = re.sub(r"[^a-z0-9']", "", w)
+    return w.strip("'")
+
+
+NUM = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six",
+       "7": "seven", "8": "eight", "9": "nine", "10": "ten", "11": "eleven", "12": "twelve",
+       "20": "twenty", "30": "thirty", "40": "forty", "50": "fifty", "100": "hundred"}
+
+
+def transcribe(wav_path):
+    a = load_wav(wav_path)
+    dur = len(a) / 16000
+    # silence guard: Whisper invents words ("much", "thank you") on silent audio
+    win = 800  # 50 ms
+    if len(a) >= win:
+        rms = np.sqrt(np.mean(a[: len(a) // win * win].reshape(-1, win) ** 2, axis=1))
+        if (rms > 0.006).sum() < 4 or rms.max() < 0.02:  # no real voice (clicks, room noise)
+            return [], dur
+    with _lock:
+        segs, _ = model().transcribe(
+            a, language="en", beam_size=5, word_timestamps=True, vad_filter=False,
+            condition_on_previous_text=False,
+            initial_prompt="Um, uh, so, well. Okay.")  # lets Whisper write fillers it hears
+        words = []
+        for s in segs:
+            for w in (s.words or []):
+                t = w.word.strip()
+                for piece in t.split():
+                    n = norm(piece)
+                    if n.isdigit() and n in NUM:
+                        n = NUM[n]
+                    if not n:
+                        continue
+                    words.append({"w": piece, "n": n, "start": round(float(w.start), 2), "end": round(float(w.end), 2),
+                                  "p": round(float(w.probability), 3)})
+    return words, dur
+
+
+# ---------------------------------------------------------------- fluency
+def fluency(words, dur, expected_rate=(2.2, 3.4)):
+    spoken = [w for w in words if w["n"] not in FILLERS]
+    fill = [w for w in words if w["n"] in FILLERS]
+    out = {"word_count": len(spoken), "fillers": [f["w"] for f in fill]}
+    if not spoken:
+        out.update(score=0, rate=0, pauses=[], long_pauses=[], restarts=[], start_delay=None,
+                   notes=["No speech was detected. Speak within 3 seconds of the beep, or the microphone closes."])
+        return out
+    start = words[0]["start"]
+    end = words[-1]["end"]
+    talk = max(end - start, 0.5)
+    rate = len(spoken) / talk
+    pauses, longp = [], []
+    for a, b in zip(words, words[1:]):
+        gap = b["start"] - a["end"]
+        if gap >= 1.0:
+            longp.append({"after": a["w"], "gap": round(gap, 2), "at": a["end"]})
+        elif gap >= 0.55:
+            pauses.append({"after": a["w"], "gap": round(gap, 2), "at": a["end"]})
+    restarts = []
+    ns = [w["n"] for w in spoken]
+    for i in range(1, len(ns)):
+        if ns[i] == ns[i - 1] and ns[i] not in {"that", "had", "very", "so"}:
+            restarts.append(" ".join(ns[max(0, i - 2):i + 1]))
+        elif i >= 3 and ns[i - 1] == ns[i - 3] and ns[i] == ns[i - 2] and ns[i] not in {"the", "a"}:
+            restarts.append(" ".join(ns[i - 3:i + 1]))
+    lo, hi = expected_rate
+    s = 5.0
+    s -= min(2.0, 1.0 * len(longp))
+    s -= min(1.5, 0.35 * len(pauses))
+    s -= min(1.5, 0.5 * len(fill))
+    s -= min(1.5, 0.75 * len(restarts))
+    if rate < lo:
+        s -= min(2.0, (lo - rate) * 1.6)
+    elif rate > hi:
+        s -= min(1.5, (rate - hi) * 1.2)
+    if start > 3.0:
+        s -= 1.0
+    s = max(0.0, min(5.0, s))
+    notes = []
+    if start > 3.0:
+        notes.append(f"You started {start:.1f}s after the beep. In the real exam the mic closes if you are silent for 3 seconds. Start within 1 second.")
+    elif start > 1.5:
+        notes.append(f"You started {start:.1f}s after the beep. Start faster (under 1 second) - have your first words ready.")
+    if rate < lo:
+        notes.append(f"Too slow: {rate*60:.0f} words/min. Aim for about {int(lo*60)}-{int(hi*60)} words/min - smooth and steady, like a news reader.")
+    elif rate > hi:
+        notes.append(f"Too fast: {rate*60:.0f} words/min. Fast speech makes the computer mishear words. Slow down a little and pronounce word endings.")
+    else:
+        notes.append(f"Good speed: {rate*60:.0f} words/min.")
+    for p in longp:
+        notes.append(f"Long pause ({p['gap']}s) after \"{p['after']}\". Long pauses cut your fluency score. If you forget a word, keep going - never stop.")
+    if pauses:
+        notes.append(f"{len(pauses)} short hesitation(s) in the middle of phrases (after: {', '.join(p['after'] for p in pauses[:6])}). Pause only at commas and full stops.")
+    if fill:
+        notes.append(f"Filler sounds detected ({', '.join(f['w'] for f in fill[:6])}). Replace 'umm/uhh' with silence of under half a second, or just continue.")
+    if restarts:
+        notes.append(f"Repeated / restarted words: {'; '.join(restarts[:4])}. Do NOT go back to correct a mistake - repeating costs more than the mistake.")
+    out.update(score=round(s, 1), rate=round(rate * 60), pauses=pauses, long_pauses=longp, restarts=restarts,
+               start_delay=round(start, 2), duration=round(dur, 1), notes=notes)
+    return out
+
+
+# ---------------------------------------------------------------- pronunciation hints
+def sound_hint(ref, heard):
+    """Explain a likely accent problem when the computer heard `heard` instead of `ref`."""
+    r, h = ref.lower(), (heard or "").lower()
+    tips = []
+    if "v" in r and ("w" in h or "b" in h) and "v" not in h:
+        tips.append("V sound: touch your top teeth to your lower lip and buzz - 'very', 'vine'. Do not round the lips like W.")
+    if "w" in r and "v" in h:
+        tips.append("W sound: round your lips like 'oo' and do not touch your teeth - 'wine', 'west'.")
+    if "th" in r and "th" not in h:
+        tips.append("TH sound: put the tip of your tongue between your teeth and blow - 'think', 'the', 'this'. Not 't' or 'd'.")
+    if "z" in r and ("j" in h or ("s" in h and "z" not in h)):
+        tips.append("Z sound: a buzzing 's' (zzz) - 'zero', 'zone'. Not 'j' as in 'jero'.")
+    if "sh" in r and "sh" not in h and "s" in h:
+        tips.append("SH sound: push your lips forward - 'shh'. 'she', 'shop' - not 'see', 'sop'.")
+    if "f" in r and "p" in h and "f" not in h:
+        tips.append("F sound: top teeth on lower lip and blow air - 'fine', not 'pine'.")
+    if (r.endswith("s") and not h.endswith("s")) or (r.endswith("ed") and not h.endswith("ed") and not h.endswith("d")):
+        tips.append("Word ending dropped: say the final 's' / 'ed' clearly - the computer counts endings ('increases', 'developed').")
+    if r.endswith(("t", "d", "k", "p")) and h and not h.endswith(r[-1]):
+        tips.append(f"Final '{r[-1]}' sound is weak. Finish the word: release the last consonant.")
+    if len(r) >= 8 and not tips:
+        tips.append("Long word: break it into syllables, find the stressed syllable and say that one louder and longer (e.g. de-VEL-op-ment, ENG-in-EER).")
+    if not tips:
+        tips.append("Say this word more slowly and clearly. Open your mouth fully for the vowel and finish the last sound.")
+    return tips
+
+
+def pron_from_probs(words):
+    sp = [w for w in words if w["n"] not in FILLERS]
+    if not sp:
+        return 0.0, []
+    clarity = float(np.mean([min(1.0, w["p"] / 0.85) for w in sp]))
+    unclear = [w for w in sp if w["p"] < 0.5]
+    return clarity, unclear
+
+
+def clarity_to5(c):
+    for thr, s in ((0.95, 5), (0.9, 4.5), (0.85, 4), (0.78, 3.5), (0.7, 3), (0.62, 2.5), (0.55, 2), (0.45, 1.5), (0.35, 1)):
+        if c >= thr:
+            return s
+    return 0.5 if c > 0 else 0
+
+
+# ---------------------------------------------------------------- reference-text tasks
+def align(ref_text, words):
+    ref_tokens = [t for t in re.findall(r"[A-Za-z0-9'’\-]+", ref_text)]
+    ref = []
+    for t in ref_tokens:
+        for piece in t.split("-"):
+            n = norm(piece)
+            if n:
+                ref.append({"w": piece, "n": n})
+    hyp = [w for w in words if w["n"] not in FILLERS]
+    sm = difflib.SequenceMatcher(None, [r["n"] for r in ref], [h["n"] for h in hyp], autojunk=False)
+    rows, inserted = [], []
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                h = hyp[j1 + k]
+                st = "ok" if h["p"] >= 0.6 else "unclear"
+                rows.append({"word": ref[i1 + k]["w"], "status": st, "p": h["p"], "heard": h["w"], "t": h["start"],
+                             "start": h["start"], "end": h["end"]})
+        elif op == "replace":
+            heard = hyp[j1:j2]
+            for k in range(i2 - i1):
+                hw = heard[k]["w"] if k < len(heard) else (heard[-1]["w"] if heard else "")
+                hk = heard[min(k, len(heard) - 1)] if heard else None
+                rows.append({"word": ref[i1 + k]["w"], "status": "misheard", "heard": hw, "p": 0,
+                             "t": hk["start"] if hk else None, "start": hk["start"] if hk else None,
+                             "end": hk["end"] if hk else None,
+                             "tips": sound_hint(ref[i1 + k]["n"], norm(hw))})
+            if j2 - j1 > i2 - i1:
+                inserted += [h["w"] for h in heard[i2 - i1:]]
+        elif op == "delete":
+            for k in range(i1, i2):
+                rows.append({"word": ref[k]["w"], "status": "missed", "heard": "", "p": 0})
+        elif op == "insert":
+            inserted += [h["w"] for h in hyp[j1:j2]]
+    return rows, inserted, len(ref)
+
+
+def phoneme_pass(wav, items):
+    """Sound-by-sound score for every word (adds score/ipa/phones to items). None if the model is unavailable."""
+    try:
+        import phonemes
+        if not phonemes.available():
+            return None
+        items_ = [dict(it, word=it["word"]) for it in items]
+        for it in items_:
+            if it.get("status") == "missed":
+                it["start"] = None
+        overall = phonemes.score_words(load_wav(wav), items_)
+        for it, r in zip(items, items_):
+            for k in ("score", "ipa", "phones", "ptips"):
+                if k in r:
+                    it[k] = r[k]
+        return overall
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        return None
+
+
+def blend_pron(pron5, phon):
+    p2 = max(0.0, min(5.0, (phon - 35) / 60 * 5))
+    return round((0.45 * pron5 + 0.55 * p2) * 2) / 2
+
+
+def to90(frac):
+    return int(round(10 + 80 * max(0.0, min(1.0, frac))))
+
+
+def score_reference(task, ref_text, wav):
+    words, dur = transcribe(wav)
+    rows, inserted, n = align(ref_text, words)
+    ok = sum(1 for r in rows if r["status"] in ("ok", "unclear"))
+    mis = [r for r in rows if r["status"] == "misheard"]
+    missed = [r for r in rows if r["status"] == "missed"]
+    flu = fluency(words, dur, (2.0, 3.3) if task == "read_aloud" else (2.0, 3.5))
+    # pronunciation: how many intended words the machine heard clearly
+    said = [r for r in rows if r["status"] != "missed"]
+    if said:
+        vals = [1.0 if r["status"] == "ok" and r["p"] >= 0.8 else 0.75 if r["status"] == "ok" else 0.4 if r["status"] == "unclear" else 0.0
+                for r in said]
+        clarity = float(np.mean(vals))
+    else:
+        clarity = 0.0
+    pron5 = clarity_to5(clarity) if words else 0
+    phon = phoneme_pass(wav, rows) if words else None
+    if phon is not None:
+        pron5 = blend_pron(pron5, phon)
+    if task == "repeat_sentence":
+        frac = ok / max(1, n)
+        content = 3 if frac >= 0.999 else 2 if frac >= 0.5 else 1 if frac > 0.15 else 0
+        cmax = 3
+    else:
+        errors = len(mis) + len(missed) + len(inserted)
+        content = max(0, n - errors)
+        cmax = n
+    cfrac = content / cmax if cmax else 0
+    overall = to90(0.34 * cfrac + 0.33 * pron5 / 5 + 0.33 * flu["score"] / 5)
+    tips = []
+    if mis:
+        tips.append("The computer heard a DIFFERENT word for: " + ", ".join(f"'{r['word']}' (heard '{r['heard']}')" for r in mis[:8]) + ". Click a red word to hear the correct pronunciation.")
+    if missed:
+        tips.append("Words skipped or not heard at all: " + ", ".join(r["word"] for r in missed[:10]) + ".")
+    unclear = [r for r in rows if r["status"] == "unclear"]
+    if unclear:
+        tips.append("Heard but not clear (low confidence): " + ", ".join(r["word"] for r in unclear[:10]) + ". Open your mouth more and finish each word.")
+    if inserted:
+        tips.append("Extra words you added: " + ", ".join(inserted[:8]) + ". Extra words lower your content score.")
+    return {
+        "task": task, "transcript": " ".join(w["w"] for w in words), "words": words, "rows": rows,
+        "content": {"score": content, "max": cmax},
+        "pronunciation": {"score": pron5, "max": 5, "clarity": round(clarity, 3), "sounds": phon},
+        "fluency": {**flu, "max": 5},
+        "estimate90": overall, "tips": tips + flu.get("notes", []),
+    }
+
+
+def score_open(task, wav, expected_rate=(1.9, 3.4)):
+    """Speaking tasks without a fixed text (Describe Image, Retell Lecture, SGD, RTS, ASQ)."""
+    words, dur = transcribe(wav)
+    flu = fluency(words, dur, expected_rate)
+    clarity, unclear = pron_from_probs(words)
+    pron5 = clarity_to5(clarity) if words else 0
+    items = [{"word": w["w"], "start": w["start"], "end": w["end"], "p": w["p"]} for w in words if w["n"] not in FILLERS]
+    phon = phoneme_pass(wav, items) if items else None
+    if phon is not None:
+        pron5 = blend_pron(pron5, phon)
+        sc = {(it["word"], it["start"]): it for it in items}
+        for w in words:
+            it = sc.get((w["w"], w["start"]))
+            if it:
+                w.update(score=it.get("score"), ipa=it.get("ipa"), phones=it.get("phones"), ptips=it.get("ptips", []))
+    tips = []
+    if unclear:
+        tips.append("Words the computer was NOT sure about: " + ", ".join(f"'{w['w']}'" for w in unclear[:12]) + ". These are the words to practise - say them slowly, then at normal speed.")
+    return {"task": task, "transcript": " ".join(w["w"] for w in words), "words": words,
+            "pronunciation": {"score": pron5, "max": 5, "clarity": round(clarity, 3), "sounds": phon},
+            "fluency": {**flu, "max": 5}, "tips": tips + flu.get("notes", []), "duration": dur}

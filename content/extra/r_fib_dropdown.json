@@ -1,0 +1,1577 @@
+[
+ {
+  "text": "The rapid growth of cities has put {{0}} pressure on public services such as transport and housing. Local authorities have been {{1}} to build new homes quickly enough to meet demand. As a {{2}}, rents have risen sharply, and many young workers can no longer afford to live {{3}} their workplaces.",
+  "blanks": [
+   {
+    "options": [
+     "great",
+     "greatly",
+     "greater than",
+     "greatness"
+    ],
+    "answer": "great",
+    "why": "Adjective needed before the noun 'pressure'; 'great pressure' is a common collocation."
+   },
+   {
+    "options": [
+     "unabling",
+     "inability",
+     "unable of",
+     "unable"
+    ],
+    "answer": "unable",
+    "why": "'be unable to' + verb."
+   },
+   {
+    "options": [
+     "resultant",
+     "resulted",
+     "result",
+     "resulting"
+    ],
+    "answer": "result",
+    "why": "Fixed phrase 'As a result' introduces a consequence."
+   },
+   {
+    "options": [
+     "nearing",
+     "near",
+     "nearly",
+     "nearby"
+    ],
+    "answer": "near",
+    "why": "'live near' + noun; 'nearby' cannot take an object."
+   }
+  ]
+ },
+ {
+  "text": "Scientists have long {{0}} that the Moon was formed after a giant object collided with the early Earth. Evidence {{1}} from lunar rocks supports this theory, because their chemical composition is very {{2}} to that of Earth's crust. Nevertheless, some details remain {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "believing",
+     "believe",
+     "belief",
+     "believed"
+    ],
+    "answer": "believed",
+    "why": "'have long believed' - present perfect needs a past participle."
+   },
+   {
+    "options": [
+     "collects",
+     "collection",
+     "collected",
+     "collecting"
+    ],
+    "answer": "collected",
+    "why": "Past participle used as a reduced relative clause: 'evidence collected from'."
+   },
+   {
+    "options": [
+     "similarities",
+     "similar",
+     "similarly",
+     "similarity"
+    ],
+    "answer": "similar",
+    "why": "'similar to' - adjective after 'very'."
+   },
+   {
+    "options": [
+     "uncertain",
+     "uncertainly",
+     "uncertainty",
+     "uncertainties"
+    ],
+    "answer": "uncertain",
+    "why": "Adjective after 'remain' (linking verb)."
+   }
+  ]
+ },
+ {
+  "text": "Glaciers are enormous masses of ice that move slowly {{0}} the force of gravity. In recent years, many of them have been {{1}} at an alarming rate, which {{2}} the supply of fresh water to millions of people who depend {{3}} meltwater from the mountains.",
+  "blanks": [
+   {
+    "options": [
+     "against",
+     "beside",
+     "under",
+     "through"
+    ],
+    "answer": "under",
+    "why": "'move under the force of' - fixed expression."
+   },
+   {
+    "options": [
+     "shrinks",
+     "shrinking",
+     "shrunk",
+     "shrank"
+    ],
+    "answer": "shrinking",
+    "why": "Present perfect continuous passive-like 'have been shrinking'."
+   },
+   {
+    "options": [
+     "threatens",
+     "threaten",
+     "threatening",
+     "threat"
+    ],
+    "answer": "threatens",
+    "why": "Non-defining clause with 'which' referring to the whole situation takes a singular verb."
+   },
+   {
+    "options": [
+     "at",
+     "in",
+     "for",
+     "on"
+    ],
+    "answer": "on",
+    "why": "'depend on' is the correct collocation."
+   }
+  ]
+ },
+ {
+  "text": "Traditional farming methods often {{0}} on chemical fertilisers to maintain high yields. Organic farmers, in {{1}}, avoid synthetic chemicals and rely instead on natural processes. Although organic produce is generally more {{2}}, many consumers are willing to pay extra because they believe it is {{3}} for their health than ordinary produce.",
+  "blanks": [
+   {
+    "options": [
+     "reliance",
+     "rely",
+     "relies",
+     "reliable"
+    ],
+    "answer": "rely",
+    "why": "Plural subject 'methods' - 'rely on'."
+   },
+   {
+    "options": [
+     "contrast",
+     "contrary",
+     "opposite",
+     "comparison"
+    ],
+    "answer": "contrast",
+    "why": "'in contrast' is a linking phrase of difference."
+   },
+   {
+    "options": [
+     "expense",
+     "expensively",
+     "expend",
+     "expensive"
+    ],
+    "answer": "expensive",
+    "why": "Adjective after 'more' to compare with 'organic produce'."
+   },
+   {
+    "options": [
+     "best",
+     "well",
+     "better",
+     "good"
+    ],
+    "answer": "better",
+    "why": "'better for their health' - comparative with 'for'."
+   }
+  ]
+ },
+ {
+  "text": "The ability to think {{0}} is regarded as one of the most important skills a graduate can have. Employers want people who can {{1}} information from many sources, question assumptions and reach {{2}} conclusions. Universities therefore design assignments that require students to {{3}} their own arguments.",
+  "blanks": [
+   {
+    "options": [
+     "critically",
+     "critical",
+     "criticism",
+     "critic"
+    ],
+    "answer": "critically",
+    "why": "Adverb modifying the verb 'think'."
+   },
+   {
+    "options": [
+     "evaluation",
+     "evaluated",
+     "evaluating",
+     "evaluate"
+    ],
+    "answer": "evaluate",
+    "why": "'can' + base verb."
+   },
+   {
+    "options": [
+     "logically",
+     "logician",
+     "logical",
+     "logic"
+    ],
+    "answer": "logical",
+    "why": "Adjective before the noun 'conclusions'."
+   },
+   {
+    "options": [
+     "constructor",
+     "construct",
+     "constructive",
+     "construction"
+    ],
+    "answer": "construct",
+    "why": "'require students to' + base verb; 'construct arguments' collocation."
+   }
+  ]
+ },
+ {
+  "text": "Tourism can bring significant {{0}} benefits to developing regions by creating jobs and {{1}} local businesses. However, if it is not carefully managed, it can damage fragile ecosystems and {{2}} the traditional way of life of local people. Sustainable tourism seeks to {{3}} these risks while still allowing visitors to enjoy the destination.",
+  "blanks": [
+   {
+    "options": [
+     "economy",
+     "economical",
+     "economically",
+     "economic"
+    ],
+    "answer": "economic",
+    "why": "Adjective before noun 'benefits'; 'economical' means cheap/thrifty."
+   },
+   {
+    "options": [
+     "support",
+     "supports",
+     "supporting",
+     "supported"
+    ],
+    "answer": "supporting",
+    "why": "Participle after 'by creating jobs and'; parallel structure."
+   },
+   {
+    "options": [
+     "disrupted",
+     "disrupt",
+     "disruptive",
+     "disruption"
+    ],
+    "answer": "disrupt",
+    "why": "Verb parallel to 'damage' after 'can'."
+   },
+   {
+    "options": [
+     "minimise",
+     "minimum",
+     "minimal",
+     "minimisation"
+    ],
+    "answer": "minimise",
+    "why": "'seeks to' + base verb."
+   }
+  ]
+ },
+ {
+  "text": "The human brain consumes about twenty percent of the body's energy, {{0}} it accounts for only two percent of its weight. This high demand {{1}} why the brain is so sensitive to a lack of oxygen. Within minutes of being {{2}} of blood, brain cells begin to {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "because",
+     "unless",
+     "although",
+     "despite"
+    ],
+    "answer": "although",
+    "why": "Contrast between the two facts requires a conjunction followed by a clause."
+   },
+   {
+    "options": [
+     "explaining",
+     "explains",
+     "explain",
+     "explained"
+    ],
+    "answer": "explains",
+    "why": "Singular subject 'demand' - 'explains why'."
+   },
+   {
+    "options": [
+     "deprived",
+     "depriving",
+     "deprive",
+     "deprivation"
+    ],
+    "answer": "deprived",
+    "why": "'be deprived of' passive."
+   },
+   {
+    "options": [
+     "dies",
+     "dead",
+     "death",
+     "die"
+    ],
+    "answer": "die",
+    "why": "'begin to' + base verb."
+   }
+  ]
+ },
+ {
+  "text": "In many countries, the population is {{0}} older as people live longer and have fewer children. This trend puts {{1}} on healthcare systems and pension funds, which must support a larger number of retired people with a {{2}} number of working taxpayers. Governments are {{3}} policies such as raising the retirement age.",
+  "blanks": [
+   {
+    "options": [
+     "making",
+     "getting",
+     "going",
+     "turning"
+    ],
+    "answer": "getting",
+    "why": "'is getting older' - progressive with comparative adjective."
+   },
+   {
+    "options": [
+     "strain",
+     "strained",
+     "straining",
+     "strains"
+    ],
+    "answer": "strain",
+    "why": "'puts strain on' - uncountable noun used without article."
+   },
+   {
+    "options": [
+     "small",
+     "smallest",
+     "less",
+     "smaller"
+    ],
+    "answer": "smaller",
+    "why": "Comparison: a larger number ... with a smaller number; 'number' takes 'smaller'."
+   },
+   {
+    "options": [
+     "considered",
+     "considerate",
+     "considering",
+     "consider"
+    ],
+    "answer": "considering",
+    "why": "Present continuous: 'are considering'."
+   }
+  ]
+ },
+ {
+  "text": "Before the invention of electricity, most people {{0}} their daily routines according to the hours of daylight. Artificial lighting changed this {{1}}, allowing factories to operate through the night and people to remain {{2}} for longer. Some researchers now argue that this has {{3}} the natural sleep patterns of the population.",
+  "blanks": [
+   {
+    "options": [
+     "organised",
+     "organise",
+     "organising",
+     "organisation"
+    ],
+    "answer": "organised",
+    "why": "Past simple, describing a past habit before electricity."
+   },
+   {
+    "options": [
+     "complete",
+     "completion",
+     "completed",
+     "completely"
+    ],
+    "answer": "completely",
+    "why": "Adverb modifying the verb 'changed'."
+   },
+   {
+    "options": [
+     "action",
+     "activity",
+     "active",
+     "actively"
+    ],
+    "answer": "active",
+    "why": "'remain active' - adjective after the linking verb remain."
+   },
+   {
+    "options": [
+     "disturbance",
+     "disturbed",
+     "disturbing",
+     "disturb"
+    ],
+    "answer": "disturbed",
+    "why": "Present perfect 'has disturbed' needs the past participle."
+   }
+  ]
+ },
+ {
+  "text": "A balanced diet includes foods from all the major groups, {{0}} fruit, vegetables, grains and protein. Nutritionists recommend that people {{1}} their intake of sugar and salt because excessive amounts are {{2}} with a higher risk of heart disease. Regular exercise is {{3}} important.",
+  "blanks": [
+   {
+    "options": [
+     "included",
+     "include",
+     "inclusion",
+     "including"
+    ],
+    "answer": "including",
+    "why": "'including' introduces examples."
+   },
+   {
+    "options": [
+     "limited",
+     "limiting",
+     "limit",
+     "limits"
+    ],
+    "answer": "limit",
+    "why": "Subjunctive-style: 'recommend that people limit'."
+   },
+   {
+    "options": [
+     "association",
+     "associated",
+     "associating",
+     "associate"
+    ],
+    "answer": "associated",
+    "why": "'are associated with' passive."
+   },
+   {
+    "options": [
+     "equally",
+     "equal",
+     "equality",
+     "equalise"
+    ],
+    "answer": "equally",
+    "why": "Adverb before the adjective 'important'."
+   }
+  ]
+ },
+ {
+  "text": "Learning to play a musical instrument can have {{0}} effects on a child's development. Children who take music lessons often show improved memory and {{1}} skills. Teachers believe that the discipline of regular practice helps children to {{2}} patience, and performing in front of others can {{3}} their confidence.",
+  "blanks": [
+   {
+    "options": [
+     "positivity",
+     "positives",
+     "positive",
+     "positively"
+    ],
+    "answer": "positive",
+    "why": "Adjective before the noun 'effects'."
+   },
+   {
+    "options": [
+     "linguistic",
+     "language",
+     "languages",
+     "linguist"
+    ],
+    "answer": "language",
+    "why": "'language skills' - noun used as modifier, singular."
+   },
+   {
+    "options": [
+     "build",
+     "building",
+     "built",
+     "builds"
+    ],
+    "answer": "build",
+    "why": "'helps to' + base verb; 'build patience' collocation."
+   },
+   {
+    "options": [
+     "boosts",
+     "boosting",
+     "boosted",
+     "boost"
+    ],
+    "answer": "boost",
+    "why": "Modal 'can' + base verb."
+   }
+  ]
+ },
+ {
+  "text": "Renewable energy sources such as solar and wind power are becoming {{0}} competitive with fossil fuels. The cost of solar panels has fallen {{1}} over the past decade, making it possible for even small communities to {{2}} their own electricity. Analysts expect this trend to {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "increased",
+     "increasingly",
+     "increasing",
+     "increase"
+    ],
+    "answer": "increasingly",
+    "why": "Adverb modifying the adjective 'competitive'."
+   },
+   {
+    "options": [
+     "dramatically",
+     "dramatic",
+     "drama",
+     "dramatise"
+    ],
+    "answer": "dramatically",
+    "why": "Adverb modifying the verb 'fallen'."
+   },
+   {
+    "options": [
+     "generation",
+     "generator",
+     "generated",
+     "generate"
+    ],
+    "answer": "generate",
+    "why": "'to' + base verb after 'possible for ... to'."
+   },
+   {
+    "options": [
+     "continuing",
+     "continues",
+     "continue",
+     "continued"
+    ],
+    "answer": "continue",
+    "why": "'expect this trend to continue' - infinitive."
+   }
+  ]
+ },
+ {
+  "text": "Archaeologists working in southern Peru have {{0}} the remains of a settlement that is more than four thousand years old. The discovery {{1}} that complex societies developed in the region much earlier than previously {{2}}. Further excavation will be {{3}} to learn more about the people who lived there.",
+  "blanks": [
+   {
+    "options": [
+     "uncovered",
+     "covered",
+     "recovered",
+     "discovering"
+    ],
+    "answer": "uncovered",
+    "why": "'uncover the remains' - to find by digging."
+   },
+   {
+    "options": [
+     "suggest",
+     "suggesting",
+     "suggested",
+     "suggests"
+    ],
+    "answer": "suggests",
+    "why": "Singular subject 'discovery' in present simple."
+   },
+   {
+    "options": [
+     "thinking",
+     "thinks",
+     "thought",
+     "think"
+    ],
+    "answer": "thought",
+    "why": "'than previously thought' - fixed phrase."
+   },
+   {
+    "options": [
+     "necessities",
+     "necessary",
+     "necessarily",
+     "necessity"
+    ],
+    "answer": "necessary",
+    "why": "'be necessary to' + verb."
+   }
+  ]
+ },
+ {
+  "text": "Plastic bags take hundreds of years to {{0}} in the environment, so many supermarkets now charge customers for them. Since the charge was introduced, the number of bags {{1}} has fallen by over eighty percent. This {{2}} shows that small financial incentives can {{3}} people's behaviour.",
+  "blanks": [
+   {
+    "options": [
+     "decomposing",
+     "decomposition",
+     "decomposed",
+     "decompose"
+    ],
+    "answer": "decompose",
+    "why": "'take ... to' + base verb."
+   },
+   {
+    "options": [
+     "use",
+     "uses",
+     "used",
+     "using"
+    ],
+    "answer": "used",
+    "why": "Reduced passive: 'the number of bags used'."
+   },
+   {
+    "options": [
+     "exemplary",
+     "example",
+     "examples",
+     "exemplify"
+    ],
+    "answer": "example",
+    "why": "'This example shows' - singular noun."
+   },
+   {
+    "options": [
+     "influence",
+     "influential",
+     "influenced",
+     "influencing"
+    ],
+    "answer": "influence",
+    "why": "'can' + base verb."
+   }
+  ]
+ },
+ {
+  "text": "Many consumers {{0}} products that carry an ethical label, believing that they are {{1}} produced. However, studies have found that labels are sometimes {{2}}, and companies may use them to make their products appear more {{3}} than they really are.",
+  "blanks": [
+   {
+    "options": [
+     "preferred",
+     "preferring",
+     "prefer",
+     "prefers"
+    ],
+    "answer": "prefer",
+    "why": "Plural subject 'consumers'."
+   },
+   {
+    "options": [
+     "responsibilities",
+     "responsibly",
+     "responsible",
+     "responsibility"
+    ],
+    "answer": "responsibly",
+    "why": "Adverb before the participle 'produced'."
+   },
+   {
+    "options": [
+     "misleading",
+     "mislead",
+     "misled",
+     "misleads"
+    ],
+    "answer": "misleading",
+    "why": "Adjective after the linking verb 'are'."
+   },
+   {
+    "options": [
+     "sustain",
+     "sustainably",
+     "sustainability",
+     "sustainable"
+    ],
+    "answer": "sustainable",
+    "why": "Adjective after 'more' in the comparison 'more ... than'."
+   }
+  ]
+ },
+ {
+  "text": "In the nineteenth century, railways {{0}} the economies of many countries by allowing goods to be transported quickly and cheaply. Towns that were connected to the network {{1}}, while those that were not often declined. The railways also {{2}} the way people thought about time, because local clocks had to be {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "transformer",
+     "transformed",
+     "transform",
+     "transforming"
+    ],
+    "answer": "transformed",
+    "why": "Past simple for a historical event."
+   },
+   {
+    "options": [
+     "prospered",
+     "prosper",
+     "prosperous",
+     "prosperity"
+    ],
+    "answer": "prospered",
+    "why": "Past simple verb in a clause with 'were connected'."
+   },
+   {
+    "options": [
+     "change",
+     "changing",
+     "changes",
+     "changed"
+    ],
+    "answer": "changed",
+    "why": "Past simple, parallel with 'transformed'."
+   },
+   {
+    "options": [
+     "standardising",
+     "standard",
+     "standardised",
+     "standardise"
+    ],
+    "answer": "standardised",
+    "why": "Passive: 'had to be standardised'."
+   }
+  ]
+ },
+ {
+  "text": "Sleep deprivation has serious consequences for both physical and mental {{0}}. People who regularly sleep less than six hours a night are more {{1}} to develop high blood pressure, and they tend to find it harder to {{2}} on difficult tasks. For this {{3}}, doctors advise adults to sleep for seven to nine hours.",
+  "blanks": [
+   {
+    "options": [
+     "health",
+     "healthy",
+     "healthily",
+     "healthful"
+    ],
+    "answer": "health",
+    "why": "Noun after 'physical and mental'."
+   },
+   {
+    "options": [
+     "probable",
+     "possible",
+     "certain",
+     "likely"
+    ],
+    "answer": "likely",
+    "why": "'more likely to' + verb."
+   },
+   {
+    "options": [
+     "concentrated",
+     "concentrating",
+     "concentrate",
+     "concentration"
+    ],
+    "answer": "concentrate",
+    "why": "'find it harder to' + base verb; 'concentrate on'."
+   },
+   {
+    "options": [
+     "purpose",
+     "reason",
+     "cause",
+     "result"
+    ],
+    "answer": "reason",
+    "why": "'For this reason' is the fixed linking phrase."
+   }
+  ]
+ },
+ {
+  "text": "The Amazon rainforest is often called the 'lungs of the Earth' because it absorbs large quantities of carbon dioxide. {{0}}, deforestation is {{1}} the forest at a worrying speed. Scientists warn that if too much of it is {{2}}, the region could change from a carbon store into a carbon {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "Fortunately",
+     "Similarly",
+     "Meanwhile",
+     "Unfortunately"
+    ],
+    "answer": "Unfortunately",
+    "why": "The sentence introduces a negative contrast with the positive role described before."
+   },
+   {
+    "options": [
+     "destroy",
+     "destruction",
+     "destroying",
+     "destroyed"
+    ],
+    "answer": "destroying",
+    "why": "Present continuous: 'is destroying'."
+   },
+   {
+    "options": [
+     "losing",
+     "lost",
+     "loss",
+     "lose"
+    ],
+    "answer": "lost",
+    "why": "Passive: 'is lost'."
+   },
+   {
+    "options": [
+     "source",
+     "resource",
+     "sauce",
+     "sourced"
+    ],
+    "answer": "source",
+    "why": "'carbon store' versus 'carbon source' - the opposite concept."
+   }
+  ]
+ },
+ {
+  "text": "A growing number of employees are {{0}} to work from cafes and shared offices rather than from home. These spaces provide a {{1}} environment and give people the opportunity to {{2}} with others. Some companies even {{3}} part of the cost.",
+  "blanks": [
+   {
+    "options": [
+     "choose",
+     "choice",
+     "choosing",
+     "chosen"
+    ],
+    "answer": "choosing",
+    "why": "Present continuous: 'are choosing to'."
+   },
+   {
+    "options": [
+     "professor",
+     "professional",
+     "professionally",
+     "profession"
+    ],
+    "answer": "professional",
+    "why": "Adjective before noun 'environment'."
+   },
+   {
+    "options": [
+     "interact",
+     "interaction",
+     "interactive",
+     "interacted"
+    ],
+    "answer": "interact",
+    "why": "'opportunity to' + base verb."
+   },
+   {
+    "options": [
+     "covering",
+     "covers",
+     "covered",
+     "cover"
+    ],
+    "answer": "cover",
+    "why": "Plural subject 'companies' - 'even cover'."
+   }
+  ]
+ },
+ {
+  "text": "The film industry has been {{0}} by digital technology. Many scenes that were once filmed on location can now be {{1}} using computers, which reduces costs and {{2}} directors greater creative freedom. Critics, {{3}}, argue that too much computer-generated imagery can make films look artificial.",
+  "blanks": [
+   {
+    "options": [
+     "transformation",
+     "transformed",
+     "transforming",
+     "transform"
+    ],
+    "answer": "transformed",
+    "why": "Present perfect passive 'has been transformed by'."
+   },
+   {
+    "options": [
+     "created",
+     "creating",
+     "create",
+     "creation"
+    ],
+    "answer": "created",
+    "why": "Passive after modal 'can be'."
+   },
+   {
+    "options": [
+     "give",
+     "given",
+     "giving",
+     "gives"
+    ],
+    "answer": "gives",
+    "why": "Singular verb parallel with 'reduces' (which reduces ... and gives)."
+   },
+   {
+    "options": [
+     "moreover",
+     "besides",
+     "however",
+     "therefore"
+    ],
+    "answer": "however",
+    "why": "'however' placed after the subject signals contrast."
+   }
+  ]
+ },
+ {
+  "text": "The discovery that bacteria cause many diseases led to major improvements in public health. Hospitals began to {{0}} their instruments, and cities built systems to {{1}} drinking water and dispose of waste. As a {{2}}, deaths from infectious diseases fell {{3}} in the early twentieth century.",
+  "blanks": [
+   {
+    "options": [
+     "sterilise",
+     "sterilisation",
+     "sterile",
+     "sterilised"
+    ],
+    "answer": "sterilise",
+    "why": "'began to' + base verb."
+   },
+   {
+    "options": [
+     "purity",
+     "pure",
+     "purified",
+     "purify"
+    ],
+    "answer": "purify",
+    "why": "Parallel infinitive with 'dispose'."
+   },
+   {
+    "options": [
+     "condition",
+     "consideration",
+     "consequence",
+     "conclusion"
+    ],
+    "answer": "consequence",
+    "why": "'As a consequence' - linking phrase of result."
+   },
+   {
+    "options": [
+     "sharpen",
+     "sharply",
+     "sharp",
+     "sharpness"
+    ],
+    "answer": "sharply",
+    "why": "Adverb modifying the verb 'fell'."
+   }
+  ]
+ },
+ {
+  "text": "Psychologists have found that people are {{0}} to overestimate how much they will enjoy possessions and {{1}} how quickly they will become used to them. This is known as hedonic adaptation. It {{2}} why a new phone or car may bring joy at first but soon feels {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "included",
+     "enclosed",
+     "incline",
+     "inclined"
+    ],
+    "answer": "inclined",
+    "why": "'be inclined to' + verb."
+   },
+   {
+    "options": [
+     "undermine",
+     "understand",
+     "underestimate",
+     "overlook"
+    ],
+    "answer": "underestimate",
+    "why": "Opposite pair to 'overestimate'."
+   },
+   {
+    "options": [
+     "explaining",
+     "explains",
+     "explain",
+     "explained"
+    ],
+    "answer": "explains",
+    "why": "Singular subject 'It'."
+   },
+   {
+    "options": [
+     "ordinary",
+     "ordinarily",
+     "order",
+     "ordered"
+    ],
+    "answer": "ordinary",
+    "why": "Adjective after the linking verb 'feels'."
+   }
+  ]
+ },
+ {
+  "text": "International students often face challenges when they first {{0}} in a new country. Apart from the language barrier, they may feel homesick and find it hard to {{1}} to unfamiliar customs. Many universities therefore organise orientation programmes that {{2}} students to local services and help them {{3}} friends.",
+  "blanks": [
+   {
+    "options": [
+     "arrived",
+     "arriving",
+     "arrive",
+     "arrival"
+    ],
+    "answer": "arrive",
+    "why": "Time clause 'when they first arrive' - present simple."
+   },
+   {
+    "options": [
+     "adjust to",
+     "adapt",
+     "adopt",
+     "adept"
+    ],
+    "answer": "adapt",
+    "why": "'adapt to' fits; 'adopt' needs a different object."
+   },
+   {
+    "options": [
+     "introduce",
+     "introduction",
+     "introduced",
+     "introducing"
+    ],
+    "answer": "introduce",
+    "why": "Present simple plural: 'programmes that introduce'."
+   },
+   {
+    "options": [
+     "do",
+     "take",
+     "get to",
+     "make"
+    ],
+    "answer": "make",
+    "why": "'make friends' - collocation."
+   }
+  ]
+ },
+ {
+  "text": "The theory of plate tectonics {{0}} that the Earth's outer layer is divided into large plates that move very {{1}} over millions of years. Earthquakes and volcanoes occur mainly along the {{2}} between these plates, where the pressure builds up and is eventually {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "proposal",
+     "proposes",
+     "propose",
+     "proposed"
+    ],
+    "answer": "proposes",
+    "why": "Singular subject 'theory' present simple."
+   },
+   {
+    "options": [
+     "slowly",
+     "slow",
+     "slowness",
+     "slower"
+    ],
+    "answer": "slowly",
+    "why": "Adverb modifying the verb 'move'."
+   },
+   {
+    "options": [
+     "boundary",
+     "bounds",
+     "bonds",
+     "boundaries"
+    ],
+    "answer": "boundaries",
+    "why": "Plural noun - 'between these plates' means several boundaries."
+   },
+   {
+    "options": [
+     "releasing",
+     "releases",
+     "released",
+     "release"
+    ],
+    "answer": "released",
+    "why": "Passive: 'is eventually released'."
+   }
+  ]
+ },
+ {
+  "text": "Good time management is essential for university students who have to {{0}} study, work and social life. Setting priorities helps them {{1}} what is urgent from what is merely {{2}}. Students who plan their week carefully are less {{3}} to feel overwhelmed.",
+  "blanks": [
+   {
+    "options": [
+     "balance",
+     "balanced",
+     "balancing",
+     "balances"
+    ],
+    "answer": "balance",
+    "why": "'have to' + base verb."
+   },
+   {
+    "options": [
+     "distinct",
+     "distinction",
+     "distinguished",
+     "distinguish"
+    ],
+    "answer": "distinguish",
+    "why": "'help them distinguish X from Y'."
+   },
+   {
+    "options": [
+     "importantly",
+     "import",
+     "important",
+     "importance"
+    ],
+    "answer": "important",
+    "why": "Adjective in contrast with 'urgent'."
+   },
+   {
+    "options": [
+     "alike",
+     "likely",
+     "liked",
+     "likelihood"
+    ],
+    "answer": "likely",
+    "why": "'less likely to' + verb."
+   }
+  ]
+ },
+ {
+  "text": "Honeybees communicate the location of food to other members of the hive by performing a 'waggle dance'. The {{0}} of the dance indicates the {{1}} to the food, while its angle shows the {{2}} relative to the sun. Scientists were {{3}} when they first discovered this complex form of communication.",
+  "blanks": [
+   {
+    "options": [
+     "long",
+     "lengthen",
+     "longer",
+     "length"
+    ],
+    "answer": "length",
+    "why": "Noun as subject after 'The'."
+   },
+   {
+    "options": [
+     "distantly",
+     "distinct",
+     "distance",
+     "distant"
+    ],
+    "answer": "distance",
+    "why": "'distance to the food'."
+   },
+   {
+    "options": [
+     "director",
+     "direction",
+     "directed",
+     "directly"
+    ],
+    "answer": "direction",
+    "why": "'direction relative to the sun'."
+   },
+   {
+    "options": [
+     "astonished",
+     "astonishing",
+     "astonish",
+     "astonishment"
+    ],
+    "answer": "astonished",
+    "why": "Adjective describing people's feeling: 'were astonished'."
+   }
+  ]
+ },
+ {
+  "text": "Economists often {{0}} between two kinds of unemployment: temporary unemployment, when people are between jobs, and long-term unemployment, which is much more {{1}} to individuals and society. People who have been out of work for a long time may {{2}} their skills and find it {{3}} to return to the labour market.",
+  "blanks": [
+   {
+    "options": [
+     "differ",
+     "separate to",
+     "distinguish",
+     "divide"
+    ],
+    "answer": "distinguish",
+    "why": "'distinguish between' is the fixed collocation."
+   },
+   {
+    "options": [
+     "damages",
+     "damaging",
+     "damage",
+     "damaged"
+    ],
+    "answer": "damaging",
+    "why": "Adjective after 'more' - 'more damaging to'."
+   },
+   {
+    "options": [
+     "lose",
+     "loose",
+     "loss",
+     "lost"
+    ],
+    "answer": "lose",
+    "why": "'may' + base verb 'lose'; 'loose' is an adjective."
+   },
+   {
+    "options": [
+     "difficulty",
+     "difficultly",
+     "difficulties",
+     "difficult"
+    ],
+    "answer": "difficult",
+    "why": "'find it difficult to' + verb."
+   }
+  ]
+ },
+ {
+  "text": "The first successful vaccine was developed by Edward Jenner in 1796, {{0}} he noticed that milkmaids who had caught cowpox did not catch smallpox. He tested his idea by {{1}} a young boy with cowpox material and later exposing him to smallpox. The boy remained {{2}}, which {{3}} Jenner's theory.",
+  "blanks": [
+   {
+    "options": [
+     "while",
+     "after",
+     "before",
+     "unless"
+    ],
+    "answer": "after",
+    "why": "'after he noticed' - sequence of events."
+   },
+   {
+    "options": [
+     "injecting",
+     "injection",
+     "injected",
+     "inject"
+    ],
+    "answer": "injecting",
+    "why": "'by' + gerund."
+   },
+   {
+    "options": [
+     "health",
+     "healthily",
+     "healthier",
+     "healthy"
+    ],
+    "answer": "healthy",
+    "why": "Adjective after 'remained'."
+   },
+   {
+    "options": [
+     "confirm",
+     "confirmation",
+     "confirmed",
+     "confirming"
+    ],
+    "answer": "confirmed",
+    "why": "Past simple in a non-defining relative clause."
+   }
+  ]
+ },
+ {
+  "text": "Architects today are paying more attention to the {{0}} impact of the buildings they design. Features such as green roofs, solar panels and natural {{1}} can greatly {{2}} a building's energy use. Although these features may increase the initial {{3}}, they usually save money in the long run.",
+  "blanks": [
+   {
+    "options": [
+     "environmental",
+     "environment",
+     "environments",
+     "environmentally"
+    ],
+    "answer": "environmental",
+    "why": "Adjective before the noun 'impact'."
+   },
+   {
+    "options": [
+     "ventilate",
+     "ventilated",
+     "ventilator",
+     "ventilation"
+    ],
+    "answer": "ventilation",
+    "why": "Noun in a list of features."
+   },
+   {
+    "options": [
+     "reduced",
+     "reducing",
+     "reduce",
+     "reduction"
+    ],
+    "answer": "reduce",
+    "why": "'can greatly' + base verb."
+   },
+   {
+    "options": [
+     "costs",
+     "cost",
+     "costly",
+     "costing"
+    ],
+    "answer": "cost",
+    "why": "'initial cost' - noun after the adjective."
+   }
+  ]
+ },
+ {
+  "text": "Language is constantly changing. New words are {{0}} to describe new technologies, while others gradually fall out of {{1}}. For example, the verb 'to google' was {{2}} in the dictionary only a few years after the search engine {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "inventing",
+     "invent",
+     "invention",
+     "invented"
+    ],
+    "answer": "invented",
+    "why": "Passive present: 'are invented'."
+   },
+   {
+    "options": [
+     "used",
+     "usage",
+     "use",
+     "using"
+    ],
+    "answer": "use",
+    "why": "'fall out of use' - fixed phrase."
+   },
+   {
+    "options": [
+     "inclusion",
+     "included",
+     "including",
+     "include"
+    ],
+    "answer": "included",
+    "why": "Passive past: 'was included'."
+   },
+   {
+    "options": [
+     "appeared",
+     "appearing",
+     "appears",
+     "appear"
+    ],
+    "answer": "appeared",
+    "why": "Past simple clause: 'after the search engine appeared'."
+   }
+  ]
+ },
+ {
+  "text": "The mathematician Ada Lovelace is often {{0}} as the first computer programmer. In the 1840s, she wrote a set of instructions for a machine that had {{1}} been built. Her notes also {{2}} that machines might one day be used to create music, an idea that was far ahead of her {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "regarding",
+     "regards",
+     "regarded",
+     "regard"
+    ],
+    "answer": "regarded",
+    "why": "'is regarded as'."
+   },
+   {
+    "options": [
+     "already",
+     "never",
+     "ever",
+     "yet"
+    ],
+    "answer": "never",
+    "why": "'had never been built' - negative past perfect."
+   },
+   {
+    "options": [
+     "predicted",
+     "predicting",
+     "predict",
+     "prediction"
+    ],
+    "answer": "predicted",
+    "why": "Past simple after 'also'."
+   },
+   {
+    "options": [
+     "times",
+     "era",
+     "period",
+     "time"
+    ],
+    "answer": "time",
+    "why": "'ahead of her time' - fixed idiom."
+   }
+  ]
+ },
+ {
+  "text": "The popularity of podcasts has grown {{0}} in recent years. Unlike traditional radio, podcasts can be downloaded and listened to {{1}} any time, which makes them {{2}} to people with busy schedules. Many universities now record lectures as podcasts so that students can {{3}} them while travelling.",
+  "blanks": [
+   {
+    "options": [
+     "rapids",
+     "rapidly",
+     "rapid",
+     "rapidity"
+    ],
+    "answer": "rapidly",
+    "why": "Adverb after the verb 'grown'."
+   },
+   {
+    "options": [
+     "at",
+     "in",
+     "on",
+     "by"
+    ],
+    "answer": "at",
+    "why": "'at any time' - fixed phrase."
+   },
+   {
+    "options": [
+     "appeal",
+     "appealed",
+     "appeals",
+     "appealing"
+    ],
+    "answer": "appealing",
+    "why": "'make them appealing to' - adjective complement."
+   },
+   {
+    "options": [
+     "accessible",
+     "accessed",
+     "access",
+     "accessing"
+    ],
+    "answer": "access",
+    "why": "'can' + base verb; 'access' as verb."
+   }
+  ]
+ },
+ {
+  "text": "Many species of migratory birds travel thousands of kilometres each year between their breeding and wintering {{0}}. They find their way using a {{1}} of cues, including the position of the sun, the stars and the Earth's magnetic field. Climate change is {{2}} the timing of migration, which {{3}} some birds to arrive before their food supply is available.",
+  "blanks": [
+   {
+    "options": [
+     "grounds",
+     "ground",
+     "grounded",
+     "groundwork"
+    ],
+    "answer": "grounds",
+    "why": "'breeding grounds' - fixed compound noun, plural."
+   },
+   {
+    "options": [
+     "combine",
+     "combined",
+     "combining",
+     "combination"
+    ],
+    "answer": "combination",
+    "why": "'a combination of cues'."
+   },
+   {
+    "options": [
+     "alter",
+     "alteration",
+     "altering",
+     "altered"
+    ],
+    "answer": "altering",
+    "why": "Present continuous: 'is altering'."
+   },
+   {
+    "options": [
+     "causing",
+     "causes",
+     "cause",
+     "caused"
+    ],
+    "answer": "causes",
+    "why": "Singular verb for non-defining 'which' clause: 'causes some birds to arrive'."
+   }
+  ]
+ },
+ {
+  "text": "Some architects believe that open-plan offices {{0}} collaboration, while others {{1}} that they actually reduce productivity because of constant noise and interruptions. A recent survey found that more than half of workers {{2}} having a quiet room available for tasks that require {{3}}.",
+  "blanks": [
+   {
+    "options": [
+     "encourages",
+     "encouraged",
+     "encouraging",
+     "encourage"
+    ],
+    "answer": "encourage",
+    "why": "Plural subject 'offices' - 'encourage collaboration'."
+   },
+   {
+    "options": [
+     "claiming",
+     "claimed",
+     "claim",
+     "claims"
+    ],
+    "answer": "claim",
+    "why": "Plural subject 'others'."
+   },
+   {
+    "options": [
+     "prefers",
+     "preferred",
+     "prefer",
+     "preferring"
+    ],
+    "answer": "preferred",
+    "why": "Past simple with 'found that ... preferred'."
+   },
+   {
+    "options": [
+     "concentration",
+     "concentrate",
+     "concentrated",
+     "concentrating"
+    ],
+    "answer": "concentration",
+    "why": "Noun after the verb 'require'."
+   }
+  ]
+ },
+ {
+  "text": "Coffee is one of the most widely traded {{0}} in the world, and millions of people depend on it to earn a {{1}}. Prices, however, can change {{2}} from year to year because crops are easily {{3}} by weather conditions such as frost and drought.",
+  "blanks": [
+   {
+    "options": [
+     "communities",
+     "commands",
+     "commodities",
+     "commodity"
+    ],
+    "answer": "commodities",
+    "why": "'traded commodities' - plural goods in trade."
+   },
+   {
+    "options": [
+     "lived",
+     "living",
+     "life",
+     "lives"
+    ],
+    "answer": "living",
+    "why": "'earn a living' - fixed collocation."
+   },
+   {
+    "options": [
+     "significantly",
+     "significant",
+     "significance",
+     "signify"
+    ],
+    "answer": "significantly",
+    "why": "Adverb modifying 'change'."
+   },
+   {
+    "options": [
+     "affecting",
+     "affect",
+     "effect",
+     "affected"
+    ],
+    "answer": "affected",
+    "why": "Passive: 'are affected by'."
+   }
+  ]
+ }
+]

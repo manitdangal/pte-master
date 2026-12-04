@@ -1,0 +1,886 @@
+[
+ {
+  "topic": "Should universities ban laptops in lectures?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I think universities should ban laptops in lectures. Whenever I sit at the back, I can see half the class checking social media or shopping online. It distracts the students who are around them and the lecturer as well."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I see your point, but a ban seems too strict to me. I type much faster than I write, so with a laptop I can capture everything the lecturer says. Some students also have disabilities that make handwriting very difficult, and a ban would affect them unfairly."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "There is research showing that students who take handwritten notes understand concepts better, because they have to summarise rather than copy word for word. So I'm partly with Speaker 1, but I also think banning devices completely is not realistic."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "That's true, and I accept the point about disabilities. A ban with exceptions for students who need technology could work. In fact, many universities already do that in small tutorials."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I could agree to that, but only for the first few weeks. The lecturer could then run an experiment and compare results. If grades improve, we keep the rule; if not, we go back to the old system."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "Let me give an example. In my physics class, the lecturer asked everyone to close their laptops for one week. Participation in discussions doubled, and students asked far more questions than usual."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That's interesting, but one week is a short period. Students might simply be curious about the change. We would need to see results over a whole semester before drawing any conclusions."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Right, and lecturers could also improve their slides and give printed summaries, so that students have less need to type everything. Better teaching might solve part of the problem."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "I like the trial idea. We could also create laptop-free zones in the front rows for people who want to focus, and keep other zones for those who prefer typing. That respects everyone's choice."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "A zone system sounds fair to me. As long as there's a quiet area without screens, I'll be satisfied."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "Same here. A trial with separate zones and exceptions seems the most sensible compromise."
+   }
+  ],
+  "keypoints": [
+   "Topic: banning laptops in lectures",
+   "Speaker 1: ban because students get distracted by social media and shopping",
+   "Speaker 2: ban too strict; typing is faster and disabled students need laptops",
+   "Speaker 3: handwritten notes improve understanding but a total ban is unrealistic",
+   "Speaker 1 accepts exceptions for disabilities",
+   "Speaker 2 suggests a trial; Speaker 3 suggests laptop-free zones; all agree on a compromise"
+  ]
+ },
+ {
+  "topic": "Is it better to rent or buy a home?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I'm convinced that buying a home is the better long-term decision. Rent is money you never see again, whereas a mortgage builds ownership. After twenty years you have an asset, and the property value usually increases."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "That is a common belief, but I disagree for young people. A deposit is a huge amount of money, and a mortgage ties you to one place. If you lose your job or get an opportunity in another city, you can't just leave. Renting gives flexibility."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "I'd add that owners also pay maintenance, insurance and property taxes, which renters don't. So the real cost of owning is higher than the mortgage payment suggests, and property prices can fall as well as rise."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "Those are fair points, but over decades historically prices have grown in most cities. Also, if you own, you can't be forced to leave by a landlord who decides to sell or raise the rent."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "That security is a real advantage, I admit. For families with children in schools, stability matters a lot. But for single people starting careers, I still think renting is wiser."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "Let me add something about my own situation. My cousin bought a flat at the peak of the market, and the value dropped by twenty percent. It took him nearly ten years to recover, and he felt trapped the whole time."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "That is unfortunate, but it's also a risk with any investment. The people who buy and hold for decades usually do well, and they have a place to live in retirement without paying rent."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "Retirement is a good point. Renters who don't save enough might struggle in old age. So whichever route someone chooses, they need a long-term financial plan."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "I think the answer depends on your stage of life. Renting while you are young and mobile, and buying when you have stable income and plan to stay, seems the most practical approach."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I can accept that. I would just add that people should start saving for a deposit early, even while renting."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "Agreed. Rent first, save steadily, and buy when your life has settled."
+   }
+  ],
+  "keypoints": [
+   "Topic: renting versus buying a home",
+   "Speaker 1: buying builds ownership, asset value grows, security from landlords",
+   "Speaker 2: deposits are huge and mortgages reduce flexibility, renting better for young people",
+   "Speaker 3: owners also pay maintenance, insurance and taxes; prices can fall",
+   "Speaker 1 and 2 accept each other's points about security and flexibility",
+   "Conclusion: depends on life stage; rent while young, save and buy later"
+  ]
+ },
+ {
+  "topic": "Should students be paid for doing internships?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I strongly believe all internships should be paid. Interns do real work for companies, and working for free is unfair. It also means that only students from wealthy families can afford to take part, which increases inequality."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I understand the fairness argument, but small businesses and charities cannot always afford to pay. If paid internships become compulsory, many of them will simply stop offering placements, and students will lose valuable experience."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "I partly agree with both of you. Unpaid placements should be short and linked to a university course, where students are learning rather than working full time. But once an internship lasts several months, the company should pay at least the minimum wage."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "That distinction makes sense to me. If the internship is part of a degree and the supervision is mainly educational, then unpaid may be acceptable. But the company should still cover travel and meals."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I like that idea. Covering expenses is a manageable cost even for small organisations. Perhaps the government could also offer grants to charities that host interns."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "Let me give a concrete case. A friend of mine did three months of unpaid work at a magazine and only got coffee-making tasks. She learned almost nothing, and she had to borrow money for transport."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "That shows why supervision matters. A good internship has a mentor, defined tasks and a final evaluation. Without these, it is simply cheap labour, whether it's paid or not."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Exactly, and that's why I think a contract is essential. It also gives students something to show future employers, which strengthens the value of the experience."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "Grants would help a lot. We could also require companies to give a written contract that describes the learning goals so that interns are not simply doing routine tasks."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I would support all of that. A contract, expenses and pay for longer placements would protect students properly."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "Agreed, as long as there is government support for the smaller organisations."
+   }
+  ],
+  "keypoints": [
+   "Topic: paid internships",
+   "Speaker 1: all internships should be paid; unpaid ones favour wealthy students",
+   "Speaker 2: small businesses and charities cannot afford it, placements might disappear",
+   "Speaker 3: short course-linked internships may be unpaid, longer ones need minimum wage",
+   "Speaker 1 accepts unpaid educational placements if expenses covered",
+   "Speaker 2 agrees with expenses and suggests government grants; all agree on contracts and support"
+  ]
+ },
+ {
+  "topic": "Do zoos have a place in the modern world?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "Honestly, I think zoos should be closed. Animals suffer in small enclosures, and they show unnatural behaviour such as pacing back and forth. We shouldn't keep wild animals for entertainment."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I disagree to some extent. Good zoos run breeding programmes that save endangered species, and some animals have been returned to the wild thanks to them. Zoos also educate children, who might never otherwise see a rhino or a tiger."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Both of you make valid points. Breeding programmes are valuable, but only a small number of species benefit from them. And education can be done with documentaries and virtual reality, which don't require captive animals."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "Exactly. Also, zoos mainly keep popular animals like lions and elephants that attract visitors, rather than the species that are closest to extinction."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That is a fair criticism. However, modern zoos have larger habitats than before, and they fund conservation projects in the wild with the money from tickets. If we close all zoos, that income would disappear."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "I would also mention education programmes in zoos. Studies show that visitors often leave with more concern about wildlife, but the effect fades within a few weeks. So the benefit may be smaller than people claim."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That may be true, but seeing a living animal creates an emotional connection that a screen cannot give. Many conservationists say they became interested after a zoo visit in childhood."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "A childhood memory does not justify a lifetime in a cage. If emotional connection is the goal, sanctuaries that rescue injured animals provide it without breeding animals for display."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Perhaps the solution is stricter standards. Zoos that can't provide large natural spaces should close, and the rest should focus on rescue and conservation rather than entertainment."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I could accept that, as long as the standards are checked independently and not by the zoos themselves."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That seems reasonable to me too. Regular independent inspections would improve animal welfare."
+   }
+  ],
+  "keypoints": [
+   "Topic: the role of zoos",
+   "Speaker 1: zoos should close; animals suffer in small enclosures",
+   "Speaker 2: zoos run breeding programmes, educate and fund conservation",
+   "Speaker 3: breeding helps only a few species; education possible through technology",
+   "Speaker 1 notes zoos keep popular rather than endangered animals",
+   "Conclusion: stricter independent standards; unsuitable zoos close and others focus on conservation"
+  ]
+ },
+ {
+  "topic": "Should the school day start later for teenagers?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I think schools should start later, at around nine thirty. Research shows teenagers' body clocks shift, so they naturally fall asleep later and struggle to wake up early. Early classes leave them tired and unable to concentrate."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "That might be true biologically, but a later start means the school day finishes later too. Many students have part-time jobs or sports practice in the afternoon, and parents often depend on early schedules for their own work."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "There is evidence from schools that tried it. In one study, attendance improved and test scores rose slightly. But I do agree with Speaker 2 about logistics, especially for families with younger children in different schools."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "Those practical problems can be solved. Schools could offer breakfast clubs and after-school programmes that start earlier and finish later, so parents are supported."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "That would cost money, though. Who would pay for the extra staff? I'm not against the idea, but the funding has to be clear first."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "I want to mention sport and music. Many teenagers train in the evenings, and if school ends at four thirty, they will start at six and finish very late. That reduces their sleep again, which defeats the purpose."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "That is a fair worry, but clubs could also shift their timetable later. In several countries, activities were rescheduled within a year, and nobody found it impossible."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "Perhaps schools can compromise by starting at half past eight instead of nine thirty. A smaller change would give some extra sleep with fewer disruptions to afternoon schedules."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "The government could pilot the idea in a few districts and measure the benefits and costs. That gives data for a decision rather than speculation."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "A pilot is a sensible step. I'd be happy to support it, with the later start as the main change."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "I can agree to a pilot too, provided that transport and funding questions are included in the study."
+   }
+  ],
+  "keypoints": [
+   "Topic: later school start times",
+   "Speaker 1: later start fits teenagers' body clocks and improves concentration",
+   "Speaker 2: finish later; conflicts with jobs, sports and parents' work",
+   "Speaker 3: studies show better attendance and scores but logistics matter",
+   "Speaker 1 suggests breakfast clubs and after-school care; Speaker 2 worries about funding",
+   "Conclusion: run a pilot including transport and funding"
+  ]
+ },
+ {
+  "topic": "Is online dating a good way to meet people?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I think online dating is a great way to meet people today. It gives you access to many more potential partners than your normal social circle, and you can filter by interests and values before you even meet."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I'm not so sure. People often present an idealised version of themselves with carefully chosen photos, so the real person may be quite different. I also worry about safety and about scams."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "There's some truth in both views. Surveys show that many couples now meet online, so it clearly works for lots of people. But having too many choices can make some users indecisive, and they keep swiping instead of committing."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "True, but that's about how people use it. If you set clear goals and meet quickly rather than chatting for weeks, you will see the real person. And most platforms now verify profiles."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "Verification helps, I admit. Still, I'd feel safer meeting someone through friends, because there is some trust already."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "Let me share a statistic. A recent survey found that about one third of people who tried dating apps said they felt more anxious afterwards, mostly because of rejection or ignored messages."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Rejection also happens in real life, though. The difference is that online, you can try again quickly. I think the experience depends on whether people treat it as a game or as a way to build real connections."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I still think that being rejected by a stranger's profile image is a poor measure of self-worth, and people who are sensitive may be hurt. They should take breaks from the apps when they feel stressed."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "Perhaps both can be combined. Use the apps, but meet in public places, tell a friend where you are going and keep your personal information private."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "That's wise advice and I agree completely."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "Yes, if people follow those safety steps, then I would accept that online dating is a reasonable option."
+   }
+  ],
+  "keypoints": [
+   "Topic: online dating",
+   "Speaker 1: wide choice and filtering by interests",
+   "Speaker 2: idealised profiles, safety risks and scams",
+   "Speaker 3: many couples meet online but too much choice causes indecision",
+   "Speaker 1 says clear goals and verified profiles help; Speaker 2 prefers meeting through friends",
+   "Conclusion: acceptable if people meet in public, tell a friend and keep information private"
+  ]
+ },
+ {
+  "topic": "Should governments tax sugary drinks?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I support a sugar tax. Soft drinks contribute to obesity and diabetes, which cost health systems billions. Making them more expensive reduces consumption and raises money for healthcare."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I disagree. A tax punishes poorer families who spend a larger portion of their income on food and drink. And people can simply switch to other unhealthy snacks. Education is a better solution than higher prices."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "There is evidence from cities that introduced the tax. Sales of sugary drinks dropped, and some manufacturers reduced the sugar in their products to avoid it. But I agree with Speaker 2 that the effect on low-income families should be considered."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "We could use the revenue to fund free fruit in schools and to subsidise healthy food, which would help those same families."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That is a better plan than just taxing. If the revenue clearly goes to health programmes, I would be more open to it. But the public needs to see where the money goes."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "Let me give another angle. In some countries, sugar taxes have not changed consumption much, because shops cut prices on other products or customers simply buy larger bottles. So effectiveness depends on how the tax is designed."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "A tax based on the amount of sugar, rather than a flat tax, works better because it encourages manufacturers to reduce the sugar. That approach has succeeded in the United Kingdom."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "I think we should also monitor results for a few years, publish the data and adjust the policy. If the effect on health is small, then governments should try alternatives."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Transparency is important. We should also combine the tax with campaigns about nutrition, so that the policy educates people as well as changing prices."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I agree. A tax plus education plus transparent spending would be the strongest approach."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I can accept that package, as long as healthy food becomes more affordable."
+   }
+  ],
+  "keypoints": [
+   "Topic: sugar tax",
+   "Speaker 1: tax reduces consumption and raises healthcare money",
+   "Speaker 2: unfair to poor families; education is better",
+   "Speaker 3: sales dropped and makers cut sugar, but low-income impact matters",
+   "Speaker 1 suggests using revenue for healthy food; Speaker 2 wants transparency",
+   "Conclusion: tax plus education and transparent spending, with affordable healthy food"
+  ]
+ },
+ {
+  "topic": "Are standardized tests a fair way to measure ability?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I think standardized tests are fair because every student answers the same questions under the same conditions. It's an objective method and avoids teacher bias."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "But they only measure certain skills, mainly memory and speed. Creativity, teamwork and practical skills are ignored. Some students also get very anxious in test conditions, which doesn't reflect their real ability."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "Another problem is that wealthier families can afford private tutoring and test preparation courses, so the results are not completely equal. On the other hand, I admit that without such tests, university selection might depend more on connections."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "That's a good point about connections. I accept that tests aren't perfect, but they are still more transparent than interviews or recommendation letters."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "I agree that they should be part of the decision. But the final result should combine test scores with school grades, projects and maybe an interview."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "Consider also how many universities now accept students without any test score. Studies at these universities suggest that high school grades predict success just as well, and the intake becomes more diverse."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "Grades can differ greatly between schools, however. An A at one school might mean something different at another. A common test at least provides a shared benchmark."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "That is why a combination makes sense. The test provides the benchmark, and the grades and portfolios show persistence and creativity over time."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "I support a combined system. Tests could count for around half, and other evidence for the rest. That would reduce the pressure of one exam."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I'm happy with that as long as the criteria are published clearly."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "Good. A balanced system with clear criteria is acceptable to me."
+   }
+  ],
+  "keypoints": [
+   "Topic: standardized testing",
+   "Speaker 1: tests are objective and treat everyone equally",
+   "Speaker 2: measure only memory and speed; cause anxiety",
+   "Speaker 3: tutoring gives rich families an advantage but tests limit connections",
+   "Speaker 1 accepts tests are imperfect; Speaker 2 wants grades, projects and interviews too",
+   "Conclusion: combined system with published criteria"
+  ]
+ },
+ {
+  "topic": "Should cities build more high-rise apartments?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I believe cities need more high-rise buildings. Land is limited and housing is becoming unaffordable, so building upwards lets more people live close to jobs and public transport."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I understand that, but tall buildings can change the character of a neighbourhood. They block sunlight, strain local services like schools and clinics, and many residents feel isolated in large towers."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "I think good design can solve some of those problems. Buildings can include shops, gardens and community rooms, so that people interact. However, Speaker 2 is right that infrastructure has to grow together with the population."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Absolutely, planners should require developers to contribute to schools and transport. That is already done in several cities."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "If that happens, I could support high-rises in areas close to stations. But in historic districts, I would still prefer low buildings to preserve heritage."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "One more concern is the wind. High towers can create strong gusts at street level that make the surrounding areas uncomfortable, and they also need a lot of energy for elevators and heating."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Modern towers can be designed to cut wind effects and many are very energy efficient, with solar panels and good insulation. Per person, they often use less energy than suburban houses."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "That's an important comparison. Suburbs need more roads, pipes and cables for each household. So even with some drawbacks, towers might be the more sustainable choice overall."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "A zoning plan can handle that. Tall buildings go near transport hubs while historic areas are protected, and mid-rise buildings fill the space between."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I'm fine with that. Density in the right places is more important than density everywhere."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "Then we agree on a balanced zoning approach."
+   }
+  ],
+  "keypoints": [
+   "Topic: high-rise housing",
+   "Speaker 1: building up gives affordable housing near jobs and transport",
+   "Speaker 2: blocks sunlight, strains services, isolates residents",
+   "Speaker 3: good design with shops and gardens helps but infrastructure must grow",
+   "Speaker 1 says developers should contribute; Speaker 2 would accept near stations but not in historic districts",
+   "Conclusion: zoning plan with density near transport and heritage protected"
+  ]
+ },
+ {
+  "topic": "Is it acceptable to use AI tools for university assignments?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I believe students should be allowed to use AI tools. They are part of modern working life, so learning to use them well is a valuable skill, like using a calculator or a search engine."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I'm worried about that. If a chatbot writes the essay, the student doesn't learn to think or write. Also, the tools sometimes invent facts and references, so students might submit false information."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "I think there's a middle ground. AI can help with brainstorming, checking grammar or explaining difficult concepts, but the final argument should be the student's own. Universities need clear rules about what is permitted."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I agree with clear rules. Students could be required to declare how they used AI, in the same way they list their sources."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "A declaration helps, but I still think some assessments should be done without AI, such as supervised exams and oral presentations, so teachers can check real understanding."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Let me mention one concrete risk. In a recent study, students who used AI heavily scored well on assignments but did poorly on exams that tested the same material. This suggests that they were not retaining knowledge."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "That supports the idea of teaching students how to use AI as a tutor rather than a replacement. For example, asking it to explain a topic and then writing the answer from memory."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I like that suggestion. If lecturers demonstrate good practice in class, students will see that AI should support learning and not replace it."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "That's sensible. Take-home work could allow AI for support, and in-class tasks could measure individual ability."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I can accept a mix of both, as long as the policy is explained properly from the start of the course."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "Same here. Clear rules, declarations and supervised tests would address my main worries."
+   }
+  ],
+  "keypoints": [
+   "Topic: AI tools in assignments",
+   "Speaker 1: AI is a valuable modern skill",
+   "Speaker 2: students may not learn; AI invents facts",
+   "Speaker 3: use for brainstorming and grammar, argument must be student's, need clear rules",
+   "Speaker 1 suggests declaring AI use; Speaker 2 wants some supervised assessments",
+   "Conclusion: mix of AI-supported coursework and supervised tasks with clear policy"
+  ]
+ },
+ {
+  "topic": "Should people be required to vote?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I think voting should be compulsory. In countries like Australia, turnout is above ninety percent, and governments represent the whole population rather than only the most motivated voters."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "I disagree. Voting is a right, and a right includes the freedom not to use it. Forcing people to vote might produce random or uninformed choices and doesn't solve the reasons why people feel disconnected from politics."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "There is a balance here. Compulsory voting does raise turnout, but I think it also encourages parties to focus on moderate policies that appeal to everyone. On the other hand, fining people feels harsh, particularly for those with low income."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "The fine in Australia is small and can be avoided with a valid reason, such as illness. Also, people can leave the ballot blank, so no one is forced to choose a party."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "The blank ballot option does weaken my objection a little. Still, I think better civic education and easier voting by post or online would increase participation without legal pressure."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "There is also the question of information. Many people don't vote because they feel they don't know enough about the candidates, and forcing them to attend does not fix that."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "But compulsory voting makes the parties spend resources on explaining their policies to everyone, including people who were previously ignored. In that sense, it can improve the public debate."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "Or it could produce more advertising and slogans and less substance. I think the quality of information depends on the media and schools, not on the law."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bm_george",
+    "text": "I'd support improving access first. If turnout remains low after those changes, then compulsory voting could be reconsidered."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "am_adam",
+    "text": "I could accept that order of steps, although I believe that compulsory voting works well in practice."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "af_bella",
+    "text": "Then we agree to try easier voting first and review the results."
+   }
+  ],
+  "keypoints": [
+   "Topic: compulsory voting",
+   "Speaker 1: raises turnout and makes governments more representative",
+   "Speaker 2: voting is a right including the right not to vote",
+   "Speaker 3: moderates policies but fines are harsh for the poor",
+   "Speaker 1 notes small fines and blank ballots; Speaker 2 accepts this weakens his objection",
+   "Conclusion: improve access and education first, then reconsider compulsion"
+  ]
+ },
+ {
+  "topic": "Is working abroad after graduation a good idea?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "I would encourage every graduate to work abroad for a few years. You learn a language, meet different cultures and develop independence. Employers value that kind of experience."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "It can be great, but it's also expensive and lonely. You may be far from family, face visa problems and struggle with cultural differences. And at home, there might be a shortage of skilled people because they leave."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "The brain drain issue is real, particularly in developing countries like Nepal where many graduates leave. But money sent home by workers abroad also supports families and the economy. So the effect is mixed."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Also, many people return with new skills and start businesses, so the home country benefits eventually."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "That is true for some, but not everybody returns. I'd like to see governments offer better jobs and salaries at home so that leaving is a choice and not a necessity."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "The cost of living abroad can be a big obstacle too. Rent in cities like Sydney or London takes much of a graduate salary, so saving money may be harder than expected."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "That's true, but the career benefits often outweigh the costs. A graduate who works in an international company can earn a much higher salary after returning than someone who stayed in the same job."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "For some professions that is right, but for others, such as teaching or law, local knowledge is more important than international experience. So the advice should depend on the profession."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "af_nicole",
+    "text": "I agree with that. Working abroad temporarily seems ideal, if there are good opportunities to return."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_sarah",
+    "text": "Yes, I'd call it a temporary adventure that benefits both the individual and the country."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "bm_lewis",
+    "text": "I can accept that, provided that the country invests in its young professionals."
+   }
+  ],
+  "keypoints": [
+   "Topic: working abroad after graduation",
+   "Speaker 1: gain language, culture, independence and valued experience",
+   "Speaker 2: expensive, lonely, visa problems, skills shortage at home",
+   "Speaker 3: brain drain but remittances help families and economy",
+   "Speaker 1: returnees bring skills and businesses; Speaker 2 wants better jobs at home",
+   "Conclusion: temporary work abroad is good if the country offers opportunities to return"
+  ]
+ },
+ {
+  "topic": "Should museums return artefacts to their countries of origin?",
+  "turns": [
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I believe museums should return artefacts to their original countries. Many items were taken during colonial times without consent, and the communities they belong to deserve to see their own heritage."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "I see the moral argument, but major museums protect objects and show them to millions of visitors from all over the world. If artefacts are returned, they might not be stored safely, and fewer people would see them."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "Security is not the problem it was. Many countries now have modern museums with proper climate control. But I do think that not every object should be returned automatically; some were bought legally."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "I agree that each case needs to be judged separately. Items taken by force or theft should go back first."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That's reasonable. And perhaps museums could lend objects to each other, so that both countries benefit. Long-term loans and joint exhibitions would keep access open."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "There's also the issue of where to put returned objects. If a country has no suitable museum, building a new one is expensive, and international partners would need to help with funding and training."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "Many museums already do that. Some have trained conservators from the countries concerned, and these experts then care for the objects after they return."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "That kind of partnership is exactly what I would support. It makes the return a collaboration instead of a dispute, and everyone's expertise is used."
+   },
+   {
+    "speaker": "Speaker 3",
+    "voice": "bf_emma",
+    "text": "I like long-term loans and shared research projects. Digital copies could also be provided so that people everywhere can study the objects."
+   },
+   {
+    "speaker": "Speaker 1",
+    "voice": "af_heart",
+    "text": "As long as stolen items are returned and the original communities have a real say, I can support those ideas."
+   },
+   {
+    "speaker": "Speaker 2",
+    "voice": "am_michael",
+    "text": "Then we agree that returning looted items and sharing others through loans is a fair compromise."
+   }
+  ],
+  "keypoints": [
+   "Topic: returning artefacts",
+   "Speaker 1: items taken in colonial times should go back",
+   "Speaker 2: major museums protect and display to millions; safety concern",
+   "Speaker 3: modern storage exists but some objects were bought legally",
+   "Speaker 1 accepts case-by-case; Speaker 2 suggests loans and joint exhibitions",
+   "Conclusion: return looted items, share others via loans and digital copies"
+  ]
+ }
+]

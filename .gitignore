@@ -1,0 +1,11 @@
+# large downloads (setup.ps1 fetches these)
+models/
+app/node_modules/
+# generated audio (setup.ps1 rebuilds it)
+content/audio/
+# your personal practice data and recordings
+data/
+# python / misc
+__pycache__/
+*.pyc
+.claude/

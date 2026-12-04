@@ -1,0 +1,223 @@
+[
+ {
+  "voice": "af_bella",
+  "script": "Good time management is a vital skill for every student. Start by listing your assignments and noting the deadlines. Then divide large tasks into smaller steps and set aside regular periods for study. Avoid distractions such as social media, which can waste hours without you noticing.",
+  "blank_words": [
+   "vital",
+   "assignments",
+   "deadlines",
+   "divide",
+   "regular",
+   "distractions"
+  ]
+ },
+ {
+  "voice": "bm_george",
+  "script": "The Roman Empire reached its greatest size in the second century. Its army protected the borders, while a strong network of roads allowed officials to travel quickly. Eventually, economic problems and constant invasions weakened the government, and the western half collapsed in 476.",
+  "blank_words": [
+   "greatest",
+   "protected",
+   "network",
+   "officials",
+   "economic",
+   "invasions",
+   "collapsed"
+  ]
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Photosynthesis is the process by which plants convert sunlight into chemical energy. The leaves absorb light using a green pigment called chlorophyll. Together with water from the roots and carbon dioxide from the air, this energy is used to produce sugar and release oxygen.",
+  "blank_words": [
+   "convert",
+   "absorb",
+   "pigment",
+   "roots",
+   "produce",
+   "release"
+  ]
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Next week's seminar will focus on ethical issues in modern medicine. Please read the two articles on the reading list and prepare a short summary of each. You should also bring one question that you would like the group to discuss.",
+  "blank_words": [
+   "seminar",
+   "ethical",
+   "articles",
+   "prepare",
+   "summary",
+   "discuss"
+  ]
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Supply chains link the producers of raw materials with the shops that sell finished goods. When a port is closed or a factory stops working, delays quickly spread through the system. Companies are therefore searching for more flexible suppliers and keeping larger stocks of important items.",
+  "blank_words": [
+   "producers",
+   "finished",
+   "delays",
+   "system",
+   "flexible",
+   "suppliers",
+   "stocks"
+  ]
+ },
+ {
+  "voice": "af_heart",
+  "script": "The human heart beats about one hundred thousand times each day. It pumps blood around the body, delivering oxygen to the muscles and organs. Regular exercise strengthens the heart, while a diet high in salt and fat can increase the risk of disease.",
+  "blank_words": [
+   "pumps",
+   "delivering",
+   "muscles",
+   "strengthens",
+   "increase",
+   "disease"
+  ]
+ },
+ {
+  "voice": "am_michael",
+  "script": "Our campus offers a wide range of support services for international students. The advisory team can help with visa questions, while the language centre runs free workshops on academic writing. There are also social events every month where newcomers can meet other students.",
+  "blank_words": [
+   "support",
+   "international",
+   "advisory",
+   "workshops",
+   "academic",
+   "newcomers"
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "Urbanisation is the movement of people from rural areas to cities. It often leads to economic growth, as workers find better jobs and businesses benefit from large markets. However, rapid growth can overload housing, transport and water systems if governments do not plan carefully.",
+  "blank_words": [
+   "rural",
+   "economic",
+   "markets",
+   "rapid",
+   "overload",
+   "plan"
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "The Great Barrier Reef is the largest coral system in the world, stretching for more than two thousand kilometres along the Australian coast. It is home to thousands of species of fish and shellfish. Rising ocean temperatures are the greatest threat to its survival.",
+  "blank_words": [
+   "largest",
+   "stretching",
+   "species",
+   "shellfish",
+   "temperatures",
+   "threat"
+  ]
+ },
+ {
+  "voice": "af_bella",
+  "script": "Researchers conducted a survey of five hundred undergraduates to investigate their reading habits. The results indicated that most students read mainly short online texts, and only a small minority finished a whole book during the semester.",
+  "blank_words": [
+   "conducted",
+   "survey",
+   "investigate",
+   "habits",
+   "indicated",
+   "minority",
+   "semester"
+  ]
+ },
+ {
+  "voice": "bm_george",
+  "script": "In the nineteenth century, the invention of the telegraph transformed communication. Messages that once took weeks to travel by ship could now cross continents in minutes. Newspapers, governments and businesses quickly adopted the technology, and it prepared the way for the telephone.",
+  "blank_words": [
+   "transformed",
+   "communication",
+   "continents",
+   "adopted",
+   "technology",
+   "telephone"
+  ]
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Procrastination means delaying a task that you know you should complete. Psychologists suggest that it is not caused by laziness but by difficulty in managing negative feelings such as fear of failure. Breaking a job into small steps can make it feel less threatening.",
+  "blank_words": [
+   "delaying",
+   "complete",
+   "caused",
+   "managing",
+   "failure",
+   "threatening"
+  ]
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Renewable energy now provides a growing share of the electricity used around the world. Solar panels have become cheaper, and wind farms are being built both on land and at sea. Many governments offer financial incentives to encourage households to install them.",
+  "blank_words": [
+   "growing",
+   "electricity",
+   "cheaper",
+   "built",
+   "incentives",
+   "encourage",
+   "install"
+  ]
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Before you start writing your thesis, discuss your plan with your supervisor. Together you should agree on a realistic timetable and decide how often to meet. Keeping detailed notes of each meeting will help you track your progress and avoid misunderstandings.",
+  "blank_words": [
+   "thesis",
+   "supervisor",
+   "realistic",
+   "timetable",
+   "detailed",
+   "progress"
+  ]
+ },
+ {
+  "voice": "af_heart",
+  "script": "The rainforest canopy is the upper layer of the trees, where most of the sunlight is captured. Many animals, including monkeys and birds, spend their entire lives there and rarely descend to the ground. Scientists use cranes and walkways to study this fragile environment.",
+  "blank_words": [
+   "canopy",
+   "captured",
+   "entire",
+   "descend",
+   "cranes",
+   "fragile"
+  ]
+ },
+ {
+  "voice": "am_michael",
+  "script": "Cities around the world are experimenting with congestion charges to reduce traffic. Drivers pay a fee to enter the central zone during busy hours. Evidence from London and Stockholm shows that these schemes cut pollution, although some shopkeepers worry about losing customers.",
+  "blank_words": [
+   "experimenting",
+   "congestion",
+   "fee",
+   "central",
+   "shows",
+   "schemes",
+   "customers"
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "A balanced diet includes carbohydrates for energy, protein for growth and a variety of vitamins and minerals. Nutritionists advise eating plenty of vegetables and limiting sugary drinks. Drinking enough water is equally important for concentration and general health.",
+  "blank_words": [
+   "balanced",
+   "carbohydrates",
+   "protein",
+   "minerals",
+   "limiting",
+   "concentration"
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "The museum has recently opened a gallery devoted to ancient Egypt. Visitors can admire jewellery, tools and painted coffins that are more than three thousand years old. Interactive screens explain how archaeologists discovered and preserved each object.",
+  "blank_words": [
+   "devoted",
+   "jewellery",
+   "coffins",
+   "screens",
+   "archaeologists",
+   "preserved"
+  ]
+ }
+]

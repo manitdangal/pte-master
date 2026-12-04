@@ -1,0 +1,223 @@
+[
+ {
+  "passage": "Honey has been used as a food and a medicine for thousands of years. It is made by bees from the nectar of flowers, which they store in their hives and reduce to a thick syrup by fanning it with their wings. Honey is unusual among foods in that it almost never spoils: its low water content and natural acidity make it difficult for bacteria to grow. Jars of honey found in ancient Egyptian tombs have been judged edible, although nobody recommends testing this. Today, honey is also used in some hospitals to treat wounds, since it helps to prevent infection.",
+  "question": "Which of the following statements about honey are supported by the passage?",
+  "options": [
+   "Bees make it from flower nectar.",
+   "It spoils quickly if it is not kept in a hive.",
+   "Its low water content helps to stop bacteria growing.",
+   "Doctors recommend eating honey from Egyptian tombs.",
+   "It is sometimes used on wounds in hospitals."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B is the opposite of the text; D is wrong because 'nobody recommends testing this'."
+ },
+ {
+  "passage": "The Hawthorne experiments, carried out in an American factory in the 1920s and 1930s, set out to find out whether better lighting would improve workers' productivity. Surprisingly, output rose when the lighting was improved, but it also rose when the lighting was made worse. Researchers eventually concluded that workers were responding not to the lighting but to the attention they were receiving from the researchers. This finding, later called the Hawthorne effect, has influenced management research, although some modern scholars believe that the original data were less convincing than was once claimed.",
+  "question": "According to the passage, which of the following are TRUE?",
+  "options": [
+   "Productivity rose even when the lighting became worse.",
+   "Workers were mainly influenced by the brightness of the lights.",
+   "The experiments took place in a factory.",
+   "All modern scholars accept the original data completely.",
+   "The researchers concluded that attention affected the workers' output."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B contradicts the conclusion; D contradicts 'some modern scholars believe ... less convincing'."
+ },
+ {
+  "passage": "Migration has always shaped cities. In the past century, many of the world's largest urban areas have grown rapidly because people have moved from the countryside in search of work. Newcomers often settle in neighbourhoods where family members or people from the same region already live, which gives them access to advice and support. At the same time, rapid population growth can strain housing and public services, and newly arrived workers may be forced to accept low wages. City governments therefore face the task of integrating newcomers while ensuring that existing residents do not feel overlooked.",
+  "question": "Which of the following ideas are mentioned in the passage?",
+  "options": [
+   "People move to cities to find jobs.",
+   "Newcomers often settle near people from their own region.",
+   "Migration has never affected the size of cities.",
+   "Rapid growth can put pressure on housing and services.",
+   "Governments should stop people from moving to cities."
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explain": "C and E are not stated; the passage says migration has always shaped cities and governments must integrate newcomers."
+ },
+ {
+  "passage": "Tardigrades, also known as water bears, are microscopic animals less than a millimetre long. They live in moss, soil and water almost everywhere on Earth, and they are famous for their ability to survive extreme conditions. When their environment dries up, they can lose nearly all of their body water and enter a dormant state in which they can survive for years. Experiments have shown that dormant tardigrades can withstand intense radiation, freezing temperatures and even the vacuum of space. Once water returns, they absorb it and resume normal activity within hours.",
+  "question": "Which of the following are stated in the passage about tardigrades?",
+  "options": [
+   "They are visible to the naked eye as large insects.",
+   "They can enter a dormant state when they dry out.",
+   "They have survived exposure to the vacuum of space in experiments.",
+   "They can only live in the ocean.",
+   "They become active again when water returns."
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ],
+  "explain": "A is wrong ('microscopic'); D is wrong ('almost everywhere on Earth')."
+ },
+ {
+  "passage": "Many people assume that cities are always worse for the environment than rural areas, but the reality is more complicated. Residents of dense cities often use less energy per person than those in the countryside, because apartments are smaller and easier to heat, and because public transport reduces the need for private cars. However, cities also produce huge amounts of waste and concentrate pollution in small areas, harming the health of residents. The most sustainable cities, according to planners, combine high density with efficient public transport, plentiful green space and strict controls on pollution.",
+  "question": "Which of the following statements agree with the passage?",
+  "options": [
+   "City residents may use less energy per person than rural residents.",
+   "Cities do not produce pollution.",
+   "Public transport can reduce the need for private cars.",
+   "Cities are always worse for the environment than rural areas.",
+   "Pollution in cities can be concentrated in small areas."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B and D contradict the text."
+ },
+ {
+  "passage": "When the first commercial airlines began to operate in the 1920s, flying was an expensive and uncomfortable experience reserved for the wealthy. Passengers were exposed to noise and cold in small aircraft, and flights were frequently cancelled because of poor weather. The introduction of pressurised cabins and jet engines in the 1950s made flying faster, smoother and safer. As competition between airlines increased, ticket prices fell, and air travel became accessible to millions of ordinary people. Today, the industry faces new challenges, in particular the need to reduce its carbon emissions.",
+  "question": "Which of the following are TRUE according to the passage?",
+  "options": [
+   "Early air travel was mainly for wealthy people.",
+   "Pressurised cabins appeared in the 1920s.",
+   "Jet engines made flying smoother and safer.",
+   "Competition helped to lower ticket prices.",
+   "Aircraft emissions are no longer a problem."
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explain": "B is wrong (1950s); E is wrong (the industry must reduce emissions)."
+ },
+ {
+  "passage": "The Maori language, te reo Maori, was once in serious decline in New Zealand. After European settlement, English became the language of government and education, and children were often punished for speaking Maori at school. By the 1970s, only a small proportion of Maori people could speak the language fluently. In response, communities established immersion preschools, known as kohanga reo, in which young children are taught entirely in Maori. In 1987, the language was given official status, and today it is taught in many schools and heard on television and radio.",
+  "question": "Which of the following statements are supported by the passage?",
+  "options": [
+   "English replaced Maori in government and education.",
+   "Immersion preschools were created to revive the language.",
+   "Maori became an official language in 1887.",
+   "Children have sometimes been punished for speaking Maori.",
+   "Maori is no longer taught in schools."
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explain": "C is wrong (1987); E is wrong (it is taught in many schools)."
+ },
+ {
+  "passage": "Mangrove forests grow along tropical coastlines where fresh water meets the sea. Their tangled roots trap sediment and slow the movement of waves, which helps to protect the shore from storms and erosion. The roots also provide shelter for young fish and crabs, making mangroves important nurseries for many commercially valuable species. Despite these benefits, more than a third of the world's mangroves have been cleared in recent decades, mostly to make way for shrimp farms and coastal development. Conservation groups are now working with local people to replant areas that have been lost.",
+  "question": "According to the passage, which of the following are true of mangroves?",
+  "options": [
+   "They grow in cold polar regions.",
+   "Their roots help to protect coastlines.",
+   "They act as nurseries for young fish.",
+   "Most of the world's mangroves remain untouched.",
+   "Some have been cleared for shrimp farms."
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ],
+  "explain": "A and D contradict the text ('tropical'; 'more than a third ... cleared')."
+ },
+ {
+  "passage": "In 2011, a team of researchers investigated how students use digital devices while studying. They found that students who switched frequently between their coursework and messages or social media took longer to finish tasks and made more errors. The researchers explained that the brain does not truly multitask; instead, it switches rapidly from one activity to another, and each switch uses up mental energy. Students who switched off notifications and studied in short, focused sessions produced better results. The team recommended that universities teach students strategies for managing distractions rather than simply banning devices.",
+  "question": "Which of the following are findings or recommendations in the passage?",
+  "options": [
+   "Frequent switching led to slower work and more mistakes.",
+   "The brain is able to multitask without any cost.",
+   "Turning off notifications improved results.",
+   "Universities should ban all devices.",
+   "Students should be taught how to manage distractions."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B and D contradict the text."
+ },
+ {
+  "passage": "Solar power is not equally effective everywhere. Regions near the equator receive more intense sunlight throughout the year, which makes them ideal for large solar farms. Countries at higher latitudes receive less sunlight in winter, so they must rely on other energy sources during those months. Nevertheless, advances in panel technology have made solar energy viable in places that were once considered unsuitable, such as northern Europe. In Germany, for instance, solar panels now supply a significant share of electricity in the summer months, despite the country's relatively cloudy climate.",
+  "question": "Which of the following statements are supported by the passage?",
+  "options": [
+   "Solar farms work best near the equator.",
+   "Northern countries receive more sunlight in winter.",
+   "Technology has made solar power more useful in cloudy regions.",
+   "Germany has no solar panels.",
+   "Countries at higher latitudes may need other energy sources in winter."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B is the opposite; D is wrong because Germany has many panels."
+ },
+ {
+  "passage": "A 'gap year' is a period, usually of twelve months, during which a student takes a break from formal education before starting university. Many students use the time to travel, volunteer or work, and supporters claim that this experience makes them more mature and focused when they eventually begin their studies. Critics, however, fear that students may lose the habit of studying or may find it hard to return to the classroom. Surveys of university staff suggest that students who have taken a gap year often perform better academically, although the evidence is not conclusive.",
+  "question": "Which of the following are TRUE according to the passage?",
+  "options": [
+   "A gap year usually lasts about a year.",
+   "Every study has proved that gap years improve results.",
+   "Students may spend the time working or volunteering.",
+   "Some people worry students may find it hard to return to study.",
+   "Gap years are compulsory in many universities."
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explain": "B is too strong ('not conclusive'); E is not mentioned."
+ },
+ {
+  "passage": "The Panama Canal, which opened in 1914, connects the Atlantic and Pacific Oceans through a narrow strip of land. Before it was built, ships travelling between the east and west coasts of the United States had to sail around the southern tip of South America, a journey of about thirteen thousand kilometres. The canal reduced this distance by more than half. Building it was extremely difficult: thousands of workers died from diseases such as malaria and yellow fever, and engineers had to cut through mountains and construct enormous locks to lift ships over the land.",
+  "question": "Which of the following statements about the Panama Canal are supported by the passage?",
+  "options": [
+   "It opened in 1914.",
+   "It shortened the sea journey between the two coasts by over half.",
+   "It was easy and safe to construct.",
+   "Workers died from diseases during its construction.",
+   "It connects the Indian and Pacific Oceans."
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explain": "C and E contradict the text."
+ },
+ {
+  "passage": "Public speaking is one of the most common fears among adults, often ranked above fear of heights or illness. Physical symptoms such as a racing heart, shaking hands and a dry mouth are the body's natural response to a perceived threat. Psychologists suggest that nervous speakers can reduce these symptoms by preparing thoroughly, practising aloud and focusing on the message rather than on themselves. Interestingly, even experienced speakers feel nervous before an important presentation; the difference is that they have learned to use the extra energy to improve their performance.",
+  "question": "According to the passage, which of the following are true?",
+  "options": [
+   "Public speaking is a very common fear.",
+   "Only inexperienced speakers feel nervous.",
+   "Preparing and practising can help reduce nervousness.",
+   "Physical symptoms show that a speaker is unprepared.",
+   "Experienced speakers can use nervous energy positively."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explain": "B and D contradict the passage."
+ }
+]

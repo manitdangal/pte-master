@@ -1,0 +1,158 @@
+[
+ {
+  "passage": "Many cities have introduced bike-sharing schemes in which users can rent a bicycle from a docking station, ride it to their destination and return it at another station. The schemes are intended to reduce traffic and pollution, and they are especially useful for short trips that are too long to walk but too short to justify taking a car. In some cities, however, bicycles have been left in the street or damaged by vandals, creating extra costs for the operators.",
+  "question": "What is one problem mentioned in the passage?",
+  "options": [
+   "Users prefer to walk.",
+   "Some bicycles are left in the street or damaged.",
+   "Docking stations are too far apart.",
+   "The schemes cause more traffic."
+  ],
+  "answer": 1,
+  "explain": "'bicycles have been left in the street or damaged by vandals'."
+ },
+ {
+  "passage": "The Industrial Revolution is often associated with the invention of the steam engine, but historians point out that changes in agriculture also played a key role. New farming methods increased the amount of food produced from each hectare, which meant that fewer people were needed to work on the land. Those who left the countryside provided the workforce for the growing factories in towns and cities.",
+  "question": "According to the passage, why did people move to the factories?",
+  "options": [
+   "Changes in agriculture meant fewer workers were needed on the land.",
+   "Factories offered free housing.",
+   "Food had become more expensive.",
+   "The steam engine made farming impossible."
+  ],
+  "answer": 0,
+  "explain": "'fewer people were needed to work on the land'."
+ },
+ {
+  "passage": "Octopuses are among the most intelligent invertebrates. In laboratory tests, they have learned to open jars to reach food, and some individuals have been observed escaping from their tanks at night to hunt in neighbouring tanks. Despite their intelligence, octopuses live only a few years, and most die soon after reproducing, so they have little opportunity to pass on what they learn to others.",
+  "question": "What is the main idea of the passage?",
+  "options": [
+   "Octopuses are intelligent but have short lives.",
+   "Octopuses live a long time.",
+   "Octopuses live in laboratories.",
+   "Octopuses cannot learn from experience."
+  ],
+  "answer": 0,
+  "explain": "The passage contrasts intelligence with a short lifespan."
+ },
+ {
+  "passage": "Whereas older generations often spent their entire careers with a single employer, many young people today expect to change jobs several times. Surveys suggest that this is not simply a matter of impatience: young workers say they move in order to gain new skills, higher pay or a better balance between work and personal life. Employers, in turn, have had to rethink how they keep talented staff.",
+  "question": "According to the passage, why do young people change jobs?",
+  "options": [
+   "They dislike all employers.",
+   "They are forced to by employers.",
+   "They are impatient.",
+   "They want new skills, better pay or a better work-life balance."
+  ],
+  "answer": 3,
+  "explain": "The text says 'this is not simply a matter of impatience'."
+ },
+ {
+  "passage": "Fermentation is one of the oldest methods of preserving food. During this process, bacteria or yeasts break down sugars, producing acids, gas or alcohol that prevent harmful microorganisms from growing. Many familiar foods, including yoghurt, cheese, bread and pickles, are made in this way. In addition to extending shelf life, fermentation often adds distinctive flavours and may increase the nutritional value of the food.",
+  "question": "Which of the following is NOT mentioned as a benefit of fermentation?",
+  "options": [
+   "It may increase nutritional value.",
+   "It preserves food.",
+   "It adds flavour.",
+   "It makes food cheaper to transport."
+  ],
+  "answer": 3,
+  "explain": "Transport cost is not mentioned."
+ },
+ {
+  "passage": "In 1969, humans walked on the Moon for the first time. The Apollo programme, which achieved this, cost the equivalent of well over a hundred billion dollars in today's money and employed hundreds of thousands of people. Although it was driven by competition between two superpowers, the programme also produced lasting technological benefits, including advances in computing and materials that were later used in everyday products.",
+  "question": "What does the passage say about the Apollo programme?",
+  "options": [
+   "It was not influenced by international rivalry.",
+   "It took place in 1959.",
+   "It was cheap and involved few people.",
+   "It led to technological advances used in daily life."
+  ],
+  "answer": 3,
+  "explain": "'advances in computing and materials that were later used in everyday products'."
+ },
+ {
+  "passage": "Some linguists argue that the language people speak influences the way they think. For example, speakers of languages that use compass directions such as north and south instead of left and right appear to have a better sense of direction, even in unfamiliar places. Other researchers caution that such differences are small and that thought is not controlled by language alone.",
+  "question": "What do the 'other researchers' believe?",
+  "options": [
+   "Language differences have only small effects on thinking.",
+   "Left and right are more useful than north and south.",
+   "Compass directions are harder to learn.",
+   "Language has no influence on thought."
+  ],
+  "answer": 0,
+  "explain": "They say 'such differences are small and that thought is not controlled by language alone'."
+ },
+ {
+  "passage": "Deserts are often imagined as endless seas of sand, but sand dunes cover only about a fifth of the world's desert area. Most deserts are in fact made up of bare rock, gravel plains or dry mountains. What defines a desert is not the temperature or the sand, but the very low rainfall, usually less than 250 millimetres per year.",
+  "question": "According to the passage, what defines a desert?",
+  "options": [
+   "Absence of mountains",
+   "High temperatures",
+   "Very low rainfall",
+   "Large areas of sand"
+  ],
+  "answer": 2,
+  "explain": "'What defines a desert is ... the very low rainfall'."
+ },
+ {
+  "passage": "Several European cities have started to ban cars from their centres on certain days of the year in order to raise awareness of pollution. On these days, streets are given over to pedestrians, cyclists and street entertainers. Shopkeepers were initially worried about losing customers, but many now report that the events attract more visitors, who stay longer and spend more time in local shops and cafes.",
+  "question": "How have shopkeepers' views changed?",
+  "options": [
+   "They worried at first, but many now see business improve.",
+   "They have always supported the bans.",
+   "They now oppose the bans more strongly.",
+   "They have closed their shops on those days."
+  ],
+  "answer": 0,
+  "explain": "'initially worried ... many now report that the events attract more visitors'."
+ },
+ {
+  "passage": "The discovery of a new species does not always involve travelling to remote jungles. In recent years, researchers have found previously unknown species in museum collections, where specimens had been stored for decades without being properly studied. Modern techniques such as DNA analysis allow scientists to see differences that cannot be detected by eye, leading to the recognition that some animals once thought identical are actually separate species.",
+  "question": "How are scientists able to identify new species in old collections?",
+  "options": [
+   "By using DNA analysis to detect hidden differences",
+   "By changing the names of the specimens",
+   "By asking museum visitors",
+   "By travelling to remote jungles"
+  ],
+  "answer": 0,
+  "explain": "'techniques such as DNA analysis allow scientists to see differences'."
+ },
+ {
+  "passage": "Many countries are experiencing a shortage of nurses. Hospitals report that long hours, heavy workloads and relatively low pay are driving experienced nurses to leave the profession. Training more nurses is only a partial solution, because newly qualified staff lack the experience of those who have left. Health experts therefore argue that improving working conditions is just as important as recruitment.",
+  "question": "Why is training more nurses only a partial solution?",
+  "options": [
+   "Nurses are not interested in training.",
+   "Training is too expensive.",
+   "New nurses lack the experience of those who have left.",
+   "Hospitals do not want new nurses."
+  ],
+  "answer": 2,
+  "explain": "'newly qualified staff lack the experience of those who have left'."
+ },
+ {
+  "passage": "Lighthouses were once vital to maritime safety, guiding ships away from dangerous rocks with powerful beams of light. Keepers lived in the towers and maintained the lamps by hand. Modern navigation systems based on satellites have made most lighthouses unnecessary, and nearly all of them are now automated. Many have been converted into museums or hotels, while others remain as symbols of the coastal heritage.",
+  "question": "Why have most lighthouses become unnecessary?",
+  "options": [
+   "Keepers refused to work in them.",
+   "Satellite navigation systems have replaced them.",
+   "Their lights were too weak.",
+   "Ships no longer sail near the coast."
+  ],
+  "answer": 1,
+  "explain": "'Modern navigation systems based on satellites have made most lighthouses unnecessary'."
+ },
+ {
+  "passage": "The concept of a living wage is based on the idea that full-time work should provide enough income to cover basic needs such as housing, food and healthcare. It differs from the legal minimum wage, which is set by governments and is often lower. Supporters believe that paying a living wage reduces poverty and increases employee loyalty, while opponents argue that it raises costs for small businesses.",
+  "question": "How does a living wage differ from the minimum wage?",
+  "options": [
+   "It is paid only by small businesses.",
+   "It applies only to part-time work.",
+   "It is set by the government and is always lower.",
+   "It is based on the income needed to cover basic needs and is often higher."
+  ],
+  "answer": 3,
+  "explain": "'It differs from the legal minimum wage, which is ... often lower'."
+ }
+]

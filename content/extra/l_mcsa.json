@@ -1,0 +1,158 @@
+[
+ {
+  "voice": "am_adam",
+  "script": "The university library is introducing a new booking system for group study rooms. From Monday, students must reserve a room online at least one day in advance, and bookings will be limited to two hours. The library hopes this will stop rooms from being left empty while other students wait outside.",
+  "question": "Why is the library introducing the booking system?",
+  "options": [
+   "To charge students for rooms",
+   "To close the library earlier",
+   "To prevent rooms from being empty while others wait",
+   "To reduce the number of books"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_bella",
+  "script": "Honeybees communicate through a special movement known as the waggle dance. When a worker bee finds a good source of nectar, she returns to the hive and dances in a figure of eight. The angle of the dance shows the direction of the flowers relative to the sun, and the length of the waggle indicates the distance.",
+  "question": "What does the length of the waggle show?",
+  "options": [
+   "The distance to the food",
+   "The type of flower",
+   "The time of day",
+   "The size of the hive"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "bm_george",
+  "script": "Last year, the department received a record number of applications for the engineering programme. Because laboratory space is limited, only one in five applicants will be offered a place. Candidates who are not successful are encouraged to apply again after gaining some practical experience.",
+  "question": "Why will only one in five applicants receive a place?",
+  "options": [
+   "The programme is new",
+   "Fees have increased",
+   "Many applicants withdrew",
+   "Laboratory space is limited"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "af_sarah",
+  "script": "The speaker begins by describing the old market town as it was in the eighteenth century, when wool was the main trade. She then explains that the arrival of the railway brought new industries, and that the population tripled within fifty years. Her main purpose is to show how transport can transform a local economy.",
+  "question": "What is the speaker's main purpose?",
+  "options": [
+   "To explain how wool is produced",
+   "To show how transport can change a local economy",
+   "To describe the history of railways in general",
+   "To argue that population growth is harmful"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "Many people assume that humans use only ten percent of their brains. In reality, brain scans show activity in nearly every region, even during sleep. Different tasks activate different areas, but no part of the brain remains permanently unused. The ten percent idea is simply a popular myth.",
+  "question": "What is the speaker's attitude to the ten percent idea?",
+  "options": [
+   "It is a proven fact",
+   "It needs more research",
+   "It is a myth",
+   "It applies only during sleep"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Our next topic is renewable energy storage. The challenge is that solar panels produce power only in daylight, while demand is often highest in the evening. Large batteries can store the extra energy produced at midday and release it later. Prices for these batteries have fallen sharply, making the approach more practical.",
+  "question": "Why are batteries useful for solar power?",
+  "options": [
+   "They make panels work at night",
+   "They store midday energy for evening use",
+   "They reduce the size of panels",
+   "They make sunlight stronger"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "af_heart",
+  "script": "Students who plan to study abroad should start preparing at least a year in advance. Visa applications can take several months, and many universities require proof of language ability. It is also wise to research living costs, because rent and food prices vary greatly between cities.",
+  "question": "What is the speaker's advice?",
+  "options": [
+   "Begin preparing well in advance",
+   "Choose the cheapest city",
+   "Avoid language tests",
+   "Apply for a visa on arrival"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "am_michael",
+  "script": "The painter Vincent van Gogh sold very few works during his lifetime. His brother Theo supported him financially and encouraged him to continue. It was only after his death that his bold colours and expressive brushwork won worldwide fame, and today his paintings sell for enormous sums.",
+  "question": "What does the speaker say about Van Gogh?",
+  "options": [
+   "He became rich during his life",
+   "His brother discouraged him",
+   "He avoided using colour",
+   "His fame came after his death"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "bf_emma",
+  "script": "Fast fashion refers to cheap clothing that is produced quickly to follow the latest trends. While it makes stylish clothes affordable, it also creates large amounts of waste, since many garments are worn only a few times before being thrown away. Environmental groups are therefore urging shoppers to buy fewer, better quality items.",
+  "question": "What are environmental groups urging shoppers to do?",
+  "options": [
+   "Buy more cheap clothes",
+   "Buy fewer, higher quality items",
+   "Follow every new trend",
+   "Throw away old clothes sooner"
+  ],
+  "answer": 1
+ },
+ {
+  "voice": "am_adam",
+  "script": "In the 1990s, the internet was used mainly by researchers and enthusiasts. Today it is hard to imagine daily life without it. The speaker argues that the greatest change has not been speed or convenience, but the way it allows ordinary people to publish their own ideas to a global audience.",
+  "question": "According to the speaker, what is the greatest change brought by the internet?",
+  "options": [
+   "Faster computers",
+   "Greater convenience in shopping",
+   "Ordinary people can publish to a global audience",
+   "Fewer researchers"
+  ],
+  "answer": 2
+ },
+ {
+  "voice": "af_bella",
+  "script": "The local council is planning to replace the old footbridge over the river. Engineers have found cracks in the supports, and although the bridge is still safe, repairs would cost almost as much as a new structure. Construction will begin in March and is expected to take eight months.",
+  "question": "Why will the council replace the bridge?",
+  "options": [
+   "It is too narrow",
+   "It has been closed for years",
+   "Residents requested a new design",
+   "Repairs would cost nearly as much as rebuilding"
+  ],
+  "answer": 3
+ },
+ {
+  "voice": "bm_george",
+  "script": "Vitamin D is produced by the skin when it is exposed to sunlight. In countries with long, dark winters, many people do not make enough, which may weaken bones. Doctors often suggest eating oily fish or taking supplements during those months.",
+  "question": "What do doctors often suggest for people in dark winters?",
+  "options": [
+   "Eating oily fish or taking supplements",
+   "Staying indoors",
+   "Avoiding sunlight in summer",
+   "Drinking more water"
+  ],
+  "answer": 0
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Attendance at the careers fair doubled this year. Organisers believe the main reason was the decision to hold it in the student union rather than in a distant conference hall. Employers also reported that they had more useful conversations than in previous years.",
+  "question": "What do organisers think caused the increase in attendance?",
+  "options": [
+   "Free food",
+   "A closer, more convenient location",
+   "Better weather",
+   "Higher salaries offered"
+  ],
+  "answer": 1
+ }
+]

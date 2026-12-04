@@ -1,0 +1,398 @@
+[
+ {
+  "voice": "am_michael",
+  "script": "Public libraries have long served as a place where people can borrow books free of charge. Today they also offer computers, quiet rooms and classes for adults who wish to learn new skills.",
+  "changes": [
+   [
+    "long",
+    "always"
+   ],
+   [
+    "borrow",
+    "purchase"
+   ],
+   [
+    "quiet",
+    "private"
+   ],
+   [
+    "wish",
+    "need"
+   ]
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "The speaker explained that sleeping for at least seven hours each night helps students concentrate during lectures and remember complicated information more easily.",
+  "changes": [
+   [
+    "explained",
+    "argued"
+   ],
+   [
+    "least",
+    "most"
+   ],
+   [
+    "concentrate",
+    "listen"
+   ],
+   [
+    "complicated",
+    "difficult"
+   ]
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "Volcanic eruptions can have a dramatic effect on global temperatures. When huge clouds of ash enter the atmosphere, they block sunlight and may cool the planet for several years.",
+  "changes": [
+   [
+    "dramatic",
+    "serious"
+   ],
+   [
+    "huge",
+    "large"
+   ],
+   [
+    "block",
+    "reflect"
+   ],
+   [
+    "cool",
+    "warm"
+   ]
+  ]
+ },
+ {
+  "voice": "af_bella",
+  "script": "Economists often disagree about the best way to reduce unemployment. Some recommend lower taxes for businesses, while others prefer to invest in training programmes for workers.",
+  "changes": [
+   [
+    "often",
+    "sometimes"
+   ],
+   [
+    "reduce",
+    "lower"
+   ],
+   [
+    "recommend",
+    "suggest"
+   ],
+   [
+    "invest",
+    "spend"
+   ]
+  ]
+ },
+ {
+  "voice": "bm_george",
+  "script": "Our next assignment requires you to compare two theories of motivation and decide which is more convincing. You must support your argument with evidence from at least five sources.",
+  "changes": [
+   [
+    "requires",
+    "asks"
+   ],
+   [
+    "compare",
+    "contrast"
+   ],
+   [
+    "convincing",
+    "persuasive"
+   ],
+   [
+    "evidence",
+    "examples"
+   ]
+  ]
+ },
+ {
+  "voice": "af_sarah",
+  "script": "In many countries, the number of people living alone has risen steadily over the past thirty years. Sociologists link this trend to later marriages, longer lifespans and greater financial independence.",
+  "changes": [
+   [
+    "steadily",
+    "gradually"
+   ],
+   [
+    "past",
+    "last"
+   ],
+   [
+    "link",
+    "connect"
+   ],
+   [
+    "independence",
+    "security"
+   ]
+  ]
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "The city's new cycling lanes have been welcomed by commuters, who say that the journey into the centre is now faster and safer than driving during the morning rush hour.",
+  "changes": [
+   [
+    "welcomed",
+    "praised"
+   ],
+   [
+    "commuters",
+    "residents"
+   ],
+   [
+    "faster",
+    "quicker"
+   ],
+   [
+    "driving",
+    "walking"
+   ]
+  ]
+ },
+ {
+  "voice": "af_nicole",
+  "script": "Bilingual children often develop strong listening skills because they must constantly decide which language to use. Teachers report that these pupils adapt quickly to unfamiliar situations.",
+  "changes": [
+   [
+    "develop",
+    "build"
+   ],
+   [
+    "constantly",
+    "regularly"
+   ],
+   [
+    "report",
+    "claim"
+   ],
+   [
+    "adapt",
+    "respond"
+   ]
+  ]
+ },
+ {
+  "voice": "af_heart",
+  "script": "The professor reminded the class that the final examination will cover every topic from the semester, so students should begin revising their notes well before the end of term.",
+  "changes": [
+   [
+    "reminded",
+    "told"
+   ],
+   [
+    "cover",
+    "include"
+   ],
+   [
+    "begin",
+    "start"
+   ],
+   [
+    "revising",
+    "reviewing"
+   ]
+  ]
+ },
+ {
+  "voice": "am_michael",
+  "script": "Archaeologists working in the desert have discovered the remains of an ancient settlement. Pottery and tools found at the site suggest that around two hundred people lived there nearly four thousand years ago.",
+  "changes": [
+   [
+    "discovered",
+    "uncovered"
+   ],
+   [
+    "remains",
+    "ruins"
+   ],
+   [
+    "suggest",
+    "show"
+   ],
+   [
+    "nearly",
+    "almost"
+   ]
+  ]
+ },
+ {
+  "voice": "bf_emma",
+  "script": "Many farmers are now using drones to monitor their crops. The cameras attached to these machines can identify areas that need more water, which helps to save both money and resources.",
+  "changes": [
+   [
+    "monitor",
+    "inspect"
+   ],
+   [
+    "attached",
+    "fitted"
+   ],
+   [
+    "identify",
+    "detect"
+   ],
+   [
+    "save",
+    "reduce"
+   ]
+  ]
+ },
+ {
+  "voice": "am_adam",
+  "script": "Social media has changed the way companies advertise their products. Instead of relying on television commercials, many firms now employ popular online personalities to promote their goods to younger audiences.",
+  "changes": [
+   [
+    "changed",
+    "altered"
+   ],
+   [
+    "relying",
+    "depending"
+   ],
+   [
+    "employ",
+    "hire"
+   ],
+   [
+    "promote",
+    "sell"
+   ]
+  ]
+ },
+ {
+  "voice": "af_bella",
+  "script": "The conference will take place in Melbourne in March, and researchers from over forty countries have already registered. Accommodation is limited, so participants are advised to book early.",
+  "changes": [
+   [
+    "take",
+    "find"
+   ],
+   [
+    "researchers",
+    "scientists"
+   ],
+   [
+    "limited",
+    "restricted"
+   ],
+   [
+    "advised",
+    "encouraged"
+   ]
+  ]
+ },
+ {
+  "voice": "bm_george",
+  "script": "Tidal power uses the regular movement of the sea to generate electricity. Unlike wind or sunlight, tides are completely predictable, which makes them attractive to energy planners.",
+  "changes": [
+   [
+    "regular",
+    "constant"
+   ],
+   [
+    "generate",
+    "produce"
+   ],
+   [
+    "completely",
+    "entirely"
+   ],
+   [
+    "attractive",
+    "appealing"
+   ]
+  ]
+ },
+ {
+  "voice": "af_sarah",
+  "script": "Historians believe that the town was abandoned after a long drought destroyed the harvests. Families gradually moved to the coast, where fishing provided a more reliable source of food.",
+  "changes": [
+   [
+    "abandoned",
+    "deserted"
+   ],
+   [
+    "drought",
+    "flood"
+   ],
+   [
+    "destroyed",
+    "damaged"
+   ],
+   [
+    "reliable",
+    "dependable"
+   ]
+  ]
+ },
+ {
+  "voice": "bm_lewis",
+  "script": "To improve your academic writing, try to avoid long sentences that contain too many ideas. Clear, direct statements are easier for readers to follow and make your argument more persuasive.",
+  "changes": [
+   [
+    "improve",
+    "develop"
+   ],
+   [
+    "avoid",
+    "skip"
+   ],
+   [
+    "direct",
+    "simple"
+   ],
+   [
+    "persuasive",
+    "powerful"
+   ]
+  ]
+ },
+ {
+  "voice": "af_nicole",
+  "script": "The government has announced a new scholarship for talented students from low income families. Applications will open in January, and successful candidates will receive funding for the full duration of their degree.",
+  "changes": [
+   [
+    "announced",
+    "introduced"
+   ],
+   [
+    "talented",
+    "gifted"
+   ],
+   [
+    "successful",
+    "selected"
+   ],
+   [
+    "duration",
+    "length"
+   ]
+  ]
+ },
+ {
+  "voice": "af_heart",
+  "script": "Deep in the ocean, some fish produce their own light to attract prey and communicate with others. This ability, known as bioluminescence, is common in the darkest regions where sunlight never reaches.",
+  "changes": [
+   [
+    "produce",
+    "create"
+   ],
+   [
+    "attract",
+    "catch"
+   ],
+   [
+    "communicate",
+    "signal"
+   ],
+   [
+    "common",
+    "rare"
+   ]
+  ]
+ }
+]

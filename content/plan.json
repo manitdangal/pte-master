@@ -1,0 +1,1755 @@
+{
+ "intro": "Six focused hours a day for 30 days. Speaking comes first every morning (your biggest weakness and the biggest score), reading and listening in the afternoon, review in the evening. Weeks 1-2 build skills, week 3 builds speed under exam timing, week 4 is mock tests and fixing weak points. If a day is busy, do the CORE blocks (marked ★) - about 3 hours.",
+ "daily_template": [
+  {
+   "time": "06:30-06:45",
+   "what": "★ Warm-up",
+   "detail": "Mouth/tongue exercises + Pronunciation Lab sound of the day (say each word until the app shows ✅ 3 times)."
+  },
+  {
+   "time": "06:45-07:15",
+   "what": "★ Shadowing",
+   "detail": "30 sentences: listen, then copy the same rhythm, stress and speed. Record and compare."
+  },
+  {
+   "time": "07:15-08:15",
+   "what": "★ Speaking block 1",
+   "detail": "Repeat Sentence (20-30) + Read Aloud (5). Never stop, never self-correct."
+  },
+  {
+   "time": "08:15-08:30",
+   "what": "Break",
+   "detail": "Walk, water. No phone scrolling."
+  },
+  {
+   "time": "08:30-09:45",
+   "what": "★ Speaking block 2",
+   "detail": "Describe Image (6-8) + Retell Lecture (3) + Summarize Group Discussion (2) + Respond to a Situation (2) + Answer Short Question (5)."
+  },
+  {
+   "time": "09:45-11:00",
+   "what": "Writing block",
+   "detail": "Summarize Written Text (2, 10 min each) + Essay (1, 20 min, typed) + fix every grammar error in Grammar Coach."
+  },
+  {
+   "time": "11:00-13:00",
+   "what": "Lunch & rest",
+   "detail": "Rest your voice. Listen to an English podcast or news while eating."
+  },
+  {
+   "time": "13:00-14:15",
+   "what": "★ Reading block",
+   "detail": "Reading FIB dropdown (10) + drag-and-drop (10) + Re-order (3) + MCQ (2). Write every new word/collocation in your notebook."
+  },
+  {
+   "time": "14:15-15:30",
+   "what": "★ Listening block",
+   "detail": "Write From Dictation (20) + Highlight Incorrect Words (5) + Listening FIB (5) + SST (1) + other listening (2 each)."
+  },
+  {
+   "time": "19:00-19:30",
+   "what": "Review",
+   "detail": "Pronunciation Lab: drill 'Your problem words'. Revise notebook: spellings, collocations, templates."
+  },
+  {
+   "time": "19:30-20:00",
+   "what": "Free speaking",
+   "detail": "Talk for 2 minutes about your day / a topic and record it. Listen back: find 3 sounds to fix tomorrow."
+  }
+ ],
+ "days": [
+  {
+   "title": "Know the test + your starting point",
+   "focus": "Learn the 22 tasks and scoring; record your baseline.",
+   "tips": [
+    "Content 0 = whole question 0 (speaking, writing). Form 0 = whole question 0 (SWT, SST, Essay).",
+    "Pronunciation is judged on CLARITY, not accent. You do not need an Australian or American accent.",
+    "Fluency: no 'umm', no repeating, no self-correction, no pause over 1 second. Silence of 3 seconds closes the mic."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: V vs W vs B",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/v_w"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Baseline: Read Aloud ×5",
+     "detail": "Do 5 without practice and note your scores - this is your starting point.",
+     "task": "read_aloud"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Baseline: Repeat Sentence ×15",
+     "detail": "Speak immediately after the beep. Say as much as you can in the same order.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Read the Techniques guide: all speaking tasks",
+     "detail": "Open Techniques & Templates and read Read Aloud, Repeat Sentence, Describe Image.",
+     "page": "guide"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB dropdown ×10",
+     "detail": "Read the full sentence before choosing. Never leave a blank empty.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20",
+     "detail": "Try the initials note method (first letter of each word, in a column).",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Fluency basics: chunking and pausing",
+   "focus": "Read in meaning groups; pause only at punctuation and between chunks.",
+   "tips": [
+    "Chunk long sentences into meaningful groups: 'If countries can specialise in certain goods, / they can benefit from economies of scale / and lower average costs.'",
+    "Pause 0.5 s at commas, up to 1 s at full stops. Never pause inside a group.",
+    "Start sentences with a higher pitch and finish with a falling pitch."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: TH sounds",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/th"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Read Aloud ×8 with chunk marks",
+     "detail": "Prep time: read it aloud once, break hard words into syllables (photo-syn-the-sis).",
+     "task": "read_aloud"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Repeat Sentence ×25",
+     "detail": "Listen in chunks. If you miss part, say the rest as a smooth chunk with falling pitch.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Grammar Coach: 10 of your own sentences",
+     "detail": "Write about your day, correct every error, read the corrected version aloud.",
+     "page": "grammar"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB drag-and-drop ×10",
+     "detail": "Find the missing part of speech first (verb? noun? adjective?).",
+     "task": "r_fib_drag"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20 + Highlight Incorrect Words ×3",
+     "detail": "WFD: capital letter + full stop. HIW: follow with the mouse, click only when 100% sure.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Describe Image template",
+   "focus": "Memorise ONE 5-sentence structure and use it on every chart type.",
+   "tips": [
+    "DI = 1 intro + 3 body + 1 conclusion. Speak 35-37 s. Never start a new sentence after 35 s.",
+    "Sentence 2: categories/axes only (no numbers). Sentences 3-4: category + number. Sentence 5: two categories + title again.",
+    "Choose your numbers in the 25 s prep. Deciding while speaking breaks fluency."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: Z vs J vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/z_j"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25",
+     "detail": "Speak at one steady speed, even when you know the sentence.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Describe Image ×8",
+     "detail": "Say the template out loud 10 times first, then use it on every image.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Summarize Written Text ×2",
+     "detail": "Find the topic sentence + 2-3 main ideas; join with and / but / so / which. ONE full stop.",
+     "task": "summarize_written_text"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB dropdown ×10",
+     "detail": "Use collocations: pay attention, make a decision, take advantage.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20",
+     "detail": "Check plurals (-s) and past tense (-ed) before you press Next.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Repeat Sentence + listening memory",
+   "focus": "RS is worth ~16% of speaking AND listening. Train chunk memory.",
+   "tips": [
+    "Never take notes in Repeat Sentence - looking down for 3 s stops the mic.",
+    "All words = 3 content points; at least 50% in order = 2. Never add your own words.",
+    "Same sentences repeat in the exam: when you know one, do not rush."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: SH vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/sh_s"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30",
+     "detail": "Close your eyes while listening. Repeat in chunks with natural rhythm.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Describe Image ×6 + Retell Lecture ×2",
+     "detail": "RL: phrase or sentence notes, never single keywords.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay structure: write 1 essay (no time limit)",
+     "detail": "Intro 3 sentences, Body 1: 4, Body 2: 4, Conclusion 2. 200-300 words.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Re-order Paragraphs ×4 + Reading FIB ×6",
+     "detail": "RO: topic sentence first (no pronoun, no 'However'), then pairs.",
+     "task": "reorder"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20 + Listening FIB ×3",
+     "detail": "L-FIB: number the blanks on paper before the audio; Tab jumps to the next blank.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Note-taking: Retell Lecture & SST",
+   "focus": "Key phrases and key sentences, organised and complete.",
+   "tips": [
+    "Main ideas are in the first 3-4 sentences, in repeated phrases, and after 'but / however'.",
+    "Finish one note before writing the next. 7 complete notes beat 20 broken ones.",
+    "RL: speak 30-36 s using the 5-line template. SST: 50-70 words, one paragraph."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: F vs P",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/f_p"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25",
+     "detail": "Record yourself; listen for robotic word-by-word speech.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Retell Lecture ×4",
+     "detail": "Template: 'The audio lecture provided information related to …' Speak at least 30 s.",
+     "task": "retell_lecture"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Summarize Spoken Text ×1 + SWT ×1",
+     "detail": "Use the full 10 minutes. Last 2 minutes = spelling check.",
+     "task": "summarize_spoken_text"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB drag-and-drop ×10",
+     "detail": "Grammar rule: modal (can/should) + base verb; 'one of the' + plural noun.",
+     "task": "r_fib_drag"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20 + HIW ×4",
+     "detail": "Type the full sentence within 1 minute.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Summarize Group Discussion",
+   "focus": "The newest and one of the most valuable speaking tasks (2 minutes).",
+   "tips": [
+    "Notes: big plus sign - speaker 1, 2, 3 in three corners, topic + agree/disagree in the 4th.",
+    "Speak 1 min 15 s to 1 min 30 s. Say the topic, each speaker's points, who agreed/disagreed, and a conclusion.",
+    "Pearson: do not just list words - connect ideas in full sentences and do not mix up speakers."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: short i vs long ee",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/short_long"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25",
+     "detail": "Focus on word endings (-s, -ed).",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Summarize Group Discussion ×2 + RTS ×3",
+     "detail": "RTS: speak TO the person, first person, greeting first, cover every detail.",
+     "task": "summarize_group_discussion"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 (20 min timer)",
+     "detail": "Plan 3 min, type 14 min, proofread 3 min.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB dropdown ×10 + MCQ ×2",
+     "detail": "MCMA: mark only the answers you are sure about (wrong answers lose marks).",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×20 + SMW ×2 + HCS ×2",
+     "detail": "SMW: repeated words are usually the answer.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Week 1 review + mini mock",
+   "focus": "Check your progress against Day 1.",
+   "tips": [
+    "Compare today's Read Aloud / Repeat Sentence scores with Day 1.",
+    "Look at 'Your problem words' in the Pronunciation Lab - those are tomorrow's warm-up words.",
+    "Rest your voice in the evening. Sleep 7-8 hours."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word endings -s/-ed",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/endings"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Mini mock: speaking only",
+     "detail": "Mock Test → Mini mock. Treat it like the real exam.",
+     "page": "mock"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Fix: re-do your 3 lowest speaking tasks",
+     "detail": "Open My Progress, find the lowest averages, practise those.",
+     "page": "progress"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Grammar Coach: rewrite 2 old essay paragraphs",
+     "detail": "Fix articles (a/an/the), plurals, subject-verb agreement.",
+     "page": "grammar"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB both types ×8 each",
+     "detail": "Speed target: dropdown 2 min, drag-and-drop 1.5 min each.",
+     "task": "r_fib_drag"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Write From Dictation ×25",
+     "detail": "Spelling list: write down every word you misspelled.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Describe Image - every chart type",
+   "focus": "Bar, line, pie, table, process, map, photo. Same template, real content.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: consonant clusters",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/clusters"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Describe Image - every chart type ×6-8",
+     "detail": "Bar, line, pie, table, process, map, photo. Same template, real content.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "summarize_written_text"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Retell Lecture + SGD speed",
+   "focus": "Note-taking speed: 6-7 phrases per lecture, 3-5 notes per speaker.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word stress",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/stress"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Retell Lecture + SGD speed ×6-8",
+     "detail": "Note-taking speed: 6-7 phrases per lecture, 3-5 notes per speaker.",
+     "task": "retell_lecture"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Respond to a Situation",
+   "focus": "Formal vs informal greeting; purpose (request, apology, suggestion); every detail kept.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: weak forms & linking",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/schwa"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Respond to a Situation ×6-8",
+     "detail": "Formal vs informal greeting; purpose (request, apology, suggestion); every detail kept.",
+     "task": "respond_to_situation"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "summarize_written_text"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Writing: SWT paraphrasing",
+   "focus": "Change 4-5 words to exact synonyms with the same grammar form.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: V vs W vs B",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/v_w"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Writing: SWT paraphrasing ×6-8",
+     "detail": "Change 4-5 words to exact synonyms with the same grammar form.",
+     "task": "summarize_written_text"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Essay depth",
+   "focus": "Each body paragraph: point → 'This is primarily because' → 'For example' → 'Therefore'.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: TH sounds",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/th"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Essay depth ×6-8",
+     "detail": "Each body paragraph: point → 'This is primarily because' → 'For example' → 'Therefore'.",
+     "task": "write_essay"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "summarize_written_text"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Reading speed",
+   "focus": "Dropdown 2 min, drag 1.5 min, RO 1 min, MCQ 1 min. Section card.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: Z vs J vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/z_j"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Reading speed ×6-8",
+     "detail": "Dropdown 2 min, drag 1.5 min, RO 1 min, MCQ 1 min. Section card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "SWT ×2 or Essay ×1 (alternate days)",
+     "detail": "Always timed. Check form first: SWT one sentence 5-75 words; essay 200-300.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Week 2 review + full mock",
+   "focus": "First full-format mock test.",
+   "tips": [
+    "Keep ONE steady speaking speed: template parts and content parts at the same pace.",
+    "If you make a mistake, keep going as if nothing happened - corrections cost more than mistakes.",
+    "Write new words, collocations and misspellings in your notebook every day."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word endings -s/-ed",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/endings"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×25 + Read Aloud ×5",
+     "detail": "Aim: 3/3 content on short sentences, smooth chunks on long ones.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-11:00",
+     "what": "★ Full-format mock test",
+     "detail": "Mock Test → Full-format mock. No pauses.",
+     "page": "mock"
+    },
+    {
+     "time": "11:00-11:30",
+     "what": "Mock review",
+     "detail": "List your 3 weakest tasks; they are next week's priority.",
+     "page": "progress"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each type + RO ×3",
+     "detail": "Review every wrong answer: why was it wrong? (grammar / collocation / meaning)",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×20 + HIW ×4 + L-FIB ×3 + SST ×1",
+     "detail": "Listening section 2: save 5-6 minutes for Write From Dictation.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Speaking under exam pressure",
+   "focus": "Turn ON the 3-second rule. Do whole speaking sets without stopping.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: V vs W vs B",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/v_w"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Template fluency",
+   "focus": "Say DI, RL, SGD, RTS templates out loud 5 times each from memory, then use them.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: TH sounds",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/th"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Accuracy day: reading",
+   "focus": "Untimed first, then timed: why is each answer right?",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: SH vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/sh_s"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Accuracy day: listening & spelling",
+   "focus": "Dictation 40 sentences; build your personal spelling list.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word endings -s/-ed",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/endings"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Writing precision",
+   "focus": "Essay + 2 SWT + 1 SST. Zero spelling errors goal.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word stress",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/stress"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Weak-task day",
+   "focus": "Spend the speaking blocks on your 2 lowest tasks from My Progress.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: consonant clusters",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/clusters"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ DI ×6 + RL ×3 + SGD ×2 + RTS ×2 + ASQ ×5",
+     "detail": "Complete speaking set in exam order.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 + SWT ×1",
+     "detail": "Timed. Then fix every error with Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Week 3 full mock",
+   "focus": "Second full mock. Compare with Day 14.",
+   "tips": [
+    "Exam timing now: never pause the timers, never redo an item straight away - review AFTER the set.",
+    "Describe Image and Summarize Group Discussion are the biggest speaking scores - do them every day.",
+    "Reading FIB (both types) and Write From Dictation are the biggest reading/listening scores."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: weak forms & linking",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/schwa"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×6",
+     "detail": "Full exam timing, 3-second rule ON.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-11:00",
+     "what": "★ Full-format mock test",
+     "detail": "Compare every task with Day 14.",
+     "page": "mock"
+    },
+    {
+     "time": "11:00-11:30",
+     "what": "Mock review",
+     "detail": "Update your weak-task list.",
+     "page": "progress"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading set: FIB ×12 each + RO ×4 + MCQ ×3",
+     "detail": "Use the section time card.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ Listening set: SST + MCQ + L-FIB + HCS + SMW + HIW + WFD ×25",
+     "detail": "Exam order. Save 5-6 min for WFD.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Mock day",
+   "focus": "Full mock + review",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: V vs W vs B",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/v_w"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-11:00",
+     "what": "★ Full-format mock test",
+     "detail": "Real exam conditions: noise in the background, no breaks.",
+     "page": "mock"
+    },
+    {
+     "time": "11:00-11:30",
+     "what": "Mock review",
+     "detail": "Note the 3 weakest tasks.",
+     "page": "progress"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Fix weak tasks",
+   "focus": "Target the tasks that lost the most marks in the last mock.",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: TH sounds",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/th"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Weakest 2 speaking tasks ×8 each",
+     "detail": "From My Progress → lowest 'Last 5 average'.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 or SWT ×2",
+     "detail": "Timed, then Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Speaking polish",
+   "focus": "Target the tasks that lost the most marks in the last mock.",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word endings -s/-ed",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/endings"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Weakest 2 speaking tasks ×8 each",
+     "detail": "From My Progress → lowest 'Last 5 average'.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 or SWT ×2",
+     "detail": "Timed, then Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Mock day",
+   "focus": "Full mock + review",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: word stress",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/stress"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-11:00",
+     "what": "★ Full-format mock test",
+     "detail": "Real exam conditions: noise in the background, no breaks.",
+     "page": "mock"
+    },
+    {
+     "time": "11:00-11:30",
+     "what": "Mock review",
+     "detail": "Note the 3 weakest tasks.",
+     "page": "progress"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Fix weak tasks",
+   "focus": "Target the tasks that lost the most marks in the last mock.",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: weak forms & linking",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/schwa"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Weakest 2 speaking tasks ×8 each",
+     "detail": "From My Progress → lowest 'Last 5 average'.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 or SWT ×2",
+     "detail": "Timed, then Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Speed + accuracy",
+   "focus": "Target the tasks that lost the most marks in the last mock.",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: Z vs J vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/z_j"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-09:45",
+     "what": "★ Weakest 2 speaking tasks ×8 each",
+     "detail": "From My Progress → lowest 'Last 5 average'.",
+     "task": "describe_image"
+    },
+    {
+     "time": "09:45-11:00",
+     "what": "Essay ×1 or SWT ×2",
+     "detail": "Timed, then Grammar Coach.",
+     "task": "write_essay"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Final full mock",
+   "focus": "Full mock + review",
+   "tips": [
+    "Same routine every day now - the exam should feel normal.",
+    "Practise with background noise (YouTube 'PTE background noise') - the test room is noisy.",
+    "Microphone: 2 fingers from your mouth, between lips and chin, to the side - never in front of your nose."
+   ],
+   "blocks": [
+    {
+     "time": "06:30-06:45",
+     "what": "★ Warm-up: SH vs S",
+     "detail": "Pronunciation Lab - get ✅ 3 times on every word.",
+     "page": "lab/sh_s"
+    },
+    {
+     "time": "06:45-07:15",
+     "what": "★ Shadowing (30 sentences)",
+     "detail": "Copy rhythm, stress and speed exactly.",
+     "page": "shadow"
+    },
+    {
+     "time": "07:15-08:15",
+     "what": "★ Repeat Sentence ×30 + Read Aloud ×5",
+     "detail": "Warm-up speed and clarity.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "08:30-11:00",
+     "what": "★ Full-format mock test",
+     "detail": "Real exam conditions: noise in the background, no breaks.",
+     "page": "mock"
+    },
+    {
+     "time": "11:00-11:30",
+     "what": "Mock review",
+     "detail": "Note the 3 weakest tasks.",
+     "page": "progress"
+    },
+    {
+     "time": "13:00-14:15",
+     "what": "★ Reading FIB ×10 each",
+     "detail": "Speed and accuracy.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "14:15-15:30",
+     "what": "★ WFD ×25 + HIW ×4",
+     "detail": "Every word, every capital, every full stop.",
+     "task": "write_from_dictation"
+    },
+    {
+     "time": "19:00-20:00",
+     "what": "Review + free speaking",
+     "detail": "Drill your problem words, revise templates and notebook, record a 2-minute talk."
+    }
+   ]
+  },
+  {
+   "title": "Light revision",
+   "focus": "Templates, problem words, spelling list. No heavy practice.",
+   "tips": [
+    "Say every template once, slowly and clearly.",
+    "Drill your problem words until ✅.",
+    "Prepare documents: original passport. Check the test centre location and travel time."
+   ],
+   "blocks": [
+    {
+     "time": "07:00-07:30",
+     "what": "★ Pronunciation Lab: problem words",
+     "detail": "",
+     "page": "lab"
+    },
+    {
+     "time": "07:30-08:30",
+     "what": "★ Repeat Sentence ×20 + DI ×4",
+     "detail": "Relaxed, steady speed.",
+     "task": "repeat_sentence"
+    },
+    {
+     "time": "09:00-10:00",
+     "what": "Templates out loud",
+     "detail": "DI, RL, SGD, RTS, essay structure, SWT joining words.",
+     "page": "guide"
+    },
+    {
+     "time": "13:00-14:00",
+     "what": "Reading FIB ×6 + WFD ×15",
+     "detail": "Light.",
+     "task": "r_fib_dropdown"
+    },
+    {
+     "time": "Evening",
+     "what": "Rest",
+     "detail": "Early sleep."
+    }
+   ]
+  },
+  {
+   "title": "Day before the exam",
+   "focus": "Rest, confidence, logistics.",
+   "tips": [
+    "Arrive 30 minutes early. Bring your original passport.",
+    "Before speaking starts, use the mic check: record, listen, adjust.",
+    "In the exam: start speaking within 1 second of the beep; never stop; never correct yourself.",
+    "Use every minute of SWT, Essay and SST for proofreading - do not press Next early."
+   ],
+   "blocks": [
+    {
+     "time": "Morning",
+     "what": "★ 15 min shadowing + 10 Repeat Sentence",
+     "detail": "Just to warm up the voice.",
+     "page": "shadow"
+    },
+    {
+     "time": "Afternoon",
+     "what": "Read the Exam-day checklist",
+     "detail": "",
+     "page": "guide"
+    },
+    {
+     "time": "Evening",
+     "what": "Rest",
+     "detail": "No new material. Sleep 8 hours."
+    }
+   ]
+  }
+ ]
+}

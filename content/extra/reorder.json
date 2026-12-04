@@ -1,0 +1,262 @@
+[
+ {
+  "sentences": [
+   "Coffee is one of the most popular drinks in the world.",
+   "According to legend, it was discovered in Ethiopia by a goat herder who noticed that his goats became energetic after eating the berries of a certain plant.",
+   "From there, the habit of drinking coffee spread to the Arabian Peninsula, where the first coffeehouses opened in the fifteenth century.",
+   "Merchants then carried the beans to Europe, and by the seventeenth century coffeehouses had become centres of conversation and trade in cities such as London.",
+   "Today, millions of farmers around the globe depend on coffee for their income."
+  ],
+  "explain": "General statement first; the origin story follows; 'From there' links to Ethiopia; 'then' continues the timeline; 'Today' concludes."
+ },
+ {
+  "sentences": [
+   "Many cities suffer from serious traffic congestion.",
+   "One solution that has been tried is to charge drivers a fee for entering the busiest areas of the city centre.",
+   "The money collected is then used to improve buses, trains and cycling routes.",
+   "In London and Stockholm, this approach has reduced traffic significantly and improved air quality.",
+   "However, critics argue that such charges place an unfair burden on people with low incomes who have no alternative to driving."
+  ],
+  "explain": "Problem first; 'One solution' introduces the charge; 'The money collected' refers back to the fee; examples show results; 'However' gives the criticism."
+ },
+ {
+  "sentences": [
+   "Vitamin D is essential for strong bones and a healthy immune system.",
+   "The body produces it naturally when the skin is exposed to sunlight, so most people obtain enough during the summer months.",
+   "In winter, however, particularly in countries far from the equator, sunlight is too weak to stimulate production.",
+   "As a result, doctors often recommend that people in these regions take a supplement or eat foods such as oily fish and eggs.",
+   "Without sufficient vitamin D, children may develop weak bones and adults may suffer from fatigue and muscle pain."
+  ],
+  "explain": "Topic first; natural source; 'In winter, however' contrasts; 'As a result' gives the recommendation; final sentence explains the consequence of a lack."
+ },
+ {
+  "sentences": [
+   "The Olympic Games began in ancient Greece more than two and a half thousand years ago.",
+   "They were held every four years in honour of the god Zeus and included events such as running, wrestling and chariot racing.",
+   "The ancient Games came to an end in the fourth century, when the Roman emperor banned pagan festivals.",
+   "The modern Olympics were revived in 1896 by a French educator named Pierre de Coubertin, who believed that sport could promote international understanding.",
+   "Since then, the Games have grown into the largest sporting event in the world."
+  ],
+  "explain": "Chronological order: ancient beginning, description, end, revival, present day."
+ },
+ {
+  "sentences": [
+   "Photosynthesis is the process by which plants produce their own food.",
+   "During this process, leaves absorb sunlight using a green pigment called chlorophyll.",
+   "The plant then uses the energy from the light to convert water and carbon dioxide into sugar.",
+   "Oxygen is released as a by-product, and this is the gas that humans and other animals need to breathe.",
+   "For this reason, plants are essential not only to their own survival but to the survival of almost all life on Earth."
+  ],
+  "explain": "Definition; 'During this process' follows; 'then' for the next step; by-product; 'For this reason' concludes."
+ },
+ {
+  "sentences": [
+   "Choosing a university course is one of the most important decisions a young person makes.",
+   "Many students select a subject simply because it seems likely to lead to a well-paid job.",
+   "This approach can be risky, because a student who has little interest in the subject may lose motivation and fail to complete the degree.",
+   "A better strategy is to consider both personal interests and the future demand for graduates in a particular field.",
+   "By balancing these two factors, students are more likely to find a career that is both enjoyable and secure."
+  ],
+  "explain": "Topic; common approach; 'This approach' criticises it; 'A better strategy' offers an alternative; 'these two factors' concludes."
+ },
+ {
+  "sentences": [
+   "The Black Death was a deadly plague that swept across Europe in the fourteenth century.",
+   "It is believed to have arrived by ship from Asia and spread rapidly through crowded towns and cities.",
+   "Within five years, it had killed as many as a third of the population of the continent.",
+   "The shortage of workers that followed caused wages to rise and weakened the old feudal system.",
+   "Historians therefore regard the epidemic as a turning point in European social and economic history."
+  ],
+  "explain": "Introduces the event; how it arrived; the scale of deaths; the consequence (shortage of workers); 'therefore' draws a conclusion."
+ },
+ {
+  "sentences": [
+   "Urban foxes have become a common sight in many British cities.",
+   "Originally, foxes lived mainly in the countryside, where they hunted small animals such as rabbits.",
+   "Since the 1930s, however, they have moved into towns, attracted by food scraps and quiet gardens.",
+   "Some residents enjoy watching them, while others complain about noise and damage to their gardens.",
+   "Wildlife experts advise people not to feed foxes, as this can make them lose their natural fear of humans."
+  ],
+  "explain": "Topic; 'Originally'; 'however' contrast with the move; mixed opinions; advice at the end."
+ },
+ {
+  "sentences": [
+   "Every year, millions of tonnes of food are thrown away by households around the world.",
+   "Much of this waste occurs because people buy more than they need and fail to use it before it spoils.",
+   "Planning meals in advance and making a shopping list can help to avoid unnecessary purchases.",
+   "Leftovers can also be frozen or used as ingredients for new dishes instead of being discarded.",
+   "If these simple habits were widely adopted, families would save money and reduce harm to the environment."
+  ],
+  "explain": "Problem statement; cause; first solution; second solution ('also'); conditional conclusion."
+ },
+ {
+  "sentences": [
+   "Sign language is not simply a gesture version of spoken language.",
+   "In fact, it is a complete language with its own grammar, vocabulary and regional variations.",
+   "For example, British Sign Language and American Sign Language are quite different, even though the spoken languages of the two countries are the same.",
+   "Research has shown that the brain processes sign language in much the same areas as it processes speech.",
+   "This discovery has helped to dispel the misunderstanding that sign languages are inferior to spoken ones."
+  ],
+  "explain": "Negative statement; 'In fact' corrects it; 'For example' illustrates; research evidence; 'This discovery' concludes."
+ },
+ {
+  "sentences": [
+   "The first step in writing a good essay is to analyse the question carefully.",
+   "Once the requirements are clear, the writer should make a brief plan listing the main points and the evidence for each.",
+   "Next, the essay can be drafted, with each paragraph focusing on a single idea.",
+   "After the draft is finished, it is important to leave some time for checking spelling, grammar and punctuation.",
+   "Following this process helps writers to produce clear and well-organised work, even under pressure."
+  ],
+  "explain": "Sequence markers: 'first step', 'Once', 'Next', 'After', then final summary."
+ },
+ {
+  "sentences": [
+   "Astronomers have discovered thousands of planets that orbit stars other than our Sun.",
+   "These so-called exoplanets are extremely difficult to see directly because the light of the star hides them.",
+   "Instead, scientists detect them by measuring the tiny dip in a star's brightness when a planet passes in front of it.",
+   "Using this method, they have identified some planets that are about the size of Earth and lie at a distance where liquid water could exist.",
+   "Such worlds are of great interest, as they might be capable of supporting life."
+  ],
+  "explain": "Discovery; 'These so-called exoplanets'; 'Instead' gives the method; 'this method' results; 'Such worlds' ends."
+ },
+ {
+  "sentences": [
+   "Many people believe that the best way to learn a language is to live in a country where it is spoken.",
+   "Immersion forces learners to use the language daily and exposes them to natural speech.",
+   "Nevertheless, it is not necessary to travel abroad in order to make good progress.",
+   "With the help of online lessons, films and conversation partners, learners can create an immersive environment at home.",
+   "What matters most is regular practice and a willingness to make mistakes."
+  ],
+  "explain": "Common belief; reason for it; 'Nevertheless' contrasts; alternative; final key point."
+ },
+ {
+  "sentences": [
+   "The Great Wall of China is among the most famous structures ever built.",
+   "Construction began over two thousand years ago, when separate states built walls to defend themselves from northern invaders.",
+   "Later, the first emperor of unified China ordered these sections to be connected into a single barrier.",
+   "Most of the wall that tourists visit today was built during the Ming dynasty, between the fourteenth and seventeenth centuries.",
+   "Although it is often said that it can be seen from space, astronauts have confirmed that this is a myth."
+  ],
+  "explain": "Introduction; earliest history; 'Later'; 'today' for the Ming wall; final surprising fact."
+ },
+ {
+  "sentences": [
+   "Employees who work long hours without breaks often become less productive.",
+   "Studies show that concentration falls sharply after about ninety minutes of continuous effort.",
+   "For this reason, some companies encourage their staff to take short walks or stretch between tasks.",
+   "These breaks give the brain a chance to rest, and workers frequently return to their desks with fresh ideas.",
+   "In the long term, such policies can reduce illness and improve both morale and output."
+  ],
+  "explain": "Claim; evidence; 'For this reason' action; 'These breaks' explains; long-term result."
+ },
+ {
+  "sentences": [
+   "The invention of the bicycle in the nineteenth century gave ordinary people a new kind of freedom.",
+   "The earliest models had no pedals, and riders pushed themselves along with their feet.",
+   "Pedals were added a few decades later, but the large front wheel of these designs made them difficult and dangerous to ride.",
+   "The introduction of the chain-driven 'safety bicycle' in the 1880s solved this problem and made cycling popular.",
+   "Today, bicycles are valued as an affordable, healthy and environmentally friendly means of transport."
+  ],
+  "explain": "Chronological development: invention, earliest, pedals, safety bicycle, today."
+ },
+ {
+  "sentences": [
+   "Climate scientists use many different sources of evidence to study the Earth's past.",
+   "One of the most useful is ice cores, which are long cylinders of ice drilled from glaciers and polar ice sheets.",
+   "Tiny bubbles trapped in the ice contain samples of ancient air, allowing researchers to measure past levels of carbon dioxide.",
+   "By comparing these levels with temperature records, they can see how the planet responded to changes in the atmosphere.",
+   "The results show a close link between greenhouse gases and global temperature over hundreds of thousands of years."
+  ],
+  "explain": "General statement; 'One of the most useful'; details of cores; 'these levels' comparison; results."
+ },
+ {
+  "sentences": [
+   "Handwriting is becoming less common as more people type on keyboards and screens.",
+   "Some educators worry that this trend could damage children's fine motor skills and memory.",
+   "Research has indicated that students who take notes by hand often remember more of a lecture than those who use laptops.",
+   "One possible explanation is that handwriting is slower, so it forces students to summarise ideas in their own words.",
+   "As a result, a number of schools have decided to keep handwriting lessons in the curriculum."
+  ],
+  "explain": "Trend; concern; evidence; 'One possible explanation'; 'As a result' consequence."
+ },
+ {
+  "sentences": [
+   "Penguins are flightless birds that live almost exclusively in the Southern Hemisphere.",
+   "Although they cannot fly, their wings have evolved into flippers that make them excellent swimmers.",
+   "Emperor penguins can dive to depths of more than five hundred metres while hunting for fish and squid.",
+   "On land, they huddle together in large groups to keep warm during the freezing Antarctic winter.",
+   "By taking turns to stand on the outside of the group, each bird shares the exposure to the cold."
+  ],
+  "explain": "Intro; 'Although'; diving; 'On land'; 'By taking turns' explains huddling."
+ },
+ {
+  "sentences": [
+   "Credit cards offer a convenient way to pay for goods without carrying cash.",
+   "They also give users up to several weeks to pay back what they have spent, usually without any charge.",
+   "If the balance is not paid in full by the due date, however, high interest is added to the amount owed.",
+   "This can cause debt to grow quickly, especially for people who only make the minimum monthly payment.",
+   "Financial advisers therefore recommend using credit cards only for purchases that can be repaid immediately."
+  ],
+  "explain": "Benefit; extra benefit; 'however' risk; 'This' consequence; 'therefore' advice."
+ },
+ {
+  "sentences": [
+   "Mount Everest, the highest mountain on Earth, rises almost nine kilometres above sea level.",
+   "The first confirmed ascent took place in 1953, when Edmund Hillary and Tenzing Norgay reached the summit.",
+   "Since then, thousands of climbers have followed them, aided by better equipment and experienced local guides.",
+   "This growing popularity has caused problems, including overcrowding near the top and large amounts of rubbish left on the slopes.",
+   "The authorities have responded by introducing permit fees and requiring climbers to bring their waste back down."
+  ],
+  "explain": "Description; first ascent; 'Since then'; 'This growing popularity' problems; response."
+ },
+ {
+  "sentences": [
+   "Hospitals are increasingly using robots to assist with surgery.",
+   "A surgeon controls the robot's arms from a console, and the tiny instruments can move with greater precision than a human hand.",
+   "This allows operations to be carried out through very small cuts, which means less pain and faster recovery for patients.",
+   "The machines are very expensive, however, and not every hospital can afford them.",
+   "Consequently, access to robotic surgery varies widely between wealthy and poorer regions."
+  ],
+  "explain": "Topic; how it works; benefit ('This allows'); 'however' cost; 'Consequently' result."
+ },
+ {
+  "sentences": [
+   "The way people greet each other varies greatly around the world.",
+   "In many Western countries, a handshake is the standard form of greeting in professional settings.",
+   "In Japan, on the other hand, people usually bow, and the depth of the bow depends on the status of the person being greeted.",
+   "In parts of New Zealand, the traditional Maori greeting involves pressing noses together.",
+   "Understanding such customs helps travellers to avoid causing offence when they visit another country."
+  ],
+  "explain": "General statement; examples with contrast markers; final sentence about the benefit of knowing customs."
+ },
+ {
+  "sentences": [
+   "Silk is a natural fibre produced by the larvae of the silkworm moth.",
+   "The larvae spin a cocoon around themselves, using a single thread that can be almost a kilometre long.",
+   "Workers collect the cocoons and unwind the threads, which are then twisted together and woven into fabric.",
+   "For thousands of years, China guarded the secret of silk production, and the cloth was among the most valuable goods in the world.",
+   "It was not until the sixth century that the knowledge reached the Byzantine Empire, and later the rest of Europe."
+  ],
+  "explain": "Definition; production by larvae; processing; history of secrecy; spread of knowledge."
+ },
+ {
+  "sentences": [
+   "Many students find it difficult to remember large amounts of information for exams.",
+   "A technique known as spaced repetition can make this task much easier.",
+   "Instead of revising a topic once for several hours, the student reviews it briefly at gradually increasing intervals.",
+   "This method works because the brain strengthens memories each time it has to recall them after a delay.",
+   "Studies have confirmed that students who use it retain information for longer than those who rely on last-minute study."
+  ],
+  "explain": "Problem; solution named; how it works ('Instead'); why ('This method'); evidence."
+ },
+ {
+  "sentences": [
+   "Recycling paper saves both trees and energy.",
+   "The process begins when used paper is collected and taken to a factory, where it is mixed with water and broken down into pulp.",
+   "Ink and other impurities are then removed from the pulp by washing and screening.",
+   "The cleaned pulp is pressed into thin sheets and dried to produce new paper.",
+   "Because the fibres become shorter each time, however, paper can only be recycled a limited number of times."
+  ],
+  "explain": "Topic; start of process; 'then' next step; final production step; 'however' limitation."
+ }
+]

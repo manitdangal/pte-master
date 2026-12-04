@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+httpx
+numpy
+soundfile
+faster-whisper
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+kokoro-onnx
+phonemizer-fork
+espeakng-loader
+transformers
+pyspellchecker
+matplotlib
+reportlab

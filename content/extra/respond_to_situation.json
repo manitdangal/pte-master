@@ -1,0 +1,354 @@
+[
+ {
+  "situation": "You are a first-year student and you have lost your library card. You need to borrow a book for an assignment due on Friday. You go to the library desk. What would you say to the librarian?",
+  "keypoints": [
+   "Greet the librarian",
+   "Explain you have lost your library card",
+   "Say you need a book for an assignment due Friday",
+   "Ask for a replacement card or temporary access",
+   "Thank the librarian"
+  ],
+  "register": "polite, formal"
+ },
+ {
+  "situation": "You share a flat with two friends. The washing-up has been left in the sink for several days and nobody seems to take responsibility. You decide to speak to your flatmates. What would you say?",
+  "keypoints": [
+   "Friendly greeting",
+   "Say the dishes have been in the sink for days",
+   "Explain it makes the kitchen unpleasant to use",
+   "Suggest a cleaning rota for the three of you",
+   "Thank them for listening"
+  ],
+  "register": "informal, tactful"
+ },
+ {
+  "situation": "Your lecturer has returned your essay with a mark that is lower than you expected. You want to understand why. You go to her office hours. What would you say to her?",
+  "keypoints": [
+   "Polite greeting",
+   "Say you received your essay mark",
+   "Explain you were expecting a higher mark",
+   "Ask for feedback on what to improve",
+   "Thank her for her time"
+  ],
+  "register": "formal, respectful"
+ },
+ {
+  "situation": "You are at a restaurant and the waiter has brought you a pasta dish with meat, but you ordered a vegetarian meal. You are very hungry. What would you say to the waiter?",
+  "keypoints": [
+   "Get the waiter's attention politely",
+   "Say you ordered a vegetarian dish",
+   "Explain this dish contains meat",
+   "Ask for the correct dish to be brought",
+   "Thank the waiter"
+  ],
+  "register": "polite"
+ },
+ {
+  "situation": "Your friend is nervous about an important job interview tomorrow morning and asks you for advice. You want to help and encourage them. What would you say?",
+  "keypoints": [
+   "Reassure your friend",
+   "Suggest researching the company tonight",
+   "Advise practising answers to common questions",
+   "Recommend sleeping well and arriving early",
+   "Encourage them and wish them luck"
+  ],
+  "register": "informal, supportive"
+ },
+ {
+  "situation": "You are the president of the university photography club. Attendance at weekly meetings has dropped, and you want to speak to the members at the next meeting. What would you say?",
+  "keypoints": [
+   "Greet the members and welcome them",
+   "Mention that attendance has dropped recently",
+   "Ask why members are not coming",
+   "Suggest new activities such as photo walks or competitions",
+   "Encourage everyone to invite a friend next week"
+  ],
+  "register": "semi-formal, motivating"
+ },
+ {
+  "situation": "You have just started a part-time job at a cafe, and your schedule clashes with an exam next Tuesday. You decide to talk to your supervisor. What would you say?",
+  "keypoints": [
+   "Greet your supervisor",
+   "Say you are scheduled to work next Tuesday",
+   "Explain you have an exam that day",
+   "Ask to swap or change the shift",
+   "Offer to work another day and say thanks"
+  ],
+  "register": "polite, professional"
+ },
+ {
+  "situation": "A tourist stops you on campus and asks how to reach the main railway station. You know the way and the bus runs every ten minutes. What would you say to the tourist?",
+  "keypoints": [
+   "Greet the tourist kindly",
+   "Say the station is not far from campus",
+   "Tell them to take the bus from the main gate",
+   "Mention the bus comes every ten minutes",
+   "Wish them a good trip"
+  ],
+  "register": "friendly, helpful"
+ },
+ {
+  "situation": "You ordered a textbook online two weeks ago, but it has not arrived. The website said delivery would take five days. You call customer service. What would you say?",
+  "keypoints": [
+   "Greet the agent politely",
+   "Explain you ordered a textbook two weeks ago",
+   "Mention the promised delivery time of five days",
+   "Ask where the parcel is or for a refund or resend",
+   "Thank the agent for their help"
+  ],
+  "register": "polite, firm"
+ },
+ {
+  "situation": "You are leading a group project. One teammate always arrives late to meetings, and this is wasting everyone's time. You decide to speak to this teammate privately. What would you say?",
+  "keypoints": [
+   "Friendly greeting",
+   "Say you have noticed they often arrive late",
+   "Explain it delays the whole group",
+   "Ask them to arrive on time or tell you if there is a problem",
+   "Thank them for their effort so far"
+  ],
+  "register": "tactful, firm"
+ },
+ {
+  "situation": "Your grandmother is visiting your city for the first time and wants to see the main attractions. You have only one free afternoon. What would you say to her about your plan?",
+  "keypoints": [
+   "Greet her warmly",
+   "Say you have one free afternoon",
+   "Suggest visiting the old town or main attraction",
+   "Mention a place to rest and have tea",
+   "Ask if she would like to change anything"
+  ],
+  "register": "warm, informal"
+ },
+ {
+  "situation": "The heating in your student dormitory has not worked for three days and the weather is freezing. You go to the accommodation office. What would you say to the officer?",
+  "keypoints": [
+   "Polite greeting",
+   "Explain the heating has not worked for three days",
+   "Mention the cold weather and its effect on studying or health",
+   "Ask for a repair as soon as possible",
+   "Thank the officer"
+  ],
+  "register": "formal, polite"
+ },
+ {
+  "situation": "You have been asked to give a short welcome speech to new students at an orientation day. You have two minutes. What would you say?",
+  "keypoints": [
+   "Welcome the students warmly",
+   "Introduce yourself briefly",
+   "Mention useful services such as the library and the counselling centre",
+   "Encourage students to join clubs and make friends",
+   "Wish them a successful year"
+  ],
+  "register": "formal, friendly"
+ },
+ {
+  "situation": "Your classmate missed yesterday's lecture and asks to borrow your notes. You are happy to share, but you need them back before Friday's test. What would you say?",
+  "keypoints": [
+   "Respond kindly",
+   "Say you can lend your notes",
+   "Explain you need them back before Friday's test",
+   "Suggest taking photos or copying them today",
+   "Offer to explain difficult parts"
+  ],
+  "register": "informal, friendly"
+ },
+ {
+  "situation": "You have booked a hotel room for a conference, but when you arrive, the receptionist says there is no record of your reservation. You have a confirmation email. What would you say?",
+  "keypoints": [
+   "Greet the receptionist",
+   "Say you booked a room for the conference",
+   "Mention you have a confirmation email",
+   "Ask them to check again or find another room",
+   "Thank them for their help"
+  ],
+  "register": "polite, formal"
+ },
+ {
+  "situation": "Your supervisor has asked you to present your research findings to the department next week, but you need more time to analyse your data. What would you say to your supervisor?",
+  "keypoints": [
+   "Greet your supervisor",
+   "Thank them for the opportunity",
+   "Explain you need more time to analyse the data",
+   "Ask to present a week later or give a shorter summary",
+   "Promise a clear and accurate presentation"
+  ],
+  "register": "formal, professional"
+ },
+ {
+  "situation": "You see a student in your class who looks very stressed before exams. You want to be kind and offer support. What would you say to this student?",
+  "keypoints": [
+   "Greet them in a friendly way",
+   "Say you noticed they look stressed",
+   "Offer to study together",
+   "Suggest taking short breaks or talking to a counsellor",
+   "Encourage them"
+  ],
+  "register": "warm, informal"
+ },
+ {
+  "situation": "You are in a group chat for a class trip and want to suggest a date, but the dates people proposed do not suit you. You have a family event on the first weekend of March. What would you say to the group?",
+  "keypoints": [
+   "Greet the group",
+   "Thank them for the suggestions",
+   "Explain you have a family event on the first weekend of March",
+   "Suggest a different weekend",
+   "Ask whether that works for everyone"
+  ],
+  "register": "informal, polite"
+ },
+ {
+  "situation": "The printer in the computer lab has jammed and a long queue of students is waiting. You know how to fix it. What would you say to the other students?",
+  "keypoints": [
+   "Get everyone's attention politely",
+   "Say the printer has jammed",
+   "Offer to clear the paper jam",
+   "Ask people to wait a few minutes",
+   "Thank them for their patience"
+  ],
+  "register": "friendly, helpful"
+ },
+ {
+  "situation": "You are late for a meeting with your thesis advisor because your bus broke down. You arrive twenty minutes late. What would you say to your advisor?",
+  "keypoints": [
+   "Greet your advisor",
+   "Apologise for being late",
+   "Explain your bus broke down",
+   "Say you are ready to start the meeting",
+   "Offer to stay longer or reschedule if needed"
+  ],
+  "register": "formal, apologetic"
+ },
+ {
+  "situation": "A friend wants to quit university because the course is too difficult. You believe they can succeed with support. What would you say to your friend?",
+  "keypoints": [
+   "Show you understand their feelings",
+   "Remind them of their earlier successes",
+   "Suggest speaking to a tutor or advisor",
+   "Offer to study together",
+   "Encourage them not to decide too quickly"
+  ],
+  "register": "informal, supportive"
+ },
+ {
+  "situation": "You work at the university help desk. A student asks how to apply for a scholarship. The application closes on the thirtieth of June. What would you say to the student?",
+  "keypoints": [
+   "Greet the student politely",
+   "Explain the scholarship application is done online",
+   "Mention the closing date of June thirtieth",
+   "Advise preparing documents such as transcripts and a statement",
+   "Offer further help"
+  ],
+  "register": "professional, helpful"
+ },
+ {
+  "situation": "You live in an apartment, and the neighbour's dog barks all day while they are at work. You can't concentrate on your online classes. You meet the neighbour in the corridor. What would you say?",
+  "keypoints": [
+   "Friendly greeting",
+   "Say their dog barks during the day",
+   "Explain it affects your online classes",
+   "Ask them to find a solution, such as a dog sitter",
+   "Thank them for understanding"
+  ],
+  "register": "polite, informal"
+ },
+ {
+  "situation": "You are on a bus and notice an elderly passenger standing while you are sitting down. What would you say to the passenger?",
+  "keypoints": [
+   "Greet politely",
+   "Offer your seat",
+   "Say you can easily stand",
+   "Ask if they are comfortable or need help",
+   "Wish them a pleasant journey"
+  ],
+  "register": "polite, kind"
+ },
+ {
+  "situation": "Your university has asked students to give feedback about the new cafeteria. You want to speak to the cafeteria manager. What would you say?",
+  "keypoints": [
+   "Greet the manager",
+   "Say you like some aspects, such as the fresh food",
+   "Mention that prices are high or queues are long",
+   "Suggest a student discount or extra counters",
+   "Thank the manager"
+  ],
+  "register": "polite, constructive"
+ },
+ {
+  "situation": "You are a teaching assistant and a student asks for an extension on an assignment because of illness. You need to tell them your decision. You agree to give three extra days. What would you say?",
+  "keypoints": [
+   "Greet the student kindly",
+   "Say you are sorry to hear they have been ill",
+   "Explain that you can give three extra days",
+   "Mention the new deadline and remind them to submit on time",
+   "Wish them a quick recovery"
+  ],
+  "register": "formal, kind"
+ },
+ {
+  "situation": "You have found a wallet on the floor of the lecture hall. You hand it to the security desk. What would you say to the security officer?",
+  "keypoints": [
+   "Greet the officer",
+   "Say you found a wallet in the lecture hall",
+   "Mention where and when you found it",
+   "Hand it over and suggest checking the ID inside",
+   "Leave your contact details if needed"
+  ],
+  "register": "polite, formal"
+ },
+ {
+  "situation": "Your friend lent you a novel three weeks ago, but you have not finished it yet and she wants it back soon. What would you say to her?",
+  "keypoints": [
+   "Greet your friend",
+   "Apologise for keeping the book so long",
+   "Explain you have not finished it yet",
+   "Ask for a few more days or offer to return it",
+   "Say you are enjoying it and thank her"
+  ],
+  "register": "informal, apologetic"
+ },
+ {
+  "situation": "You are organising a farewell party for a classmate who is moving overseas. You want to invite your other classmates in person. What would you say?",
+  "keypoints": [
+   "Greet classmates",
+   "Announce the farewell party for your friend",
+   "Give the day, time and place",
+   "Ask each person to bring a snack or small gift",
+   "Ask them to confirm attendance"
+  ],
+  "register": "friendly, informal"
+ },
+ {
+  "situation": "A company has offered you an internship, but you have another offer you prefer. You need to decline politely when speaking to the manager on the phone. What would you say?",
+  "keypoints": [
+   "Greet the manager",
+   "Thank them for the offer",
+   "Explain you have accepted another offer",
+   "Apologise for the inconvenience",
+   "Say you hope to stay in contact"
+  ],
+  "register": "formal, polite"
+ },
+ {
+  "situation": "Your public speaking class requires you to give feedback on a classmate's presentation. The classmate's content was strong, but the slides were crowded. What would you say?",
+  "keypoints": [
+   "Thank your classmate for the presentation",
+   "Praise the strong content",
+   "Mention the slides had too much text",
+   "Suggest fewer words and more images",
+   "End on an encouraging note"
+  ],
+  "register": "constructive, friendly"
+ },
+ {
+  "situation": "You are at the airport, and your flight has been delayed by four hours. You have a connecting flight that you may miss. You speak to the airline staff. What would you say?",
+  "keypoints": [
+   "Greet the staff politely",
+   "Explain your flight is delayed by four hours",
+   "Say you have a connecting flight",
+   "Ask to be rebooked or for another option",
+   "Thank them for their help"
+  ],
+  "register": "polite, formal"
+ }
+]
