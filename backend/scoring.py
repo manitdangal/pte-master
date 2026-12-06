@@ -44,16 +44,48 @@ def model():
 FILLERS = {"um", "uh", "er", "ah", "hmm", "erm", "eh", "mm", "uhm", "umm", "uhh"}
 
 
+def _decode_av(src):
+    """Decode with PyAV directly (16 kHz mono int16). faster-whisper's decode_audio passes an argument
+    (metadata_errors) that newer PyAV versions removed, so it fails on a fresh install."""
+    import av
+    from av.audio.resampler import AudioResampler
+    rs = AudioResampler(format="s16", layout="mono", rate=16000)
+    out = []
+    with av.open(src, mode="r") as c:
+        for frame in c.decode(c.streams.audio[0]):
+            frame.pts = None
+            out += [f.to_ndarray().reshape(-1) for f in rs.resample(frame)]
+        out += [f.to_ndarray().reshape(-1) for f in rs.resample(None)]
+    return np.concatenate(out).astype("<i2") if out else np.zeros(0, "<i2")
+
+
 def to_wav(src, dst):
     """Any recording (webm/ogg/wav) -> 16 kHz mono 16-bit wav. Uses PyAV (bundled with faster-whisper), so no ffmpeg install is needed."""
+    errors = []
+    try:
+        pcm = _decode_av(src)
+        with wave.open(dst, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
+            w.writeframes(pcm.tobytes())
+        return
+    except Exception as e:
+        errors.append(f"PyAV: {e}")
     try:
         from faster_whisper.audio import decode_audio
         a = decode_audio(src, sampling_rate=16000)
         with wave.open(dst, "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
             w.writeframes((np.clip(a, -1, 1) * 32767).astype("<i2").tobytes())
-    except Exception:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
+        return
+    except Exception as e:
+        errors.append(f"faster-whisper: {e}")
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True,
+                       capture_output=True, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        return
+    except Exception as e:
+        errors.append(f"ffmpeg: {e}")
+    raise RuntimeError("Could not read the recording. " + " | ".join(errors))
 
 
 def load_wav(p):

@@ -1,8 +1,8 @@
-; PTE Master installer. Build:  ISCC.exe /DAppVersion=1.1.0 installer\pte-master.iss
+; PTE Master installer. Build:  ISCC.exe /DAppVersion=1.1.1 installer\pte-master.iss
 ; Installs for the current user (no admin), then runs setup_models.ps1, which checks the PC and downloads
 ; the right speech models, voices, private Python and the local AI examiner.
 #ifndef AppVersion
-  #define AppVersion "1.1.0"
+  #define AppVersion "1.1.1"
 #endif
 #define Src ".."
 

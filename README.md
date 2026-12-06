@@ -55,7 +55,7 @@ cd pte-master
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
 
-Build the installer with Inno Setup 6: `ISCC.exe /DAppVersion=1.1.0 installer\pte-master.iss` (output in `dist\`).
+Build the installer with Inno Setup 6: `ISCC.exe /DAppVersion=1.1.1 installer\pte-master.iss` (output in `dist\`).
 
 ## Project layout
 

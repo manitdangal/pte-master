@@ -19,6 +19,13 @@ PROGRESS = DATA / "progress.json"
 
 app = FastAPI()
 
+
+@app.exception_handler(Exception)
+async def _json_errors(request: Request, exc: Exception):
+    """Any unexpected error comes back as JSON with the real reason (not a plain-text 'Internal Server Error')."""
+    traceback.print_exception(exc)
+    return JSONResponse({"error": f"{type(exc).__name__}: {exc}"}, status_code=500)
+
 # ------------------------------------------------------------------ TTS (Kokoro, offline)
 _tts = None
 _tts_lock = threading.RLock()  # re-entrant: synth() holds it while calling tts_engine()
@@ -305,15 +312,15 @@ def api_speak(audio: UploadFile = File(...), task: str = Form(...), item: str = 
     """Scores a spoken answer. With defer=1 the slow AI content grading is skipped here; the app then calls
     /api/content so the speech scores appear at once and the content feedback a few seconds later."""
     t0 = time.time()
-    it = json.loads(item or "{}")
-    raw = tempfile.NamedTemporaryFile(delete=False, suffix=".webm")
-    raw.write(audio.file.read()); raw.close()
-    wav = str(DATA / "recordings" / f"{task}_{int(time.time() * 1000)}.wav")
     try:
-        scoring.to_wav(raw.name, wav)
-    finally:
-        os.unlink(raw.name)
-    try:
+        it = json.loads(item or "{}")
+        raw = tempfile.NamedTemporaryFile(delete=False, suffix=".webm")
+        raw.write(audio.file.read()); raw.close()
+        wav = str(DATA / "recordings" / f"{task}_{int(time.time() * 1000)}.wav")
+        try:
+            scoring.to_wav(raw.name, wav)
+        finally:
+            os.unlink(raw.name)
         if task in ("read_aloud", "repeat_sentence", "pron_drill", "shadowing"):
             res = scoring.score_reference(task if task != "shadowing" else "repeat_sentence", it.get("text", ""), wav)
             if task == "shadowing":

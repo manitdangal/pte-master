@@ -186,17 +186,24 @@ class ExamRecorder {
     const stopped = new Promise(r => this.mr.onstop = r);
     // level meter + silence detection
     const c = ac(); if (c.state === "suspended") await c.resume();
-    const src = c.createMediaStreamSource(stream); const an = c.createAnalyser(); an.fftSize = 1024; src.connect(an);
+    const src = c.createMediaStreamSource(stream); const an = c.createAnalyser(); an.fftSize = 2048; src.connect(an);
     const buf = new Float32Array(an.fftSize);
     this.mr.start(250); this.bStop.style.display = "";
-    const t0 = Date.now(); let lastVoice = Date.now(), spoke = false, noise = 0.004, reason = "Time is up.";
+    const t0 = Date.now(); let lastVoice = Date.now(), spoke = false, reason = "Time is up.";
+    // Voice detection that works on any mic and speaker setup:
+    // - the background-noise level is the quiet end (20th percentile) of the last 3 s, updated all the time,
+    //   so the beep echo (late on Bluetooth/HDMI audio) or a noisy start cannot set it too high for good;
+    // - a low minimum (0.004) so quiet webcam/laptop mics still count as voice.
+    const hist = [];
     this.reason = null;
     while (this.mr.state === "recording") {
       if (my !== RUN || this.aborted) { this.mr.stop(); await stopped; return null; }
       an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v; const rms = Math.sqrt(s / buf.length);
-      if (Date.now() - t0 < 400) noise = Math.max(noise, rms * 1.4);
-      const loud = rms > Math.max(0.012, noise * 2.2);
+      hist.push(rms); if (hist.length > 50) hist.shift();
+      const noise = hist.length >= 10 ? [...hist].sort((a, b) => a - b)[Math.floor(hist.length * 0.2)] : 0.002;
+      const loud = rms > Math.max(0.004, Math.min(0.03, noise * 2.5));
       this.meter.style.width = Math.min(100, rms * 900) + "%";
+      this.meter.classList.toggle("voice", loud);
       if (loud) { lastVoice = Date.now(); spoke = true; }
       const el = (Date.now() - t0) / 1000;
       this.bar.style.width = Math.min(100, 100 * el / this.max) + "%";
@@ -207,7 +214,7 @@ class ExamRecorder {
         break;
       }
       if (this.reason) { reason = this.reason; break; }
-      await sleep(80);
+      await sleep(60);
     }
     if (this.mr.state === "recording") this.mr.stop();
     await stopped; src.disconnect();
@@ -224,13 +231,18 @@ async function sendSpeech(task, item, blob, defer) {
   fd.append("audio", blob, "answer.webm"); fd.append("task", task); fd.append("item", JSON.stringify(item));
   if (defer) fd.append("defer", "1");
   const r = await fetch("/api/speak", { method: "POST", body: fd });
-  const j = await r.json(); if (!r.ok) throw new Error(j.error || "scoring failed"); return j;
+  const j = await readJson(r); if (!r.ok) throw new Error(j.error || "scoring failed"); return j;
+}
+/* never crash on a non-JSON reply (e.g. a plain-text server error): show its text instead */
+async function readJson(r) {
+  const t = await r.text();
+  try { return JSON.parse(t); } catch (e) { return { error: `Server error ${r.status}: ${t.slice(0, 300)}. Details are in data\\server.log.` }; }
 }
 /* second half of a deferred answer: the AI examiner marks content while the speech scores are already on screen */
 async function finishContent(task, item, res) {
   const r = await fetch("/api/content", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ task, item, result: { transcript: res.transcript, pronunciation: res.pronunciation, fluency: res.fluency, words: res.words } }) });
-  const j = await r.json(); if (!r.ok) throw new Error(j.error || "content check failed");
+  const j = await readJson(r); if (!r.ok) throw new Error(j.error || "content check failed");
   return Object.assign(res, j);
 }
 
