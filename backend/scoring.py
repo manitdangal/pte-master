@@ -191,9 +191,23 @@ def _gaps(spoken, audio):
     return out
 
 
-def fluency(words, dur, expected_rate=(2.2, 3.4), pause_ok=None, audio=None):
+def false_start(a, b, cut=False):
+    """True when word a looks like a wrong start of the next word b, which the speaker then said again:
+    a cut-off word ('conver-' -> 'conversion') or a wrong word corrected straight away ('conversation' -> 'conversion').
+    cut: the recogniser wrote word a as cut off ('conver-'). Short real words ('the theory') are not false starts."""
+    if a == b or len(a) < 2 or len(b) < 4:
+        return False
+    if b.startswith(a) and (cut or len(a) >= 4):  # cut-off word
+        return True
+    if len(a) < 4:
+        return False
+    return a[:4] == b[:4] and difflib.SequenceMatcher(None, a, b).ratio() >= 0.6
+
+
+def fluency(words, dur, expected_rate=(2.2, 3.4), pause_ok=None, audio=None, ref_pairs=None):
     """pause_ok: normalised words that end a phrase in the reference text (before , . ; : ? !).
-    audio: the 16 kHz recording, so pauses are measured from the sound itself."""
+    audio: the 16 kHz recording, so pauses are measured from the sound itself.
+    ref_pairs: neighbouring word pairs in the reference text (never counted as a restart)."""
     pause_ok = pause_ok or set()
     spoken = [w for w in words if w["n"] not in FILLERS]
     fill = [w for w in words if w["n"] in FILLERS]
@@ -217,9 +231,14 @@ def fluency(words, dur, expected_rate=(2.2, 3.4), pause_ok=None, audio=None):
             pauses.append({"after": a["w"], "gap": round(gap, 2), "at": a["end"]})
     restarts = []
     ns = [w["n"] for w in spoken]
+    ref_pairs = ref_pairs or set()
     for i in range(1, len(ns)):
+        if (ns[i - 1], ns[i]) in ref_pairs:  # the text itself has these two words together
+            continue
         if ns[i] == ns[i - 1] and ns[i] not in {"that", "had", "very", "so"}:
             restarts.append(" ".join(ns[max(0, i - 2):i + 1]))
+        elif false_start(ns[i - 1], ns[i], cut=spoken[i - 1]["w"].rstrip().endswith(("-", "—", "…", "..."))):  # self-correction: "conversation conversion", "conver- conversion"
+            restarts.append(f"{spoken[i - 1]['w'].strip('.,;:?!-')} → {spoken[i]['w'].strip('.,;:?!')}")
         elif i >= 3 and ns[i - 1] == ns[i - 3] and ns[i] == ns[i - 2] and ns[i] not in {"the", "a"}:
             restarts.append(" ".join(ns[i - 3:i + 1]))
     hes = len(pauses) + len(fill)          # hesitations: mid-phrase pauses and filler sounds
@@ -266,7 +285,9 @@ def fluency(words, dur, expected_rate=(2.2, 3.4), pause_ok=None, audio=None):
     if fill:
         notes.append(f"Filler sounds detected ({', '.join(f['w'] for f in fill[:6])}). Replace 'umm/uhh' with silence of under half a second, or just continue.")
     if restarts:
-        notes.append(f"Repeated / restarted words: {'; '.join(restarts[:4])}. Do NOT go back to correct a mistake - repeating costs more than the mistake.")
+        notes.append(f"Repeated words, restarts or self-corrections (false starts): {'; '.join(restarts[:4])}. "
+                     "Do NOT go back to correct a mistake: the wrong word already cost one content point, and going back "
+                     "adds an extra word (another content error) and a false start (lower fluency). Just keep going.")
     out.update(score=s, band=BANDS[s], rate=round(rate * 60), pauses=pauses, long_pauses=longp, restarts=restarts,
                phrase_len=round(run, 1), start_delay=round(start, 2), duration=round(dur, 1), notes=notes)
     return out
@@ -389,6 +410,12 @@ def phrase_ends(ref_text):
     return {norm(m.group(1).split("-")[-1]) for m in re.finditer(r"([A-Za-z0-9'’\-]+)\s*[,.;:?!—–]", ref_text)}
 
 
+def ref_pairs(ref_text):
+    """Neighbouring word pairs in the reference text."""
+    ns = [norm(p) for t in re.findall(r"[A-Za-z0-9'’\-]+", ref_text) for p in t.split("-") if norm(p)]
+    return set(zip(ns, ns[1:]))
+
+
 PRON_BANDS = {5: "Native-like", 4: "Advanced", 3: "Good", 2: "Intermediate", 1: "Intrusive", 0: "Non-English"}
 
 
@@ -430,7 +457,8 @@ def score_reference(task, ref_text, wav):
     ok = sum(1 for r in rows if r["status"] in ("ok", "unclear"))
     mis = [r for r in rows if r["status"] == "misheard"]
     missed = [r for r in rows if r["status"] == "missed"]
-    flu = fluency(words, dur, (2.0, 3.3) if task == "read_aloud" else (2.0, 3.5), pause_ok=phrase_ends(ref_text), audio=load_wav(wav))
+    flu = fluency(words, dur, (2.0, 3.3) if task == "read_aloud" else (2.0, 3.5), pause_ok=phrase_ends(ref_text), audio=load_wav(wav),
+                  ref_pairs=ref_pairs(ref_text))
     # pronunciation: how many intended words the machine heard clearly
     said = [r for r in rows if r["status"] != "missed"]
     if said:
