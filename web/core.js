@@ -243,6 +243,12 @@ async function finishContent(task, item, res) {
   const r = await fetch("/api/content", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ task, item, result: { transcript: res.transcript, pronunciation: res.pronunciation, fluency: res.fluency, words: res.words } }) });
   const j = await readJson(r); if (!r.ok) throw new Error(j.error || "content check failed");
+  if (j.zero_rule) {  // content 0: PTE does not score pronunciation and fluency either
+    res.tips = [j.zero_note, ...(res.tips || [])];
+    j.pronunciation = Object.assign({}, res.pronunciation, j.pronunciation);
+    j.fluency = Object.assign({}, res.fluency, j.fluency);
+  }
+  delete j.zero_note;
   return Object.assign(res, j);
 }
 
@@ -261,8 +267,8 @@ function renderSpeakingResult(el, res, item) {
     ${silent ? `<p><span class="pill bad">No speech heard</span> The computer heard nothing. Start speaking within 3 seconds of the beep, and check that the headset microphone is selected in Windows sound settings and sits two fingers from your mouth.</p>` : ""}<div class="scores">
     ${scoreBox(c.pending ? "Estimated score (so far)" : "Estimated score (10–90)", res.estimate90, "", true)}
     ${res.task === "answer_short_question" ? scoreBox("Answer", res.answer?.correct ? "✔" : "✘", "") : scoreBox("Content", cval, c.max)}
-    ${scoreBox("Pronunciation", res.pronunciation?.score, 5)}
-    ${scoreBox("Oral fluency", res.fluency?.score, 5)}</div>`;
+    ${scoreBox("Pronunciation" + (res.pronunciation?.band ? ` · ${res.pronunciation.band}` : ""), res.pronunciation?.score, 5)}
+    ${scoreBox("Oral fluency" + (res.fluency?.band ? ` · ${res.fluency.band}` : ""), res.fluency?.score, 5)}</div>`;
   const LEG = `<div class="legend"><span class="w s-good">80+ clear</span> <span class="w s-fair">60-79 ok</span> <span class="w s-poor">under 60</span> <span class="w misheard">heard another word</span> <span class="w missed">missed</span> — <b>tap any word</b> to hear it, see its sounds and play your own voice</div>`;
   if (res.rows) {
     html += `<h4>Your words${res.pronunciation?.sounds != null ? ` · sound accuracy <b>${res.pronunciation.sounds}/100</b>` : ""}</h4>${LEG}${wordChipsHTML(res.rows, "res")}`;

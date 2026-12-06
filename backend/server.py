@@ -20,6 +20,15 @@ PROGRESS = DATA / "progress.json"
 app = FastAPI()
 
 
+@app.middleware("http")
+async def _no_stale_ui(request: Request, call_next):
+    """The app window must re-check its HTML/JS/CSS each time (cheap: ETag), so an update takes effect at once."""
+    resp = await call_next(request)
+    if request.url.path == "/" or request.url.path.endswith((".html", ".js", ".css")):
+        resp.headers["Cache-Control"] = "no-cache"
+    return resp
+
+
 @app.exception_handler(Exception)
 async def _json_errors(request: Request, exc: Exception):
     """Any unexpected error comes back as JSON with the real reason (not a plain-text 'Internal Server Error')."""
@@ -282,10 +291,19 @@ def _grade_content(task, it, transcript):
         return {"content": None, "score": None, "max": 6, "feedback": f"AI grading failed: {e}"}
 
 
+def _content_zero(res):
+    """PTE rule: content 0 (off-topic, memorised filler) -> not scored further."""
+    c = res.get("content")
+    if isinstance(c, dict) and c.get("score") == 0 and res.get("transcript", "").strip() and not res.get("zero_rule"):
+        scoring.zero_rule(res, "the answer did not cover this question")
+
+
 def _open_estimate(content, pron5, flu5, transcript):
     if not transcript.strip():
         return 10
     c = content.get("score") if content else None
+    if c == 0:
+        return 10
     cfrac = (c / 6) if isinstance(c, (int, float)) else 0.5
     return scoring.to90(0.34 * cfrac + 0.33 * pron5 / 5 + 0.33 * flu5 / 5)
 
@@ -336,6 +354,7 @@ def api_speak(audio: UploadFile = File(...), task: str = Form(...), item: str = 
                 res["content"] = {"pending": True, "max": 6, "score": None}
             else:
                 res["content"] = _grade_content(task, it, res["transcript"])
+                _content_zero(res)
             res["estimate90"] = _open_estimate(res["content"], res["pronunciation"]["score"], res["fluency"]["score"], res["transcript"])
         res["recording"] = "/recordings/" + Path(wav).name
         res["seconds"] = round(time.time() - t0, 2)
@@ -355,8 +374,13 @@ def api_content(b: dict = Body(...)):
     est = _open_estimate(content, res.get("pronunciation", {}).get("score", 0), res.get("fluency", {}).get("score", 0),
                          res.get("transcript", ""))
     res.update(content=content, estimate90=est)
+    res.setdefault("pronunciation", {}); res.setdefault("fluency", {}); res.setdefault("tips", [])
+    _content_zero(res)
     _log_speaking(task, it, res)
-    return {"content": content, "estimate90": est}
+    out = {"content": content, "estimate90": est}
+    if res.get("zero_rule"):
+        out.update(pronunciation=res["pronunciation"], fluency=res["fluency"], zero_rule=True, zero_note=res["tips"][0])
+    return out
 
 
 # ------------------------------------------------------------------ writing / typing
